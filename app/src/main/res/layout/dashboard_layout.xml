@@ -60,7 +60,7 @@
             android:textColor="@color/black_text_color"
             android:textSize="@dimen/_30ssp"
             app:fontFamily="@font/amaranth_bold"
-            app:layout_constraintEnd_toStartOf="@id/iv_premium_crown"
+            app:layout_constraintEnd_toStartOf="@id/dashboard_crown_ic"
             app:layout_constraintStart_toStartOf="parent"
             app:layout_constraintTop_toTopOf="parent" />
 

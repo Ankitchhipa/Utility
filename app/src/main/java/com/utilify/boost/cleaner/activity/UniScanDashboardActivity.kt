@@ -261,7 +261,7 @@ class UniScanDashboardActivity : AppCompatActivity(), PermissionInterface, OnAdD
 
     override fun onResume() {
         super.onResume()
-        //updatePremiumUi()
+        updatePremiumUi()
     }
 
     private fun isStoragePermissionGranted(): Boolean {

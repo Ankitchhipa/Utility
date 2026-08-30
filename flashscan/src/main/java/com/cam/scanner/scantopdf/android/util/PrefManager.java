@@ -16,6 +16,10 @@ import java.util.ArrayList;
 import java.util.List;
 import java.util.ListIterator;
 
+import javax.inject.Inject;
+import javax.inject.Singleton;
+
+@Singleton
 public class PrefManager {
 
     private static final String SHARED_PREF = "shared_preference";
@@ -73,14 +77,16 @@ public class PrefManager {
     public static final String YEARLY_PLAN_PRICE = "yearly_plan_price";
     public static final String PURCHASED_PLAN_NAME = "purchased_plan_name";
     private Context context;
-    public static SharedPreferences sharedPreferences;
+    public SharedPreferences sharedPreferences;
     private static final String PIXEL_NETICA_LICENSE_KEY = "pixel_netica_license_key";
     private static final String KEY_GOOGLE_DRIVE_DATA_LIST = "google_drive_data_list";
 
+    @Inject
     public PrefManager(Context context) {
         this.context = context;
         sharedPreferences = context.getSharedPreferences(PrefManager.SHARED_PREF, Context.MODE_PRIVATE);
     }
+
 
     public boolean isFirstTimeLaunched() {
         boolean isFirstTimeLaunch;

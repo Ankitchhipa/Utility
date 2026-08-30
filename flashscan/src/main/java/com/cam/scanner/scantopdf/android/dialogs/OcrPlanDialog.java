@@ -272,18 +272,18 @@ public class OcrPlanDialog extends AppCompatActivity implements View.OnClickList
             Log.e(TAG, "responseCode: "+responseCode);
 
         } else {
-            DummyPurchaseModel dummyPurchaseModel = new DummyPurchase().getDummyPurchaseOcrMonthly();
+            DummyPurchaseModel dummyPurchaseModel = new DummyPurchase().getDummyPurchasePremium();
             handleDummyPurchase(dummyPurchaseModel);
         }
     }
 
-    private void getInAppProduct() {
+    /*private void getInAppProduct() {
         loadPriceProgress();
         List<String> skuList = new ArrayList<>();
         skuList.add(Constants.PRODUCT_ID_OCR_MONTH);
         SkuDetailsParams.Builder params = SkuDetailsParams.newBuilder();
         params.setSkusList(skuList).setType(BillingClient.SkuType.SUBS);
-        /*billingClient.querySkuDetailsAsync(params.build(),
+        *//*billingClient.querySkuDetailsAsync(params.build(),
                 new SkuDetailsResponseListener() {
                     @Override
                     public void onSkuDetailsResponse(BillingResult billingResult,
@@ -302,8 +302,8 @@ public class OcrPlanDialog extends AppCompatActivity implements View.OnClickList
                             }
                         }
                     }
-                });*/
-    }
+                });*//*
+    }*/
 
     private void getInAppProductInApp() {
         loadPriceProgress();

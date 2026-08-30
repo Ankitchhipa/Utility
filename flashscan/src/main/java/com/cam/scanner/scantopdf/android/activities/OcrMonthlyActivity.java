@@ -209,13 +209,13 @@ public class OcrMonthlyActivity extends AppCompatActivity implements View.OnClic
         BillingResult responseCode = billingClient.launchBillingFlow(OcrMonthlyActivity.this, flowParams);
     }
 
-    private void getInAppProduct() {
+    /*private void getInAppProduct() {
         loadPriceProgress();
         List<String> skuList = new ArrayList<>();
         skuList.add(Constants.PRODUCT_ID_OCR_MONTH);
         SkuDetailsParams.Builder params = SkuDetailsParams.newBuilder();
         params.setSkusList(skuList).setType(BillingClient.SkuType.SUBS);
-       /* billingClient.querySkuDetailsAsync(params.build(),
+       *//* billingClient.querySkuDetailsAsync(params.build(),
                 new SkuDetailsResponseListener() {
                     @Override
                     public void onSkuDetailsResponse(BillingResult billingResult,
@@ -234,8 +234,8 @@ public class OcrMonthlyActivity extends AppCompatActivity implements View.OnClic
                             }
                         }
                     }
-                });*/
-    }
+                });*//*
+    }*/
 
     private void getInAppProductInApp() {
         loadPriceProgress();

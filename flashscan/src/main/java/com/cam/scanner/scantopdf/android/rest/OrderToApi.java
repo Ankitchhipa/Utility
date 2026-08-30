@@ -107,7 +107,7 @@ public class OrderToApi {
         String email = dbHandler.getEmail(deviceIdOfInstallTime);
         String orderId = purchase.getOrderId();
         String packageNameInPurchase = purchase.getPackageName();
-        String productIdInPurchase = /*purchase.getSku()*/"";
+        String productIdInPurchase = purchase.getProducts().isEmpty() ? "" : purchase.getProducts().get(0);
         long purchaseTime = purchase.getPurchaseTime();
         int purchaseState = purchase.getPurchaseState();
         String purchaseToken = purchase.getPurchaseToken();
@@ -178,7 +178,7 @@ public class OrderToApi {
 
         int planId = order.getPlanId();
         int isPremiumInt = 0;
-        if (planId == Constants.PLAN_PEMIUM_YEARLY) {
+        if (planId == Constants.PLAN_PEMIUM_YEARLY || planId == Constants.PLAN_PEMIUM_MONTHLY || planId == Constants.PLAN_OCR_MONTHLY) {
             isPremiumInt = 1;
         }
 

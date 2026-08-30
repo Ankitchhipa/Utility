@@ -2,6 +2,7 @@ plugins {
     id 'com.android.library'
     id 'org.jetbrains.kotlin.android'
     id 'com.google.devtools.ksp'
+    id 'com.google.dagger.hilt.android'
 }
 
 android {
@@ -238,6 +239,9 @@ dependencies {
     // implementation project(path: ':java')  // for opencv module
 
     implementation 'androidx.exifinterface:exifinterface:1.4.1'
+
+    implementation 'com.google.dagger:hilt-android:2.57.2'
+    ksp 'com.google.dagger:hilt-compiler:2.57.2'
 
 //    implementation 'com.pixelnetica.sdk:scanning-release:2.3.7'
 

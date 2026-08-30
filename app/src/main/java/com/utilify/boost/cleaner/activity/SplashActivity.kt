@@ -79,37 +79,63 @@ class SplashActivity : AppCompatActivity(), PurchasesUpdatedListener {
     }
 
     private fun checkPremiumStatus() {
-        /*if (!com.cam.scanner.scantopdf.android.util.Constants.IS_ORDER_REAL) {
-            isBillingChecked = true
-            return
-        }*/
 
         billingClient = BillingClient.newBuilder(this)
-            .enablePendingPurchases(PendingPurchasesParams.newBuilder().enableOneTimeProducts().build())
-            .setListener(this).build()
+            .enablePendingPurchases(
+                PendingPurchasesParams.newBuilder()
+                    .enableOneTimeProducts()
+                    .build()
+            )
+            .setListener(this)
+            .build()
 
-        billingClient!!.startConnection(object : BillingClientStateListener {
-            override fun onBillingSetupFinished(billingResult: BillingResult) {
-                if (billingResult.responseCode == BillingClient.BillingResponseCode.OK) {
-                    val params = QueryPurchasesParams.newBuilder()
-                        .setProductType(BillingClient.ProductType.SUBS)
-                        .build()
+        billingClient!!.startConnection(
+            object : BillingClientStateListener {
 
-                    billingClient!!.queryPurchasesAsync(params) { result: BillingResult, purchaseList: List<Purchase> ->
-                        if (result.responseCode == BillingClient.BillingResponseCode.OK) {
-                            PremiumStatusHelper.applySubscriptionPurchases(prefManager, purchaseList)
+                override fun onBillingSetupFinished(
+                    billingResult: BillingResult
+                ) {
+
+                    if (billingResult.responseCode ==
+                        BillingClient.BillingResponseCode.OK
+                    ) {
+
+                        val params =
+                            QueryPurchasesParams.newBuilder()
+                                .setProductType(
+                                    BillingClient.ProductType.SUBS
+                                )
+                                .build()
+
+                        billingClient!!.queryPurchasesAsync(
+                            params
+                        ) { result, purchaseList ->
+
+                            if (result.responseCode ==
+                                BillingClient.BillingResponseCode.OK
+                            ) {
+
+                                PremiumStatusHelper
+                                    .applySubscriptionPurchases(
+                                        prefManager,
+                                        purchaseList
+                                    )
+                            }
+
+                            markBillingChecked()
                         }
+
+                    } else {
+
                         markBillingChecked()
                     }
-                } else {
+                }
+
+                override fun onBillingServiceDisconnected() {
                     markBillingChecked()
                 }
             }
-
-            override fun onBillingServiceDisconnected() {
-                markBillingChecked()
-            }
-        })
+        )
     }
 
     private fun markBillingChecked() {

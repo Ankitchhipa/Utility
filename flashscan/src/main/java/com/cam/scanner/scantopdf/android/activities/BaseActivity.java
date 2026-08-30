@@ -35,16 +35,20 @@ import com.google.android.gms.ads.rewarded.RewardedAdLoadCallback;
 import com.itl.commonres.appinterface.OnAdDismissInterface;
 import com.itl.commonres.utils.CommonMethods;
 
+import dagger.hilt.android.AndroidEntryPoint;
+import javax.inject.Inject;
+
+@AndroidEntryPoint
 public class BaseActivity extends AppCompatActivity implements OnAdDismissInterface {
     public static final int REQUEST_CODE_DRIVE_SIGN_IN = 1;
     private static final String TAG = BaseActivity.class.getSimpleName();
 
-    private PrefManager prefManager;
+    @Inject
+    protected PrefManager prefManager;
 
     @Override
     protected void onCreate(Bundle savedInstanceState) {
         super.onCreate(savedInstanceState);
-        prefManager = new PrefManager(this);
     }
 
     @Override

@@ -11,34 +11,73 @@ public final class PremiumStatusHelper {
     private PremiumStatusHelper() {
     }
 
-    public static PremiumState applySubscriptionPurchases(PrefManager prefManager, List<Purchase> purchases) {
-        PremiumState state = getPremiumState(purchases);
-        prefManager.setPremiumYearly(state.isYearlyPremium());
-        prefManager.setPremiumMonthly(state.isMonthlyPremium());
+    public static PremiumState applySubscriptionPurchases(
+            PrefManager prefManager,
+            List<Purchase> purchases
+    ) {
+
+        PremiumState state =
+                getPremiumState(purchases);
+
+        prefManager.setPremiumYearly(
+                state.isYearlyPremium()
+        );
+
+        prefManager.setPremiumMonthly(
+                state.isMonthlyPremium()
+        );
+
         return state;
     }
 
-    public static PremiumState getPremiumState(List<Purchase> purchases) {
-        boolean yearlyPremium = false;
-        boolean monthlyPremium = false;
+    public static PremiumState getPremiumState(
+            List<Purchase> purchases
+    ) {
+
+        boolean premiumFound = false;
 
         if (purchases != null && !purchases.isEmpty()) {
+
             for (Purchase purchase : purchases) {
-                if (purchase.getPurchaseState() != Purchase.PurchaseState.PURCHASED) {
+
+                if (purchase.getPurchaseState()
+                        != Purchase.PurchaseState.PURCHASED) {
                     continue;
                 }
 
-                List<String> products = purchase.getProducts();
-                if (products.contains(Constants.PRODUCT_ID_PREMIUM)) {
-                    yearlyPremium = true;
-                }
-                if (products.contains(Constants.PRODUCT_ID_MONTHLY)) {
-                    monthlyPremium = true;
+                List<String> products =
+                        purchase.getProducts();
+
+                /*
+                 * New Google Play subscription:
+                 *
+                 * premium_subscription
+                 *
+                 * Both monthly and yearly use this
+                 * same Product ID.
+                 */
+                if (products.contains(
+                        Constants.PRODUCT_ID_PREMIUM
+                )) {
+
+                    premiumFound = true;
+
+                    break;
                 }
             }
         }
 
-        return new PremiumState(yearlyPremium, monthlyPremium);
+        /*
+         * We only know that the user has an active
+         * premium_subscription.
+         *
+         * We cannot distinguish monthly/yearly here
+         * from Purchase.getProducts().
+         */
+        return new PremiumState(
+                premiumFound,
+                premiumFound
+        );
     }
 
     public static void syncPremiumTopic(Context context, PrefManager prefManager) {

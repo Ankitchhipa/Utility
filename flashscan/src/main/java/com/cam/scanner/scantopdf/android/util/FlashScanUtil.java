@@ -609,6 +609,7 @@ public class FlashScanUtil {
             intent.setAction(Intent.ACTION_SEND);
             intent.putExtra(Intent.EXTRA_STREAM, uriList.get(0));
             mimeType = context.getContentResolver().getType(uriList.get(0));
+            intent.setDataAndType(uriList.get(0), mimeType);
         } else {
             intent.setAction(Intent.ACTION_SEND_MULTIPLE);
             intent.putParcelableArrayListExtra(Intent.EXTRA_STREAM, uriList);

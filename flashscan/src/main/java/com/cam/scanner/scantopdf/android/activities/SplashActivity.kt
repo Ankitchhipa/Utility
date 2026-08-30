@@ -14,6 +14,7 @@ import android.widget.TextView
 import com.android.billingclient.api.BillingClient
 import com.android.billingclient.api.BillingClientStateListener
 import com.android.billingclient.api.BillingResult
+import com.android.billingclient.api.PendingPurchasesParams
 import com.android.billingclient.api.Purchase
 import com.android.billingclient.api.PurchasesUpdatedListener
 import com.android.billingclient.api.QueryPurchasesParams
@@ -276,44 +277,97 @@ class SplashActivity : BaseActivity(), PurchasesUpdatedListener {
     }
 
     private fun connectBillingService() {
+
         billingClient = BillingClient.newBuilder(this)
-            .enablePendingPurchases(com.android.billingclient.api.PendingPurchasesParams.newBuilder().enableOneTimeProducts().build())
-            .setListener(this).build()
+            .enablePendingPurchases(
+                PendingPurchasesParams.newBuilder()
+                    .enableOneTimeProducts()
+                    .build()
+            )
+            .setListener(this)
+            .build()
 
-        billingClient!!.startConnection(object : BillingClientStateListener {
-            override fun onBillingSetupFinished(billingResult: BillingResult) {
-                if (billingResult.responseCode == BillingClient.BillingResponseCode.OK) {
-                    val params = QueryPurchasesParams.newBuilder()
-                        .setProductType(BillingClient.ProductType.SUBS)
-                        .build()
+        billingClient!!.startConnection(
+            object : BillingClientStateListener {
 
-                    billingClient!!.queryPurchasesAsync(params) { result, purchases ->
-                        if (result.responseCode == BillingClient.BillingResponseCode.OK) {
-                            var isPremiumFound = false
-                            var isMonthlyFound = false
+                override fun onBillingSetupFinished(
+                    billingResult: BillingResult
+                ) {
 
-                            for (purchase in purchases) {
-                                if (purchase.purchaseState == Purchase.PurchaseState.PURCHASED) {
-                                    val products = purchase.products
-                                    if (products.contains(Constants.PRODUCT_ID_PREMIUM)) {
-                                        isPremiumFound = true
-                                    }
-                                    if (products.contains(Constants.PRODUCT_ID_MONTHLY)) {
-                                        isMonthlyFound = true
+                    if (billingResult.responseCode ==
+                        BillingClient.BillingResponseCode.OK
+                    ) {
+
+                        val params =
+                            QueryPurchasesParams.newBuilder()
+                                .setProductType(
+                                    BillingClient.ProductType.SUBS
+                                )
+                                .build()
+
+                        billingClient!!.queryPurchasesAsync(
+                            params
+                        ) { result, purchases ->
+
+                            if (result.responseCode ==
+                                BillingClient.BillingResponseCode.OK
+                            ) {
+
+                                var isPremiumFound = false
+
+                                for (purchase in purchases) {
+
+                                    if (purchase.purchaseState ==
+                                        Purchase.PurchaseState.PURCHASED
+                                    ) {
+
+                                        val products =
+                                            purchase.products
+
+                                        /*
+                                         * Both monthly and yearly
+                                         * now return the same product ID:
+                                         *
+                                         * premium_subscription
+                                         */
+                                        if (products.contains(
+                                                Constants.PRODUCT_ID_PREMIUM
+                                            )
+                                        ) {
+
+                                            isPremiumFound = true
+
+                                            break
+                                        }
                                     }
                                 }
+
+                                /*
+                                 * We cannot determine monthly/yearly
+                                 * from purchase.products anymore because
+                                 * both use:
+                                 *
+                                 * premium_subscription
+                                 */
+                                prefManager!!.isPremiumYearly =
+                                    isPremiumFound
+
+                                prefManager!!.isPremiumMonthly =
+                                    isPremiumFound
+
+                                topicSubscription(
+                                    isPremiumFound
+                                )
                             }
-                            prefManager!!.isPremiumYearly = isPremiumFound
-                            prefManager!!.isPremiumMonthly = isMonthlyFound
-                            topicSubscription(isPremiumFound || isMonthlyFound)
                         }
                     }
                 }
-            }
 
-            override fun onBillingServiceDisconnected() {
+                override fun onBillingServiceDisconnected() {
+                    // Optional: reconnect later
+                }
             }
-        })
+        )
     }
 
     private fun topicSubscription(isPremiumFound: Boolean) {

@@ -353,9 +353,9 @@ public class ImageCropActivity extends BaseActivity implements View.OnClickListe
 
         warningDialog.setOnShowListener(dialogInterface -> {
             warningDialog.getButton(AlertDialog.BUTTON_POSITIVE)
-                    .setTextColor(ContextCompat.getColor(this, com.itl.commonres.R.color.black_text_color));
+                    .setTextColor(ContextCompat.getColor(this, R.color.black));
             warningDialog.getButton(AlertDialog.BUTTON_NEGATIVE)
-                    .setTextColor(ContextCompat.getColor(this, com.itl.commonres.R.color.black_text_color));
+                    .setTextColor(ContextCompat.getColor(this, R.color.black));
         });
         warningDialog.show();
     }
@@ -1122,7 +1122,7 @@ public class ImageCropActivity extends BaseActivity implements View.OnClickListe
             if (cropArr.size() == 1 || totalApplyFilterCount > 1) {
                 new SaveBMP().execute();
             } else if (totalApplyFilterCount == 1) {
-                new AlertDialog.Builder(this).setTitle(getString(R.string.warning)).setMessage(getString(R.string.apply_same_filter_msg)).setPositiveButton(getString(R.string.yes), (dialogInterface, i) -> {
+                AlertDialog filterDialog = new AlertDialog.Builder(this).setTitle(getString(R.string.warning)).setMessage(getString(R.string.apply_same_filter_msg)).setPositiveButton(getString(R.string.yes), (dialogInterface, i) -> {
                     progress_lay.setVisibility(View.VISIBLE);
                     AsyncTask.execute(() -> {
                         for (int k = 0; k < selectedImagesPathList.size(); k++) {
@@ -1137,7 +1137,12 @@ public class ImageCropActivity extends BaseActivity implements View.OnClickListe
                     });
                 }).setNegativeButton(getString(R.string.no), (dialogInterface, i) -> {
                     new SaveBMP().execute();
-                }).show();
+                }).create();
+                filterDialog.setOnShowListener(dialogInterface -> {
+                    filterDialog.getButton(AlertDialog.BUTTON_POSITIVE).setTextColor(ContextCompat.getColor(this, R.color.black));
+                    filterDialog.getButton(AlertDialog.BUTTON_NEGATIVE).setTextColor(ContextCompat.getColor(this, R.color.black));
+                });
+                filterDialog.show();
             } else {
                 new SaveBMP().execute();
             }
@@ -1181,8 +1186,8 @@ public class ImageCropActivity extends BaseActivity implements View.OnClickListe
         }).setNegativeButton(android.R.string.no, null).create();
 
         deleteDialog.setOnShowListener(dialog -> {
-            deleteDialog.getButton(AlertDialog.BUTTON_POSITIVE).setTextColor(Color.BLACK);
-            deleteDialog.getButton(AlertDialog.BUTTON_NEGATIVE).setTextColor(Color.BLACK);
+            deleteDialog.getButton(AlertDialog.BUTTON_POSITIVE).setTextColor(ContextCompat.getColor(this, R.color.black));
+            deleteDialog.getButton(AlertDialog.BUTTON_NEGATIVE).setTextColor(ContextCompat.getColor(this, R.color.black));
         });
         deleteDialog.show();
     }
@@ -1265,10 +1270,15 @@ public class ImageCropActivity extends BaseActivity implements View.OnClickListe
             cropImageView.setVisibility(View.INVISIBLE);
         } else {
             if (isAnyChanges) {
-                new AlertDialog.Builder(this).setMessage(getString(R.string.leave_without_changes)).setPositiveButton(getString(R.string.yes), (dialogInterface, i) -> {
+                AlertDialog exitDialog = new AlertDialog.Builder(this).setMessage(getString(R.string.leave_without_changes)).setPositiveButton(getString(R.string.yes), (dialogInterface, i) -> {
                     dialogInterface.dismiss();
                     finish();
-                }).setNegativeButton(getString(R.string.no), null).show();
+                }).setNegativeButton(getString(R.string.no), null).create();
+                exitDialog.setOnShowListener(dialogInterface -> {
+                    exitDialog.getButton(AlertDialog.BUTTON_POSITIVE).setTextColor(ContextCompat.getColor(this, R.color.black));
+                    exitDialog.getButton(AlertDialog.BUTTON_NEGATIVE).setTextColor(ContextCompat.getColor(this, R.color.black));
+                });
+                exitDialog.show();
             } else {
                 super.onBackPressed();
             }

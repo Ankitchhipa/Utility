@@ -95,6 +95,7 @@ import com.cam.scanner.scantopdf.android.util.FlashScanUtil
 import com.cam.scanner.scantopdf.android.util.PrefManager
 import com.cam.scanner.scantopdf.android.util.ScanConstants
 import com.cam.scanner.scantopdf.android.util.SubscribeToTopic
+import dagger.hilt.android.AndroidEntryPoint
 import com.google.android.gms.ads.AdListener
 import com.google.android.gms.ads.AdLoader
 import com.google.android.gms.ads.AdRequest
@@ -115,6 +116,7 @@ import com.zhihu.matisse.engine.impl.GlideEngine
 import java.io.File
 
 
+@AndroidEntryPoint
 class HomeActivity : BaseActivity(), View.OnClickListener, OnFetchingCompleted,
     OnItemSelectListener, PDFCreationCallback, FileOrFolderDeleteListener, FileOperationListener,
     OnOfferUrlChecked, PurchasesUpdatedListener, AdClosed,
@@ -127,7 +129,6 @@ class HomeActivity : BaseActivity(), View.OnClickListener, OnFetchingCompleted,
     private var fetchedFolderNamesList: MutableList<FileModel>? = ArrayList()
     private var fileModelAdapter: FileModelAdapter? = null
     private var favoriteDocumentsAdapter: FavoriteDocumentsAdapter? = null
-    private var prefManager: PrefManager? = null
     private var isPdfCreationForSharing = false
     private var dbHandler: DBHandler? = null
     private var billingClient: BillingClient? = null
@@ -198,7 +199,7 @@ class HomeActivity : BaseActivity(), View.OnClickListener, OnFetchingCompleted,
         initVars()
         
         //flashScanUtil?.updatePremiumLaunchCount()
-        showPremium()
+        //showPremium()
 
         if (Constants.IS_OWN_API_IMPLEMENT && deviceIdOfInstallTime == null) {
             registerToApi()
@@ -298,7 +299,7 @@ class HomeActivity : BaseActivity(), View.OnClickListener, OnFetchingCompleted,
         if (successMsg != null) {
             flashScanUtil!!.showSnackBar(findViewById(android.R.id.content), successMsg)
         }
-        showPremium()
+        //showPremium()
         //flashScanUtil?.updatePremiumLaunchCount()
     }
 
@@ -334,7 +335,7 @@ class HomeActivity : BaseActivity(), View.OnClickListener, OnFetchingCompleted,
         super.onResume()
         Log.i(TAG, "onResume")
 
-        showPremium()
+        //showPremium()
 //        showRecentsRv(fetchedFileList)
 //        plansVisibilityInNav()
 
@@ -348,15 +349,15 @@ class HomeActivity : BaseActivity(), View.OnClickListener, OnFetchingCompleted,
         Log.e(TAG, "isSplashAdShowStatus$isSplashAdShowStatus")
     }
 
-    private fun showPremium() {
-        if (prefManager!!.isPremium) {
-            binding.toolbar.ivPremiumCrown.visibility = View.VISIBLE
-            binding.homeLayout.adViewBannerContainer.visibility = View.GONE
-        } else {
-            binding.toolbar.ivPremiumCrown.visibility = View.GONE
-            // binding.homeLayout.adViewBannerContainer.visibility = View.VISIBLE
-        }
-    }
+//    private fun showPremium() {
+//        if (prefManager!!.isPremium) {
+//            binding.toolbar.ivPremiumCrown.visibility = View.VISIBLE
+//            binding.homeLayout.adViewBannerContainer.visibility = View.GONE
+//        } else {
+//            binding.toolbar.ivPremiumCrown.visibility = View.GONE
+//            // binding.homeLayout.adViewBannerContainer.visibility = View.VISIBLE
+//        }
+//    }
 
     override fun onNewIntent(intent: Intent) {
         super.onNewIntent(intent)
@@ -406,7 +407,6 @@ class HomeActivity : BaseActivity(), View.OnClickListener, OnFetchingCompleted,
 
     private fun initObjects() {
         flashScanUtil = FlashScanUtil(this)
-        prefManager = PrefManager(this)
         prefManager?.isSplashDone = true
 
         dbHandler = AppController.getINSTANCE().dbHandler

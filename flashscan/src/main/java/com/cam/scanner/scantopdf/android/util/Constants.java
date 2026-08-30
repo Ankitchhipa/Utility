@@ -219,12 +219,12 @@ public class Constants {
         String HOME = "HOME";
         String FREE = "free";
         String FREE_TEST = "free_test";
-        String PREMIUM_YEARLY = "premium_yearly";
-        String PREMIUM_YEARLY_TEST = "premium_yearly_test";
-        String PREMIUM_MONTHLY = "premium_monthly";
-        String PREMIUM_MONTHLY_TEST = "premium_monthly_test";
-        String OCR_MONTHLY = "ocr_monthly";
-        String OCR_MONTHLY_TEST = "ocr_monthly_test";
+        String PREMIUM_YEARLY = "yearly";
+        String PREMIUM_YEARLY_TEST = "yearly";
+        String PREMIUM_MONTHLY = "monthly";
+        String PREMIUM_MONTHLY_TEST = "monthly";
+        String OCR_MONTHLY = "trial-3days";
+        String OCR_MONTHLY_TEST = "trial-3days";
         String BOTH_PLANS = "both_plans";
         String BOTH_PLANS_TEST = "both_plans_test";
         String BOTH_PREMIUM = "both_premium";
@@ -265,13 +265,21 @@ public class Constants {
     public static final String PRODUCT_ID_AD_FREE = "com.utilify.boost.cleaner.android.adfree";
     public static final String PRODUCT_ID_WATERMARK_FREE_TEST = "test.flashscan.watermarkfree";
     public static final String PRODUCT_ID_WATERMARK_FREE = "com.utilify.boost.cleaner.android.watermarkfreepdf";
-    public static final String PRODUCT_ID_MONTHLY_TEST = "test.flashscan.premium_monthly";
-    public static final String PRODUCT_ID_MONTHLY = "com.utilify.boost.cleaner.android.premium_monthly";
-    public static final String PRODUCT_ID_PREMIUM_TEST = "test.flashscan.premium_yearly";
-    public static final String PRODUCT_ID_PREMIUM = "com.utilify.boost.cleaner.android.premium_yearly";
+    //public static final String PRODUCT_ID_MONTHLY_TEST = "test.flashscan.premium_monthly";
+    //public static final String PRODUCT_ID_MONTHLY = "com.utilify.boost.cleaner.android.premium_monthly";
+    //public static final String PRODUCT_ID_PREMIUM_TEST = "test.flashscan.premium_yearly";
+    //public static final String PRODUCT_ID_PREMIUM = "com.utilify.boost.cleaner.android.premium_yearly";
 //    public static final String PRODUCT_ID_PREMIUM_QUARTELY = "com.utilify.boost.cleaner.android.premium_yearly";
-    public static final String PRODUCT_ID_OCR_MONTH_TEST = "test.flashscan.ocr_month";
-    public static final String PRODUCT_ID_OCR_MONTH = "com.utilify.boost.cleaner.android.ocr_month";
+    //public static final String PRODUCT_ID_OCR_MONTH_TEST = "test.flashscan.ocr_month";
+    //public static final String PRODUCT_ID_OCR_MONTH = "com.utilify.boost.cleaner.android.ocr_month";
+
+
+    public static final String PRODUCT_ID_PREMIUM = "premium_subscription";
+
+    public static final String BASE_PLAN_MONTHLY = "monthly";
+    public static final String BASE_PLAN_YEARLY = "yearly";
+
+    public static final String OFFER_TRIAL_3_DAYS = "trial-3days";
 
     public static final int REQUEST_CODE_PREMIUM_YEALY = 125;
     public static final int REQUEST_CODE_OCR_MONTHLY = 126;
