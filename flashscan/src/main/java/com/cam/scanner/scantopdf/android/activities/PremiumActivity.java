@@ -181,6 +181,16 @@ public class PremiumActivity extends AppCompatActivity
 
             flActivityPremium.setVisibility(View.GONE);
             flNoInternet.setVisibility(View.VISIBLE);
+
+            View retry = findViewById(R.id.btn_retry_no_internet);
+            retry.setVisibility(View.VISIBLE);
+            retry.setOnClickListener(v -> {
+                if (util.isConnectingToInternet()) {
+                    recreate();
+                } else {
+                    Toast.makeText(this, R.string.no_internet_connection, Toast.LENGTH_SHORT).show();
+                }
+            });
         }
 
         setFeatureList();
