@@ -4,7 +4,7 @@
     android:layout_width="match_parent"
     android:layout_height="match_parent"
     android:animateLayoutChanges="true"
-    android:background="@android:color/white">
+    android:background="@color/ui_bg">
 
     <RelativeLayout
         android:id="@+id/layout_one"
@@ -20,7 +20,7 @@
             <LinearLayout
                 android:layout_width="match_parent"
                 android:layout_height="wrap_content"
-                android:background="@color/sidebar_header_color"
+                android:background="@color/ui_bg"
                 android:orientation="vertical">
 
                 <include
@@ -31,9 +31,16 @@
                     android:id="@+id/juncscreen_toplayout"
                     android:layout_width="match_parent"
                     android:layout_height="wrap_content"
+                    android:layout_marginStart="@dimen/ui_screen_padding"
+                    android:layout_marginTop="@dimen/ui_space_s"
+                    android:layout_marginEnd="@dimen/ui_screen_padding"
+                    android:layout_marginBottom="@dimen/ui_space_m"
+                    android:background="@drawable/ui_bg_hero_round"
+                    android:elevation="6dp"
                     android:gravity="center"
                     android:orientation="vertical"
-                    android:paddingBottom="@dimen/margin_15">
+                    android:paddingTop="22dp"
+                    android:paddingBottom="22dp">
 
 
                     <LinearLayout
@@ -49,9 +56,9 @@
                             android:layout_height="wrap_content"
                             android:includeFontPadding="false"
                             android:text="0"
-                            android:textColor="@color/colorPrimaryDark"
+                            android:textColor="@color/ui_on_brand"
                             android:textSize="@dimen/_11ssp"
-                            app:fontFamily="@font/roboto_medium" />
+                            app:fontFamily="@font/pop_bold" />
 
                         <RelativeLayout
                             android:layout_width="wrap_content"
@@ -66,9 +73,9 @@
                                 android:layout_marginStart="@dimen/margin_2"
                                 android:includeFontPadding="false"
                                 android:text="@string/str_mb"
-                                android:textColor="@color/txt_color"
+                                android:textColor="@color/ui_on_brand"
                                 android:textSize="@dimen/_11ssp"
-                                app:fontFamily="@font/roboto_medium" />
+                                app:fontFamily="@font/pop_bold" />
 
                             <TextView
                                 android:layout_width="wrap_content"
@@ -76,7 +83,7 @@
                                 android:layout_below="@+id/junkdisplay_sizetv_unit"
                                 android:includeFontPadding="false"
                                 android:text=""
-                                android:textColor="@color/txt_color" />
+                                android:textColor="@color/ui_on_brand" />
                         </RelativeLayout>
 
 
@@ -88,10 +95,11 @@
                         android:layout_width="wrap_content"
                         android:layout_height="wrap_content"
                         android:text="@string/str_junk_found"
-                        android:textColor="@color/text_color"
-                        android:textSize="@dimen/_14ssp"
+                        android:alpha="0.9"
+                        android:textColor="@color/ui_on_brand"
+                        android:textSize="15sp"
                         android:includeFontPadding="false"
-                        app:fontFamily="@font/roboto_regular" />
+                        app:fontFamily="@font/pop_medium" />
 
                 </LinearLayout>
 

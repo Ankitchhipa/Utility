@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Strings for the shared Utilify design system, visible to every module. -->
+<resources>
+    <string name="ui_clean_tools">Clean up</string>
+    <string name="ui_more_tools">More tools</string>
+    <string name="ui_open">Open</string>
+</resources>

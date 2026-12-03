@@ -65,7 +65,7 @@
             android:layout_width="match_parent"
             android:layout_height="@dimen/margin_40"
             android:layout_marginTop="@dimen/margin_20"
-            android:background="@drawable/button_bg_blue_bottom">
+            android:background="@drawable/round_btn_bg">
 
             <TextView
                 android:id="@+id/iv_back"

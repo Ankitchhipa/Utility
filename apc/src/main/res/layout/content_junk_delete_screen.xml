@@ -18,6 +18,11 @@
             android:layout_height="match_parent"
             android:animateLayoutChanges="true"
             android:groupIndicator="@null"
+            android:divider="@null"
+            android:dividerHeight="0dp"
+            android:childDivider="@android:color/transparent"
+            android:paddingTop="4dp"
+            android:clipToPadding="false"
             android:scrollbars="none" />
     </LinearLayout>
 
@@ -85,8 +90,8 @@
                 android:layout_marginHorizontal="@dimen/_10sdp"
                 android:text="CLEAN JUNK"
                 android:textColor="@android:color/white"
-                android:textSize="@dimen/_13ssp"
-                app:fontFamily="@font/roboto_medium" />
+                android:textSize="16sp"
+                app:fontFamily="@font/pop_semi_bold" />
         </LinearLayout>
         <!--<Button
             android:id="@+id/junkclean_btn"

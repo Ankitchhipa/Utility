@@ -190,7 +190,8 @@
         android:layout_marginHorizontal="@dimen/_10sdp"
         android:layout_marginTop="@dimen/margin_1"
         android:layout_marginBottom="@dimen/_10sdp"
-        android:background="@color/sidebar_header_color"
+        android:background="@drawable/ui_bg_pill"
+        android:backgroundTint="@color/ui_brand_soft"
         android:gravity="center"
         android:visibility="gone">
 
@@ -210,7 +211,7 @@
             android:fontFamily="@string/font_family_regular"
             android:gravity="center"
             android:text="@string/upgrade_to_ad_free"
-            android:textColor="@color/txt_color"
+            android:textColor="@color/ui_brand"
             android:textSize="@dimen/font_16" />
     </LinearLayout>
 </LinearLayout>

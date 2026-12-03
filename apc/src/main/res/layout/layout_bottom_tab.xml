@@ -2,7 +2,9 @@
 <LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
     xmlns:app="http://schemas.android.com/apk/res-auto"
     android:layout_width="match_parent"
-    android:layout_height="?attr/actionBarSize"
+    android:layout_height="64dp"
+    android:background="@color/ui_surface"
+    android:elevation="8dp"
     android:orientation="vertical">
 
     <LinearLayout
@@ -29,14 +31,14 @@
                 android:layout_width="wrap_content"
                 android:layout_height="wrap_content"
                 android:drawableTop="@drawable/ic_btm_home"
-                android:drawablePadding="@dimen/margin_2"
+                android:drawablePadding="4dp"
                 android:gravity="center"
                 android:paddingTop="@dimen/margin_1"
                 android:text="@string/str_home"
-                android:textAllCaps="true"
+                android:textAllCaps="false"
                 android:textColor="@color/grayseperator"
-                android:textSize="@dimen/font_11"
-                app:fontFamily="@font/roboto_medium" />
+                android:textSize="11sp"
+                app:fontFamily="@font/pop_medium" />
         </LinearLayout>
 
         <LinearLayout
@@ -58,14 +60,14 @@
                 android:layout_width="wrap_content"
                 android:layout_height="wrap_content"
                 android:drawableTop="@drawable/ic_btm_security"
-                android:drawablePadding="@dimen/margin_2"
+                android:drawablePadding="4dp"
                 android:gravity="center"
                 android:paddingTop="@dimen/margin_1"
                 android:text="@string/str_samllsecurity"
-                android:textAllCaps="true"
+                android:textAllCaps="false"
                 android:textColor="@color/grayseperator"
-                android:textSize="@dimen/font_11"
-                app:fontFamily="@font/roboto_medium" />
+                android:textSize="11sp"
+                app:fontFamily="@font/pop_medium" />
         </LinearLayout>
 
         <LinearLayout
@@ -87,14 +89,14 @@
                 android:layout_width="wrap_content"
                 android:layout_height="wrap_content"
                 android:drawableTop="@drawable/ic_btm_freeupspace"
-                android:drawablePadding="@dimen/margin_2"
+                android:drawablePadding="4dp"
                 android:gravity="center"
                 android:paddingTop="@dimen/margin_1"
                 android:text="@string/str_morespacesmall"
-                android:textAllCaps="true"
+                android:textAllCaps="false"
                 android:textColor="@color/grayseperator"
-                android:textSize="@dimen/font_11"
-                app:fontFamily="@font/roboto_medium" />
+                android:textSize="11sp"
+                app:fontFamily="@font/pop_medium" />
 
         </LinearLayout>
 
@@ -116,14 +118,14 @@
                 android:layout_width="wrap_content"
                 android:layout_height="wrap_content"
                 android:drawableTop="@drawable/ic_btm_toolbox"
-                android:drawablePadding="@dimen/margin_2"
+                android:drawablePadding="4dp"
                 android:gravity="center"
                 android:paddingTop="@dimen/margin_1"
                 android:text="@string/str_smalltools"
-                android:textAllCaps="true"
+                android:textAllCaps="false"
                 android:textColor="@color/grayseperator"
-                android:textSize="@dimen/font_11"
-                app:fontFamily="@font/roboto_medium" />
+                android:textSize="11sp"
+                app:fontFamily="@font/pop_medium" />
         </LinearLayout>
 
     </LinearLayout>

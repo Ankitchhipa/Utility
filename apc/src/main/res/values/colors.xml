@@ -1,12 +1,12 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
     <color name="colorPrimary">@color/dark_blue</color>
-    <color name="colorPrimaryDark">#014796</color>
+    <color name="colorPrimaryDark">@color/ui_brand</color>
     <color name="toolbar_color">@color/dark_blue</color>
     <!--<color name="colorPrimary">#2b5aa8</color>
-    <color name="colorPrimaryDark">#2b5aa8</color>-->
+    <color name="colorPrimaryDark">@color/ui_brand</color>-->
 
-    <color name="colorAccent">#303F9F</color>
+    <color name="colorAccent">@color/ui_brand</color>
     <color name="aboutus_color">#1c9c99</color>
     <color name="white">#FFFFFF</color>
     <color name="colorRipple">#d6dbee</color>
@@ -20,8 +20,8 @@
     <color name="list_item_sub_header_color">#535353</color>
     <color name="grey_hex_de">#ebf0ef</color>
     <color name="toplayout_color">#fff</color>
-    <color name="grayseperator">#8f8f8f</color>
-    <color name="bg_default">#ECF0EF</color>
+    <color name="grayseperator">@color/ui_text_tertiary</color>
+    <color name="bg_default">@color/ui_bg</color>
     <color name="grey">#757575</color>
 
     <color name="green_300">@color/card_green</color>
@@ -42,10 +42,10 @@
     <color name="rippelColor">#0099CC</color>
     <color name="border">#ddd</color>
     <color name="seprator_color">#C8C7CC</color>
-    <color name="text_color">#202b65</color>
+    <color name="text_color">@color/ui_text_primary</color>
     <color name="toolbar_txt">#263169</color>
-    <color name="sidebar_header_color">#eaf6ff</color>
-    <color name="txt_color">#202b65</color>
+    <color name="sidebar_header_color">#EEF4FD</color>
+    <color name="txt_color">@color/ui_text_primary</color>
     <color name="start_dot_color">#81c3f1</color>
     <color name="ad_border_color">#c7e2f5</color>
 

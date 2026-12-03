@@ -5,7 +5,7 @@
     xmlns:tools="http://schemas.android.com/tools"
     android:layout_width="match_parent"
     android:layout_height="match_parent"
-    android:background="@android:color/white"
+    android:background="@color/ui_bg"
     android:orientation="vertical"
     tools:showIn="@layout/activity_cpu_cooler_result">
 
@@ -13,7 +13,7 @@
         android:id="@+id/ll_top"
         android:layout_width="match_parent"
         android:layout_height="wrap_content"
-        android:background="@color/sidebar_header_color"
+        android:background="@color/ui_bg"
         android:orientation="vertical">
 
         <include
@@ -88,7 +88,7 @@
             android:id="@+id/cpucollerfirst_toplayout"
             android:layout_width="match_parent"
             android:layout_height="wrap_content"
-            android:background="@color/sidebar_header_color">
+            android:background="@color/ui_bg">
 
 
             <LinearLayout
@@ -234,7 +234,7 @@
             android:id="@+id/upper_layout_top"
             android:layout_width="match_parent"
             android:layout_height="wrap_content"
-            android:background="@color/sidebar_header_color"
+            android:background="@color/ui_bg"
             android:orientation="vertical">
 
             <TextView
@@ -245,9 +245,9 @@
                 android:gravity="center"
                 android:includeFontPadding="false"
                 android:text="45 \u2103"
-                android:textColor="@color/text_color"
-                android:textSize="@dimen/_14ssp"
-                app:fontFamily="@font/roboto_medium" />
+                android:textColor="@color/ui_text_primary"
+                android:textSize="22sp"
+                app:fontFamily="@font/pop_bold" />
 
             <TextView
                 android:id="@+id/tv_resultmessage"
@@ -256,11 +256,12 @@
                 android:layout_gravity="center"
                 android:gravity="center"
                 android:includeFontPadding="false"
+                android:layout_marginHorizontal="@dimen/ui_screen_padding"
                 android:layout_marginVertical="@dimen/_8sdp"
-                android:textSize="@dimen/_14ssp"
+                android:textSize="16sp"
                 android:text="@string/str_cool_down_complete"
-                android:textColor="@color/text_color"
-                app:fontFamily="@font/roboto_regular" />
+                android:textColor="@color/ui_text_secondary"
+                app:fontFamily="@font/pop_medium" />
         </LinearLayout>
     </LinearLayout>
 

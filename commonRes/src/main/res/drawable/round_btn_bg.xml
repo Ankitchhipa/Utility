@@ -1,5 +1,11 @@
 <?xml version="1.0" encoding="utf-8"?>
-<shape xmlns:android="http://schemas.android.com/apk/res/android" android:shape="rectangle">
-    <corners android:radius="@dimen/_100sdp"/>
-    <solid android:color="@color/toolbar_color"/>
-</shape>
+<!-- Primary pill button (white text): brand gradient with ripple.
+     Was toolbar_color, which is white, so these buttons were invisible. -->
+<ripple xmlns:android="http://schemas.android.com/apk/res/android" android:color="#40FFFFFF">
+    <item>
+        <shape android:shape="rectangle">
+            <corners android:radius="100dp" />
+            <gradient android:angle="0" android:endColor="@color/ui_brand_end" android:startColor="@color/ui_brand_start" />
+        </shape>
+    </item>
+</ripple>

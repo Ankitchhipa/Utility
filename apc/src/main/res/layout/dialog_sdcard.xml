@@ -206,7 +206,7 @@
             android:layout_width="0dp"
             android:layout_height="match_parent"
             android:layout_weight="1"
-            android:background="@drawable/button_bg_left">
+            android:background="@drawable/round_btn_bg">
 
             <TextView
                 android:id="@+id/ll_no_txt"
@@ -229,7 +229,7 @@
             android:layout_width="0dp"
             android:layout_height="match_parent"
             android:layout_weight="1"
-            android:background="@drawable/button_bg_right">
+            android:background="@drawable/round_btn_bg">
 
             <TextView
                 android:id="@+id/ll_yes_txt"

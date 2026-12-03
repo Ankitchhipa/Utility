@@ -1,10 +1,11 @@
 <?xml version="1.0" encoding="utf-8"?>
+<!-- Cleaner home: "More tools" cards plus the ad slots HomeFragment fills. -->
 <LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
     xmlns:app="http://schemas.android.com/apk/res-auto"
     android:id="@+id/layout_bottommodules"
     android:layout_width="match_parent"
-    android:layout_height="match_parent"
-    android:background="@android:color/white"
+    android:layout_height="wrap_content"
+    android:background="@android:color/transparent"
     android:orientation="vertical">
 
     <com.google.android.gms.ads.nativead.NativeAdView
@@ -20,480 +21,146 @@
         android:layout_margin="8dp"
         android:visibility="gone" />
 
-    <RelativeLayout
+    <LinearLayout
+        android:id="@+id/llNativeAdViewMain"
         android:layout_width="match_parent"
-        android:layout_height="wrap_content">
+        android:layout_height="@dimen/_130sdp"
+        android:layout_marginStart="@dimen/ui_screen_padding"
+        android:layout_marginEnd="@dimen/ui_screen_padding"
+        android:layout_marginBottom="12dp"
+        android:background="@drawable/ui_bg_tile"
+        android:orientation="horizontal"
+        android:visibility="gone">
 
-        <LinearLayout
-            android:id="@+id/llNativeAdViewMain"
+        <FrameLayout
+            android:id="@+id/customNativeAdFrame"
             android:layout_width="match_parent"
-            android:layout_height="@dimen/_130sdp"
-            android:orientation="horizontal"
-            android:paddingBottom="@dimen/margin_10">
+            android:layout_height="match_parent" />
+    </LinearLayout>
 
+    <View
+        android:id="@+id/ad_divider"
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:visibility="gone" />
 
-            <RelativeLayout
-                android:layout_width="match_parent"
-                android:layout_height="match_parent"
-                android:layout_weight=".8"
-                android:background="@android:color/white"
-                android:orientation="horizontal"
-                android:paddingTop="@dimen/margin_14">
+    <LinearLayout
+        android:id="@+id/bottom_card_app_organizer"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginStart="@dimen/ui_screen_padding"
+        android:layout_marginEnd="@dimen/ui_screen_padding"
+        android:layout_marginBottom="12dp"
+        android:background="@drawable/ui_bg_tile"
+        android:clickable="true"
+        android:focusable="true"
+        android:foreground="?attr/selectableItemBackground"
+        android:gravity="center_vertical"
+        android:orientation="horizontal"
+        android:padding="16dp"
+        android:stateListAnimator="@animator/ui_press_scale">
 
-                <!-- <ImageView
-                     android:layout_width="@dimen/_45sdp"
-                     android:layout_height="@dimen/_45sdp"
-                     android:src="@drawable/ad_icon"
-                     android:layout_centerHorizontal="true"/>-->
+        <FrameLayout
+            android:layout_width="56dp"
+            android:layout_height="56dp"
+            android:background="@drawable/ui_bg_icon_tile"
+            android:backgroundTint="@color/ui_brand_soft">
 
-                <TextView
-                    android:layout_width="@dimen/_45sdp"
-                    android:layout_height="@dimen/_45sdp"
-                    android:layout_centerHorizontal="true"
-                    android:background="@drawable/circle_ad_blue"
-                    android:gravity="center"
-                    android:text="AD"
-                    android:textColor="@color/white"
-                    android:textSize="@dimen/_20sdp" />
-
-            </RelativeLayout>
-
-            <FrameLayout
-                android:id="@+id/customNativeAdFrame"
-                android:layout_width="match_parent"
-                android:layout_height="match_parent"
+            <ImageView
+                android:layout_width="34dp"
+                android:layout_height="34dp"
                 android:layout_gravity="center"
-                android:layout_weight=".3"
-                android:background="@android:color/white"
-                android:orientation="vertical">
-
-            </FrameLayout>
-
-        </LinearLayout>
-
-        <View
-            android:id="@+id/ad_divider"
-            android:layout_width="match_parent"
-            android:layout_height="wrap_content"
-            android:layout_alignParentStart="true"
-            android:layout_alignParentBottom="true"
-            android:layout_marginBottom="0dp"
-            android:background="@drawable/divider_shadow" />
-
-    </RelativeLayout>
-
-    <!--  <RelativeLayout
-          android:layout_width="match_parent"
-          android:layout_height="wrap_content">
-
-          <LinearLayout
-              android:id="@+id/gamebooster_card"
-              android:layout_width="match_parent"
-              android:layout_height="wrap_content"
-              android:orientation="horizontal"
-              android:paddingTop="@dimen/margin_14"
-              android:paddingBottom="@dimen/margin_10">
-
-              <RelativeLayout
-                  android:layout_width="match_parent"
-                  android:layout_height="match_parent"
-                  android:layout_weight=".8"
-                  android:background="@android:color/white"
-                  android:orientation="horizontal">
-
-                  <ImageView
-                      android:layout_width="wrap_content"
-                      android:layout_height="wrap_content"
-                      android:layout_centerHorizontal="true"
-                      android:src="@drawable/gamebooster_hm" />
-              </RelativeLayout>
-
-              <LinearLayout
-                  android:layout_width="match_parent"
-                  android:layout_height="wrap_content"
-                  android:layout_gravity="center"
-                  android:layout_weight=".3"
-                  android:background="@android:color/white"
-                  android:orientation="vertical"
-                  android:paddingStart="@dimen/margin_5"
-                  android:paddingLeft="@dimen/margin_5">
-
-                  <TextView
-                      android:layout_width="wrap_content"
-                      android:layout_height="wrap_content"
-                      android:layout_marginStart="@dimen/margin_8"
-                      android:text="@string/str_game_boost"
-                      android:textColor="@color/txt_color"
-                      android:textSize="@dimen/font_16"
-                      android:textStyle="bold" />
-
-                  <TextView
-                      android:layout_width="wrap_content"
-                      android:layout_height="wrap_content"
-                      android:layout_marginTop="@dimen/margin_5"
-                      android:lineSpacingExtra="1dp"
-                      android:paddingLeft="@dimen/margin_8"
-                      android:paddingRight="@dimen/margin_8"
-                      android:text="@string/str_gameboost_description"
-                      android:textColor="@color/grayseperator"
-                      android:textSize="@dimen/font_14" />
-
-                  <TextView
-                      android:layout_width="wrap_content"
-                      android:layout_height="wrap_content"
-                      android:layout_gravity="end"
-                      android:layout_marginTop="@dimen/margin_8"
-                      android:layout_marginEnd="@dimen/margin_14"
-                      android:layout_marginBottom="@dimen/margin_6"
-                      android:text="@string/str_boostnow"
-                      android:textAllCaps="true"
-                      android:textColor="@color/colorPrimaryDark"
-                      android:textSize="@dimen/font_14"
-                      android:textStyle="bold" />
-
-              </LinearLayout>
-
-          </LinearLayout>
-
-          <View
-              android:layout_width="match_parent"
-              android:layout_height="wrap_content"
-              android:layout_alignParentStart="true"
-              android:layout_alignParentBottom="true"
-              android:layout_marginBottom="0dp"
-              android:background="@drawable/divider_shadow" />
-
-      </RelativeLayout>-->
-
-    <!-- <RelativeLayout
-         android:id="@+id/rlBattery"
-         android:layout_width="match_parent"
-         android:layout_height="wrap_content">
-
-         <LinearLayout
-             android:id="@+id/rl_battery_saver"
-             android:layout_width="match_parent"
-             android:layout_height="wrap_content"
-             android:orientation="horizontal"
-             android:paddingTop="@dimen/margin_14"
-             android:paddingBottom="@dimen/margin_10">
-
-             <RelativeLayout
-                 android:layout_width="match_parent"
-                 android:layout_height="match_parent"
-                 android:layout_weight=".8"
-                 android:background="@android:color/white"
-                 android:orientation="horizontal">
-
-                 <ImageView
-                     android:layout_width="wrap_content"
-                     android:layout_height="wrap_content"
-                     android:layout_centerHorizontal="true"
-                     android:src="@drawable/battery_saver" />
-             </RelativeLayout>
-
-             <LinearLayout
-                 android:layout_width="match_parent"
-                 android:layout_height="wrap_content"
-                 android:layout_gravity="center"
-                 android:layout_weight=".3"
-                 android:background="@android:color/white"
-                 android:orientation="vertical"
-                 android:paddingStart="@dimen/margin_5"
-                 android:paddingLeft="@dimen/margin_5">
-
-                 <TextView
-                     android:layout_width="wrap_content"
-                     android:layout_height="wrap_content"
-                     android:layout_marginStart="@dimen/margin_8"
-                     android:text="@string/str_battery_saver"
-                     android:textColor="@color/txt_color"
-                     android:textSize="@dimen/font_16"
-                     android:textStyle="bold" />
-
-                 <TextView
-                     android:layout_width="wrap_content"
-                     android:layout_height="wrap_content"
-                     android:layout_marginTop="@dimen/margin_5"
-                     android:lineSpacingExtra="1dp"
-                     android:paddingLeft="@dimen/margin_8"
-                     android:paddingRight="@dimen/margin_8"
-                     android:text="@string/str_batterysaver_description"
-                     android:textColor="@color/grayseperator"
-                     android:textSize="@dimen/font_14" />
-
-                 <TextView
-                     android:layout_width="wrap_content"
-                     android:layout_height="wrap_content"
-                     android:layout_gravity="end"
-                     android:layout_marginTop="@dimen/margin_8"
-                     android:layout_marginEnd="@dimen/margin_14"
-                     android:layout_marginBottom="@dimen/margin_6"
-                     android:text="@string/str_savenow"
-                     android:textAllCaps="true"
-                     android:textColor="@color/colorPrimaryDark"
-                     android:textSize="@dimen/font_14"
-                     android:textStyle="bold" />
-
-             </LinearLayout>
-
-         </LinearLayout>
-
-         <View
-             android:layout_width="match_parent"
-             android:layout_height="wrap_content"
-             android:layout_alignParentStart="true"
-             android:layout_alignParentBottom="true"
-             android:layout_marginBottom="0dp"
-             android:background="@drawable/divider_shadow" />
-
-     </RelativeLayout>-->
-
-    <RelativeLayout
-        android:layout_width="match_parent"
-        android:layout_height="wrap_content">
+                android:scaleType="fitCenter"
+                android:src="@drawable/app_organizer" />
+        </FrameLayout>
 
         <LinearLayout
-            android:id="@+id/bottom_card_app_organizer"
-            android:layout_width="match_parent"
+            android:layout_width="0dp"
             android:layout_height="wrap_content"
-            android:orientation="horizontal"
-            android:paddingTop="@dimen/margin_14"
-            android:paddingBottom="@dimen/margin_10">
+            android:layout_marginStart="14dp"
+            android:layout_weight="1"
+            android:orientation="vertical">
 
-            <RelativeLayout
-                android:layout_width="match_parent"
-                android:layout_height="match_parent"
-                android:layout_weight=".8"
-                android:background="@android:color/white"
-                android:orientation="horizontal">
-
-
-                <ImageView
-                    android:layout_width="wrap_content"
-                    android:layout_height="wrap_content"
-                    android:layout_centerHorizontal="true"
-                    android:src="@drawable/app_organizer" />
-            </RelativeLayout>
-
-            <LinearLayout
-                android:layout_width="match_parent"
+            <androidx.appcompat.widget.AppCompatTextView
+                style="@style/UI.Text.Title"
+                android:layout_width="wrap_content"
                 android:layout_height="wrap_content"
-                android:layout_weight=".3"
-                android:background="@color/white"
-                android:orientation="vertical"
-                android:paddingStart="@dimen/margin_5"
-                android:paddingLeft="@dimen/margin_5">
+                android:text="@string/str_app_manager" />
 
-                <androidx.appcompat.widget.AppCompatTextView
-                    android:layout_width="wrap_content"
-                    android:layout_height="wrap_content"
-                    android:paddingStart="@dimen/margin_8"
-                    android:paddingLeft="@dimen/margin_8"
-                    android:text="@string/str_app_manager"
-                    android:textColor="@color/black"
-                    android:textSize="@dimen/font_16"
-                    app:fontFamily="@font/roboto_medium" />
-
-                <androidx.appcompat.widget.AppCompatTextView
-
-                    android:layout_width="wrap_content"
-                    android:layout_height="wrap_content"
-                    android:layout_marginTop="@dimen/margin_5"
-                    android:lineSpacingExtra="1dp"
-                    android:paddingLeft="@dimen/margin_8"
-                    android:paddingRight="@dimen/margin_8"
-                    android:text="@string/str_apporgenizer"
-                    android:textColor="@color/grey"
-                    android:textSize="@dimen/font_14"
-                    app:fontFamily="@font/roboto_regular" />
-
-                <TextView
-
-                    android:layout_width="wrap_content"
-                    android:layout_height="wrap_content"
-                    android:layout_gravity="end"
-                    android:layout_marginTop="@dimen/margin_8"
-                    android:layout_marginEnd="@dimen/margin_14"
-                    android:layout_marginBottom="@dimen/margin_6"
-                    android:text="@string/str_protect_now"
-                    android:textColor="@color/colorPrimaryDark"
-                    android:textSize="@dimen/font_13"
-                    app:fontFamily="@font/roboto_bold" />
-
-            </LinearLayout>
-
+            <androidx.appcompat.widget.AppCompatTextView
+                style="@style/UI.Text.Caption"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="4dp"
+                android:maxLines="2"
+                android:text="@string/str_apporgenizer" />
         </LinearLayout>
 
-        <View
-            android:layout_width="match_parent"
-            android:layout_height="wrap_content"
-            android:layout_alignParentBottom="true"
-            android:background="@drawable/divider_shadow" />
-    </RelativeLayout>
+        <ImageView
+            android:layout_width="22dp"
+            android:layout_height="22dp"
+            android:layout_marginStart="8dp"
+            android:src="@drawable/ui_ic_chevron_right"
+            app:tint="@color/ui_brand" />
+    </LinearLayout>
 
-    <!--  <RelativeLayout
-          android:layout_width="match_parent"
-          android:layout_height="wrap_content">
-
-          <LinearLayout
-              android:id="@+id/bottom_card_cpucooler"
-              android:layout_width="match_parent"
-              android:layout_height="wrap_content"
-              android:orientation="horizontal"
-              android:paddingTop="@dimen/margin_14"
-              android:paddingBottom="@dimen/margin_10">
-
-
-              <RelativeLayout
-                  android:layout_width="match_parent"
-                  android:layout_height="match_parent"
-                  android:layout_weight=".8"
-                  android:background="@android:color/white"
-                  android:orientation="horizontal">
-
-
-                  <ImageView
-                      android:layout_width="wrap_content"
-                      android:layout_height="wrap_content"
-                      android:layout_centerHorizontal="true"
-                      android:src="@drawable/dg_cpu_colored" />
-              </RelativeLayout>
-
-              <LinearLayout
-                  android:layout_width="match_parent"
-                  android:layout_height="wrap_content"
-                  android:layout_weight=".3"
-                  android:background="@color/white"
-                  android:orientation="vertical"
-                  android:paddingStart="@dimen/margin_5"
-                  android:paddingLeft="@dimen/margin_5">
-
-                  <TextView
-                      android:layout_width="wrap_content"
-                      android:layout_height="wrap_content"
-                      android:paddingStart="@dimen/margin_8"
-                      android:paddingLeft="@dimen/margin_8"
-                      android:text="@string/str_cpu_cooler"
-                      android:textColor="@color/txt_color"
-                      android:textSize="@dimen/font_16"
-                      android:textStyle="bold" />
-
-                  <TextView
-
-                      android:layout_width="wrap_content"
-                      android:layout_height="wrap_content"
-                      android:layout_marginTop="@dimen/margin_5"
-                      android:lineSpacingExtra="1dp"
-                      android:paddingLeft="@dimen/margin_8"
-                      android:paddingRight="@dimen/margin_8"
-                      android:text="@string/str_txt_cpu_cooler"
-                      android:textColor="@color/grayseperator"
-                      android:textSize="@dimen/font_14" />
-
-                  <TextView
-
-                      android:layout_width="wrap_content"
-                      android:layout_height="wrap_content"
-                      android:layout_gravity="end"
-                      android:layout_marginTop="@dimen/margin_8"
-                      android:layout_marginEnd="@dimen/margin_14"
-                      android:layout_marginBottom="@dimen/margin_6"
-                      android:text="@string/str_cool_down"
-                      android:textAllCaps="true"
-                      android:textColor="@color/colorPrimaryDark"
-                      android:textSize="@dimen/font_14"
-                      android:textStyle="bold" />
-
-              </LinearLayout>
-          </LinearLayout>
-
-          <View
-              android:layout_width="match_parent"
-              android:layout_height="wrap_content"
-              android:layout_alignParentBottom="true"
-              android:background="@drawable/divider_shadow" />
-      </RelativeLayout>-->
-
-
-    <RelativeLayout
+    <LinearLayout
+        android:id="@+id/bottom_card_large_files"
         android:layout_width="match_parent"
-        android:layout_height="wrap_content">
+        android:layout_height="wrap_content"
+        android:layout_marginStart="@dimen/ui_screen_padding"
+        android:layout_marginEnd="@dimen/ui_screen_padding"
+        android:layout_marginBottom="12dp"
+        android:background="@drawable/ui_bg_tile"
+        android:clickable="true"
+        android:focusable="true"
+        android:foreground="?attr/selectableItemBackground"
+        android:gravity="center_vertical"
+        android:orientation="horizontal"
+        android:padding="16dp"
+        android:stateListAnimator="@animator/ui_press_scale">
+
+        <FrameLayout
+            android:layout_width="56dp"
+            android:layout_height="56dp"
+            android:background="@drawable/ui_bg_icon_tile"
+            android:backgroundTint="@color/ui_pro_soft">
+
+            <ImageView
+                android:layout_width="34dp"
+                android:layout_height="34dp"
+                android:layout_gravity="center"
+                android:scaleType="fitCenter"
+                android:src="@drawable/large_file" />
+        </FrameLayout>
 
         <LinearLayout
-            android:id="@+id/bottom_card_large_files"
-            android:layout_width="match_parent"
+            android:layout_width="0dp"
             android:layout_height="wrap_content"
-            android:orientation="horizontal"
-            android:paddingTop="@dimen/margin_14"
-            android:paddingBottom="@dimen/margin_10">
+            android:layout_marginStart="14dp"
+            android:layout_weight="1"
+            android:orientation="vertical">
 
-            <RelativeLayout
-                android:layout_width="match_parent"
-                android:layout_height="match_parent"
-                android:layout_weight=".8"
-                android:background="@android:color/white"
-                android:orientation="horizontal">
-
-                <ImageView
-                    android:layout_width="wrap_content"
-                    android:layout_height="wrap_content"
-                    android:layout_centerHorizontal="true"
-                    android:src="@drawable/large_file" />
-            </RelativeLayout>
-
-            <LinearLayout
-                android:layout_width="match_parent"
+            <androidx.appcompat.widget.AppCompatTextView
+                style="@style/UI.Text.Title"
+                android:layout_width="wrap_content"
                 android:layout_height="wrap_content"
-                android:layout_weight=".3"
-                android:background="@color/white"
-                android:orientation="vertical"
-                android:paddingStart="@dimen/margin_5"
-                android:paddingLeft="@dimen/margin_5">
+                android:text="@string/str_large_files" />
 
-                <TextView
-                    android:layout_width="wrap_content"
-                    android:layout_height="wrap_content"
-                    android:paddingStart="@dimen/margin_8"
-                    android:paddingLeft="@dimen/margin_8"
-                    android:text="@string/str_large_files"
-                    android:textColor="@color/black"
-                    android:textSize="@dimen/font_16"
-                    app:fontFamily="@font/roboto_medium" />
-
-                <TextView
-                    android:layout_width="wrap_content"
-                    android:layout_height="wrap_content"
-                    android:layout_marginTop="@dimen/margin_5"
-                    android:lineSpacingExtra="1dp"
-                    android:paddingLeft="@dimen/margin_8"
-                    android:paddingRight="@dimen/margin_8"
-                    android:text="@string/str_txt_antivirus"
-                    android:textColor="@color/grey"
-                    android:textSize="@dimen/font_14"
-                    app:fontFamily="@font/roboto_regular" />
-
-                <TextView
-                    android:layout_width="wrap_content"
-                    android:layout_height="wrap_content"
-                    android:layout_gravity="end"
-                    android:layout_marginTop="@dimen/margin_8"
-                    android:layout_marginEnd="@dimen/margin_14"
-                    android:layout_marginBottom="@dimen/margin_6"
-                    android:text="@string/str_protect_now"
-                    android:textColor="@color/colorPrimaryDark"
-                    android:textSize="@dimen/font_13"
-                    app:fontFamily="@font/roboto_bold" />
-
-            </LinearLayout>
-
+            <androidx.appcompat.widget.AppCompatTextView
+                style="@style/UI.Text.Caption"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="4dp"
+                android:maxLines="2"
+                android:text="@string/str_txt_antivirus" />
         </LinearLayout>
 
-        <!--<View-->
-        <!--android:layout_width="match_parent"-->
-        <!--android:layout_height="wrap_content"-->
-        <!--android:background="@drawable/divider_shadow"-->
-        <!--android:layout_alignParentBottom="true"/>-->
-    </RelativeLayout>
-
+        <ImageView
+            android:layout_width="22dp"
+            android:layout_height="22dp"
+            android:layout_marginStart="8dp"
+            android:src="@drawable/ui_ic_chevron_right"
+            app:tint="@color/ui_pro" />
+    </LinearLayout>
 </LinearLayout>

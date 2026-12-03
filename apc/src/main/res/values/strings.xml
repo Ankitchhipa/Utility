@@ -59,7 +59,7 @@
     <string name="str_download">Downloads</string>
     <string name="str_camera">Camera Roll</string>
     <string name="str_update">App Update Available!</string>
-    <string name="str_update_avl">A newer version of TurboClean is available. We recommend to update the app.</string>
+    <string name="str_update_avl">A newer version of Utilify is available. We recommend to update the app.</string>
     <string name="str_scantype">Select Area of Scanning</string>
     <string name="str_camera_include">Find duplicate photos in your Camera Roll.</string>
     <string name="str_all_photos_include">Scan all photos on your device to find duplicates.</string>
@@ -453,7 +453,7 @@
     </string-array>
     <string name="str_link_wh" translatable="false">https://play.google.com/store/apps/details?id=com.utilify.boost.cleaner</string>
     <string name="str_url" translatable="false">https://play.google.com/store/apps/details?id=com.utilify.boost.cleaner</string>
-    <string name="str_app_name" translatable="false">TurboClean</string>
+    <string name="str_app_name" translatable="false">Cleaner</string>
     <string name="str_key_internal_uri_extsdcard_photos" translatable="false">uri_extsdcard</string>
     <string name="str_key_internal_uri_extsdcard_input" translatable="false">uri_extsdcard_input</string>
     <!-- <string name="str_small_banner_ad_unit_id">ca-app-pub-3608227621156330/4099414309</string>
@@ -596,7 +596,7 @@
     <string name="str_memory">Memory</string>
     <string name="str_memory_used">Used</string>
     <string name="str_available">Available</string>
-    <string name="str_smart_cleaner">TurboClean</string>
+    <string name="str_smart_cleaner">Utilify</string>
     <string name="channel_name">Notification Channel</string>
     <string name="channel_description">Search Notification Channel</string>
     <string name="apks">APKs</string>
@@ -649,7 +649,7 @@
     <string name="str_duplicates_noti_detail">Remind me to clean similar photos in the gallery</string>
     <string name="str_space_noti_detail">Remind me to free up space</string>
     <string name="str_cpu_cooler_noti_detail">Remind me to cool down phone temperature</string>
-    <string name="str_turbo_cleaner_noti_detail">Remind me to clean social junk with TurboClean</string>
+    <string name="str_turbo_cleaner_noti_detail">Remind me to clean social junk with Utilify</string>
     <string name="str_charging_noti_detail">Remind me to boost up phone charging</string>
     <string name="str_whtsapp_noti_detail">Remind me to manage WhatsApp junk files</string>
     <string name="str_noti_cleaner_noti_detail">Remind me to manage notifications</string>
@@ -657,7 +657,7 @@
     <string name="str_ram_noti_detail_off">Don’t remind to free up RAM</string>
     <string name="str_duplicates_noti_detail_off">Don’t remind to clean similar photos in the gallery</string>
     <string name="str_space_noti_detail_off">Don’t remind to free up memory space</string>
-    <string name="str_turbo_cleaner_noti_detail_off">Don’t remind me to clean social junk with TurboClean</string>
+    <string name="str_turbo_cleaner_noti_detail_off">Don’t remind me to clean social junk with Utilify</string>
     <string name="str_cpu_cooler_noti_detail_off">Don’t remind to cool down phone temperature</string>
     <string name="str_whtsapp_noti_detail_off">Don’t remind to manage WhatsApp junk files</string>
     <string name="str_noti_cleaner_noti_detail_off">Don’t remind to manage notifications</string>
