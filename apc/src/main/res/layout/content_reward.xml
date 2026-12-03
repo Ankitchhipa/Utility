@@ -63,7 +63,7 @@
                 android:layout_margin="@dimen/margin_10"
                 android:gravity="center"
                 android:text="@string/str_processing"
-                app:fontFamily="@font/roboto_regular"
+                app:fontFamily="@font/pop_regular"
                 android:textColor="@color/text_color" />
 
             <ProgressBar
@@ -80,7 +80,7 @@
                 android:layout_height="wrap_content"
                 android:layout_margin="@dimen/margin_10"
                 android:gravity="center"
-                app:fontFamily="@font/roboto_medium"
+                app:fontFamily="@font/pop_medium"
                 android:text="@string/str_cleaning"
                 android:textColor="@color/text_color"
                 android:textSize="@dimen/font_16" />

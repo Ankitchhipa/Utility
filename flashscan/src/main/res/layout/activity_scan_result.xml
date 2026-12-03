@@ -96,7 +96,7 @@
                     android:layout_height="match_parent"
                     android:layout_gravity="center"
                     android:gravity="center"
-                    app:fontFamily="@font/roboto_medium"
+                    app:fontFamily="@font/pop_medium"
                     android:text="@string/no_scanned_documents"
                     android:visibility="gone" />
 
@@ -122,7 +122,7 @@
                         android:layout_gravity="center"
                         android:layout_marginTop="20dp"
                         android:gravity="center"
-                        app:fontFamily="@font/roboto_medium"
+                        app:fontFamily="@font/pop_medium"
                         android:text="@string/no_file"
                         android:textColor="#464646"
                         android:textSize="18sp" />
@@ -133,7 +133,7 @@
                         android:layout_gravity="center"
                         android:layout_marginTop="8dp"
                         android:gravity="center"
-                        app:fontFamily="@font/roboto_regular"
+                        app:fontFamily="@font/pop_regular"
                         android:text="@string/click_camera"
                         android:textColor="#464646"
                         android:textSize="14sp" />

@@ -27,7 +27,7 @@
             android:id="@+id/tvapp"
             android:layout_width="wrap_content"
             android:layout_height="wrap_content"
-            app:fontFamily="@font/roboto_medium"
+            app:fontFamily="@font/pop_medium"
             android:text="@string/str_app_name"
             android:textColor="@color/txt_color" />
 
@@ -37,7 +37,7 @@
             android:layout_height="wrap_content"
             android:maxLines="3"
             android:text="@string/str_app_name"
-            app:fontFamily="@font/roboto_regular"
+            app:fontFamily="@font/pop_regular"
             android:textColor="@color/grayseperator"
             android:textSize="@dimen/font_12" />
 
@@ -51,7 +51,7 @@
         android:layout_gravity="center_vertical"
         android:layout_marginEnd="@dimen/margin_10"
         android:layout_marginRight="@dimen/margin_10"
-        app:fontFamily="@font/roboto_medium"
+        app:fontFamily="@font/pop_medium"
         android:gravity="end"
         android:text="@string/str_app_name" />
 

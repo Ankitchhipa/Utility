@@ -4,7 +4,7 @@
     android:layout_width="match_parent"
     android:layout_height="match_parent"
     android:layout_marginTop="?attr/actionBarSize"
-    android:background="@android:color/white"
+    android:background="@color/ui_bg"
     android:keepScreenOn="true"
     android:orientation="vertical">
 
@@ -44,7 +44,7 @@
                     android:text="0"
                     android:textColor="@color/colorPrimaryDark"
                     android:textSize="@dimen/_11ssp"
-                    app:fontFamily="@font/roboto_medium" />
+                    app:fontFamily="@font/pop_medium" />
 
                 <RelativeLayout
                     android:layout_width="wrap_content"
@@ -61,7 +61,7 @@
                         android:text="@string/str_mb"
                         android:textColor="@color/text_color"
                         android:textSize="@dimen/_11ssp"
-                        app:fontFamily="@font/roboto_medium" />
+                        app:fontFamily="@font/pop_medium" />
 
                     <TextView
                         android:id="@+id/symbol"
@@ -82,7 +82,7 @@
                 android:text="@string/str_junk_found"
                 android:textColor="@color/text_color"
                 android:textSize="@dimen/_15ssp"
-                app:fontFamily="@font/roboto_regular" />
+                app:fontFamily="@font/pop_regular" />
         </LinearLayout>
     </RelativeLayout>
 
@@ -99,7 +99,7 @@
             android:gravity="center"
             android:text="@string/str_scannig"
             android:textColor="@color/txt_color"
-            app:fontFamily="@font/roboto_regular" />
+            app:fontFamily="@font/pop_regular" />
 
 
         <ProgressBar
@@ -120,6 +120,6 @@
             android:text=""
             android:textColor="@color/text_color"
             android:textSize="@dimen/font_16"
-            app:fontFamily="@font/roboto_medium" />
+            app:fontFamily="@font/pop_medium" />
     </LinearLayout>
 </LinearLayout>

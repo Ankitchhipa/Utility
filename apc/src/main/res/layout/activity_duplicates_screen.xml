@@ -4,7 +4,7 @@
     xmlns:tools="http://schemas.android.com/tools"
     android:layout_width="match_parent"
     android:layout_height="match_parent"
-    android:background="@android:color/white"
+    android:background="@color/ui_bg"
     android:orientation="vertical"
     tools:context=".similerphotos.DuplicatesActivity">
 
@@ -48,7 +48,7 @@
                     android:layout_width="wrap_content"
                     android:layout_height="wrap_content"
                     android:text="0"
-                    app:fontFamily="@font/roboto_medium"
+                    app:fontFamily="@font/pop_medium"
                     android:textColor="@color/colorPrimaryDark" />
 
                 <RelativeLayout
@@ -65,7 +65,7 @@
                         android:layout_marginLeft="@dimen/margin_2"
                         android:text="MB"
                         android:textColor="@color/txt_color"
-                        app:fontFamily="@font/roboto_medium"
+                        app:fontFamily="@font/pop_medium"
                         android:textSize="@dimen/font_14" />
 
                     <TextView
@@ -74,7 +74,7 @@
                         android:layout_height="wrap_content"
                         android:layout_below="@+id/junkdisplay_sizetv_unit"
                         android:text=""
-                        app:fontFamily="@font/roboto_medium"
+                        app:fontFamily="@font/pop_medium"
                         android:textColor="@color/txt_color" />
                 </RelativeLayout>
 
@@ -88,7 +88,7 @@
                 android:layout_height="wrap_content"
                 android:text="@string/str_space_optimized"
                 android:textColor="@color/txt_color"
-                app:fontFamily="@font/roboto_regular"
+                app:fontFamily="@font/pop_regular"
                 android:textSize="@dimen/_14ssp"
                 android:includeFontPadding="false"/>
 
@@ -169,7 +169,7 @@
                     android:gravity="center"
                     android:text="@string/str_str_empty_compress"
                     android:textColor="@android:color/white"
-                    app:fontFamily="@font/roboto_medium"
+                    app:fontFamily="@font/pop_medium"
                     android:textSize="@dimen/font_18" />
 
                 <!--<TextView-->

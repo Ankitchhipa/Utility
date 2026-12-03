@@ -25,7 +25,7 @@
             android:layout_width="match_parent"
             android:layout_height="wrap_content"
             android:layout_marginTop="16dp"
-            android:fontFamily="@font/roboto_bold"
+            android:fontFamily="@font/pop_semi_bold"
             android:gravity="center"
             android:text="@string/add_signature"
             android:textColor="@color/black_text_color"
@@ -39,7 +39,7 @@
             android:text="Choose how you want to add your signature."
             android:textColor="#748196"
             android:textSize="13sp"
-            app:fontFamily="@font/roboto_regular" />
+            app:fontFamily="@font/pop_regular" />
 
         <LinearLayout
             android:layout_width="match_parent"
@@ -77,7 +77,7 @@
                     android:layout_width="match_parent"
                     android:layout_height="wrap_content"
                     android:layout_marginTop="12dp"
-                    android:fontFamily="@font/roboto_medium"
+                    android:fontFamily="@font/pop_medium"
                     android:gravity="center"
                     android:text="@string/scan_your_signature"
                     android:textColor="@color/black_text_color"
@@ -91,7 +91,7 @@
                     android:text="Capture a fresh signature with your camera."
                     android:textColor="#7A8798"
                     android:textSize="12sp"
-                    app:fontFamily="@font/roboto_regular" />
+                    app:fontFamily="@font/pop_regular" />
             </LinearLayout>
 
             <LinearLayout
@@ -122,7 +122,7 @@
                     android:layout_width="match_parent"
                     android:layout_height="wrap_content"
                     android:layout_marginTop="12dp"
-                    android:fontFamily="@font/roboto_medium"
+                    android:fontFamily="@font/pop_medium"
                     android:gravity="center"
                     android:text="@string/import_from_gallery"
                     android:textColor="@color/black_text_color"
@@ -136,7 +136,7 @@
                     android:text="Pick an existing signature from your gallery."
                     android:textColor="#7A8798"
                     android:textSize="12sp"
-                    app:fontFamily="@font/roboto_regular" />
+                    app:fontFamily="@font/pop_regular" />
             </LinearLayout>
         </LinearLayout>
     </LinearLayout>

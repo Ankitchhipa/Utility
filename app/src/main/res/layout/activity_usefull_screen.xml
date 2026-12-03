@@ -23,7 +23,7 @@
             android:text="Support"
             android:textColor="#757575"
             android:textSize="13sp"
-            app:fontFamily="@font/roboto_regular" />
+            app:fontFamily="@font/pop_regular" />
 
         <LinearLayout
             android:layout_width="match_parent"
@@ -50,7 +50,7 @@
                     android:layout_width="0dp"
                     android:layout_height="wrap_content"
                     android:layout_weight="1"
-                    android:fontFamily="@font/roboto_medium"
+                    android:fontFamily="@font/pop_medium"
                     android:text="@string/feedback"
                     android:textColor="@color/black"
                     android:textSize="14sp" />
@@ -81,7 +81,7 @@
                     android:layout_width="0dp"
                     android:layout_height="wrap_content"
                     android:layout_weight="1"
-                    android:fontFamily="@font/roboto_medium"
+                    android:fontFamily="@font/pop_medium"
                     android:includeFontPadding="false"
                     android:text="@string/help_center"
                     android:textColor="@color/black"
@@ -111,7 +111,7 @@
                     android:layout_width="0dp"
                     android:layout_height="wrap_content"
                     android:layout_weight="1"
-                    android:fontFamily="@font/roboto_medium"
+                    android:fontFamily="@font/pop_medium"
                     android:includeFontPadding="false"
                     android:text="Tips"
                     android:textColor="@color/black"
@@ -141,7 +141,7 @@
             android:text="Other Links"
             android:textColor="#757575"
             android:textSize="13sp"
-            app:fontFamily="@font/roboto_regular" />
+            app:fontFamily="@font/pop_regular" />
 
         <LinearLayout
             android:layout_width="match_parent"
@@ -167,7 +167,7 @@
                     android:layout_width="0dp"
                     android:layout_height="wrap_content"
                     android:layout_weight="1"
-                    android:fontFamily="@font/roboto_medium"
+                    android:fontFamily="@font/pop_medium"
                     android:includeFontPadding="false"
                     android:text="@string/privacy_policy"
                     android:textColor="@color/black"
@@ -197,7 +197,7 @@
                     android:layout_width="0dp"
                     android:layout_height="wrap_content"
                     android:layout_weight="1"
-                    android:fontFamily="@font/roboto_medium"
+                    android:fontFamily="@font/pop_medium"
                     android:includeFontPadding="false"
                     android:text="@string/terms_of_uses"
                     android:textColor="@color/black"

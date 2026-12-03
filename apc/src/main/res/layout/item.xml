@@ -51,7 +51,7 @@
                     android:text="check size"
                     android:textColor="@color/text_color"
                     android:textSize="@dimen/font_10"
-                    app:fontFamily="@font/roboto_regular" />
+                    app:fontFamily="@font/pop_regular" />
 
                 <androidx.appcompat.widget.AppCompatCheckBox
                     android:id="@+id/img_chk"

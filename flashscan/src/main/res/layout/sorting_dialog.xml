@@ -29,7 +29,7 @@
             android:text="@string/sort_by"
             android:textColor="@color/black_text_color"
             android:textSize="20sp"
-            app:fontFamily="@font/roboto_bold" />
+            app:fontFamily="@font/pop_semi_bold" />
 
         <TextView
             android:layout_width="match_parent"
@@ -39,7 +39,7 @@
             android:text="Choose how your files should be arranged."
             android:textColor="#748196"
             android:textSize="13sp"
-            app:fontFamily="@font/roboto_regular" />
+            app:fontFamily="@font/pop_regular" />
 
         <RadioGroup
             android:layout_width="match_parent"
@@ -60,7 +60,7 @@
                 android:textColor="@color/black_text_color"
                 android:textSize="14sp"
                 android:visibility="gone"
-                app:fontFamily="@font/roboto_regular" />
+                app:fontFamily="@font/pop_regular" />
 
             <androidx.appcompat.widget.AppCompatRadioButton
                 android:id="@+id/rb_creation_time_descending"
@@ -74,7 +74,7 @@
                 android:textColor="@color/black_text_color"
                 android:textSize="14sp"
                 android:visibility="gone"
-                app:fontFamily="@font/roboto_regular" />
+                app:fontFamily="@font/pop_regular" />
 
             <androidx.appcompat.widget.AppCompatRadioButton
                 android:id="@+id/rb_modification_time_ascending"
@@ -87,7 +87,7 @@
                 android:text="@string/modification_time_ascending"
                 android:textColor="@color/black_text_color"
                 android:textSize="14sp"
-                app:fontFamily="@font/roboto_regular" />
+                app:fontFamily="@font/pop_regular" />
 
             <androidx.appcompat.widget.AppCompatRadioButton
                 android:id="@+id/rb_modification_time_descending"
@@ -99,7 +99,7 @@
                 android:text="@string/modification_time_descending"
                 android:textColor="@color/black_text_color"
                 android:textSize="14sp"
-                app:fontFamily="@font/roboto_regular" />
+                app:fontFamily="@font/pop_regular" />
 
             <androidx.appcompat.widget.AppCompatRadioButton
                 android:id="@+id/rb_name_a_to_z"
@@ -112,7 +112,7 @@
                 android:text="@string/name_a_to_z"
                 android:textColor="@color/black_text_color"
                 android:textSize="14sp"
-                app:fontFamily="@font/roboto_regular" />
+                app:fontFamily="@font/pop_regular" />
 
             <androidx.appcompat.widget.AppCompatRadioButton
                 android:id="@+id/rb_name_z_to_a"
@@ -125,7 +125,7 @@
                 android:text="@string/name_z_to_a"
                 android:textColor="@color/black_text_color"
                 android:textSize="14sp"
-                app:fontFamily="@font/roboto_regular" />
+                app:fontFamily="@font/pop_regular" />
         </RadioGroup>
 
         <LinearLayout
@@ -144,7 +144,7 @@
                 android:text="@string/sorting_note_txt"
                 android:textColor="#6E7C8F"
                 android:textSize="12sp"
-                app:fontFamily="@font/roboto_regular" />
+                app:fontFamily="@font/pop_regular" />
 
             <TextView
                 android:id="@+id/tv_settings"
@@ -155,7 +155,7 @@
                 android:textColor="@color/text_link_color"
                 android:textSize="14sp"
                 android:visibility="gone"
-                app:fontFamily="@font/roboto_medium" />
+                app:fontFamily="@font/pop_medium" />
         </LinearLayout>
 
         <View
@@ -181,7 +181,7 @@
                 android:textAllCaps="false"
                 android:textColor="@color/white"
                 android:textSize="14sp"
-                app:fontFamily="@font/roboto_medium" />
+                app:fontFamily="@font/pop_medium" />
 
             <Space
                 android:layout_width="12dp"
@@ -197,7 +197,7 @@
                 android:textAllCaps="false"
                 android:textColor="@android:color/white"
                 android:textSize="14sp"
-                app:fontFamily="@font/roboto_medium" />
+                app:fontFamily="@font/pop_medium" />
         </LinearLayout>
     </LinearLayout>
 

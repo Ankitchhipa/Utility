@@ -28,7 +28,7 @@
             android:padding="8dp"
             android:text="@string/copy"
             android:textSize="12sp"
-            app:fontFamily="@font/roboto_medium" />
+            app:fontFamily="@font/pop_medium" />
 
         <androidx.appcompat.widget.AppCompatTextView
             android:id="@+id/tv_search"
@@ -43,7 +43,7 @@
             android:text="@string/web_search"
             android:textSize="12sp"
             android:visibility="gone"
-            app:fontFamily="@font/roboto_medium" />
+            app:fontFamily="@font/pop_medium" />
 
         <androidx.appcompat.widget.AppCompatTextView
             android:id="@+id/tv_share"
@@ -57,7 +57,7 @@
             android:padding="8dp"
             android:text="@string/share"
             android:textSize="12sp"
-            app:fontFamily="@font/roboto_medium" />
+            app:fontFamily="@font/pop_medium" />
 
         <androidx.appcompat.widget.AppCompatTextView
             android:id="@+id/tv_rescan"
@@ -71,7 +71,7 @@
             android:padding="8dp"
             android:text="@string/re_scan"
             android:textSize="12sp"
-            app:fontFamily="@font/roboto_medium" />
+            app:fontFamily="@font/pop_medium" />
 
     </LinearLayout>
 </LinearLayout>

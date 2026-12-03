@@ -31,7 +31,7 @@
                 android:paddingBottom="25dp"
                 android:text="@string/scan_result_tut_txt"
                 android:textColor="@android:color/white"
-                app:fontFamily="@font/roboto_regular" />
+                app:fontFamily="@font/pop_regular" />
         </FrameLayout>
 
         <androidx.appcompat.widget.AppCompatImageView

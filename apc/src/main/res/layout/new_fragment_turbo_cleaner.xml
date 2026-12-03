@@ -124,7 +124,7 @@
                                 android:text="0"
                                 android:textColor="#0387e3"
                                 android:textSize="@dimen/font_40"
-                                app:fontFamily="@font/roboto_medium" />
+                                app:fontFamily="@font/pop_medium" />
 
                             <TextView
                                 android:layout_width="wrap_content"
@@ -135,7 +135,7 @@
                                 android:text=" %"
                                 android:textColor="#0387e3"
                                 android:textSize="@dimen/font_20"
-                                app:fontFamily="@font/roboto_medium" />
+                                app:fontFamily="@font/pop_medium" />
                             <!--</RelativeLayout>-->
                         </RelativeLayout>
                     </com.advanced.phone.junk.cache.cleaner.booster.antimalware.utility.PanicAnimation>
@@ -158,7 +158,7 @@
                         android:gravity="center"
                         android:text="@string/str_scannig"
                         android:textColor="@color/text_color"
-                        app:fontFamily="@font/roboto_regular" />
+                        app:fontFamily="@font/pop_regular" />
 
 
                     <ProgressBar
@@ -180,7 +180,7 @@
                         android:singleLine="true"
                         android:textColor="@color/text_color"
                         android:textSize="@dimen/font_16"
-                        app:fontFamily="@font/roboto_medium" />
+                        app:fontFamily="@font/pop_medium" />
 
                     <!--<TextView-->
                     <!--android:id="@+id/boostsize"-->

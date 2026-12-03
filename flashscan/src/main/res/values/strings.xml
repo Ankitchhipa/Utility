@@ -330,6 +330,7 @@
     <string name="pdf_password">PDF\nPassword</string>
     <string name="pdf_signature">PDF\nSignature</string>
     <string name="file_compression">File\nCompression</string>
+    <string name="ui_compress_pdf">Compress\nPDF</string>
     <string name="password_protected">Password Protected</string>
     <string name="enter_password">Enter Password</string>
     <string name="please_enter_password">Please enter password.</string>

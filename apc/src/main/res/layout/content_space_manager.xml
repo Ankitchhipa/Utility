@@ -5,7 +5,7 @@
     xmlns:tools="http://schemas.android.com/tools"
     android:layout_width="match_parent"
     android:layout_height="match_parent"
-    android:background="@android:color/white"
+    android:background="@color/ui_bg"
     android:orientation="vertical"
     app:layout_behavior="@string/appbar_scrolling_view_behavior"
     tools:context="com.advanced.phone.junk.cache.cleaner.booster.antimalware.tools.SpaceManagerActivity"
@@ -37,7 +37,8 @@
                     android:layout_marginRight="@dimen/margin_5"
                     android:layout_marginBottom="@dimen/margin_5"
                     android:layout_weight="1"
-                    card_view:cardCornerRadius="3dp">
+                    card_view:cardCornerRadius="20dp"
+                    card_view:cardElevation="1dp">
 
                     <LinearLayout
                         android:id="@+id/ll_images"
@@ -59,8 +60,8 @@
                             android:layout_height="wrap_content"
                             android:text="@string/images"
                             android:textColor="@color/text_color"
-                            android:textSize="@dimen/font_16"
-                            app:fontFamily="@font/roboto_medium" />
+                            android:textSize="14sp"
+                            app:fontFamily="@font/pop_medium" />
 
                         <TextView
                             android:id="@+id/tv_images_count"
@@ -72,7 +73,7 @@
                             android:textColor="@color/colorPrimaryDark"
                             android:textSize="@dimen/font_14"
                             android:visibility="gone"
-                            app:fontFamily="@font/roboto_regular" />
+                            app:fontFamily="@font/pop_regular" />
 
                         <ProgressBar
                             android:id="@+id/pbar_photos_count"
@@ -81,17 +82,20 @@
 
                         <TextView
                             android:id="@+id/tv_images_size"
-                            android:layout_width="match_parent"
+                            android:layout_width="wrap_content"
                             android:layout_height="wrap_content"
                             android:layout_marginTop="@dimen/margin_10"
-                            android:background="@color/colorPrimaryDark"
+                            android:background="@drawable/ui_bg_pill"
+                            android:backgroundTint="@color/ui_brand_soft"
+                            android:layout_marginBottom="12dp"
+                            android:paddingHorizontal="12dp"
+                            android:paddingVertical="3dp"
                             android:gravity="center"
-                            android:padding="@dimen/margin_2"
-                            android:text=""
-                            android:textColor="@android:color/white"
+                                                        android:text=""
+                            android:textColor="@color/ui_brand"
                             android:textSize="@dimen/font_14"
                             android:visibility="invisible"
-                            app:fontFamily="@font/roboto_medium" />
+                            app:fontFamily="@font/pop_medium" />
 
                     </LinearLayout>
                 </androidx.cardview.widget.CardView>
@@ -106,7 +110,8 @@
                     android:layout_marginRight="@dimen/margin_5"
                     android:layout_marginBottom="@dimen/margin_5"
                     android:layout_weight="1"
-                    card_view:cardCornerRadius="3dp">
+                    card_view:cardCornerRadius="20dp"
+                    card_view:cardElevation="1dp">
 
                     <LinearLayout
                         android:id="@+id/ll_videos"
@@ -128,8 +133,8 @@
                             android:layout_height="wrap_content"
                             android:text="@string/videos"
                             android:textColor="@color/text_color"
-                            android:textSize="@dimen/font_16"
-                            app:fontFamily="@font/roboto_medium" />
+                            android:textSize="14sp"
+                            app:fontFamily="@font/pop_medium" />
 
                         <TextView
                             android:id="@+id/tv_videos_count"
@@ -141,7 +146,7 @@
                             android:textColor="@color/colorPrimaryDark"
                             android:textSize="@dimen/font_14"
                             android:visibility="gone"
-                            app:fontFamily="@font/roboto_regular" />
+                            app:fontFamily="@font/pop_regular" />
 
                         <ProgressBar
                             android:id="@+id/pbar_videos_count"
@@ -150,17 +155,20 @@
 
                         <TextView
                             android:id="@+id/tv_videos_size"
-                            android:layout_width="match_parent"
+                            android:layout_width="wrap_content"
                             android:layout_height="wrap_content"
                             android:layout_marginTop="@dimen/margin_10"
-                            android:background="@color/colorPrimaryDark"
+                            android:background="@drawable/ui_bg_pill"
+                            android:backgroundTint="@color/ui_brand_soft"
+                            android:layout_marginBottom="12dp"
+                            android:paddingHorizontal="12dp"
+                            android:paddingVertical="3dp"
                             android:gravity="center"
-                            android:padding="@dimen/margin_2"
-                            android:text=""
-                            android:textColor="@android:color/white"
+                                                        android:text=""
+                            android:textColor="@color/ui_brand"
                             android:textSize="@dimen/font_14"
                             android:visibility="invisible"
-                            app:fontFamily="@font/roboto_medium" />
+                            app:fontFamily="@font/pop_medium" />
 
                     </LinearLayout>
                 </androidx.cardview.widget.CardView>
@@ -174,7 +182,8 @@
                     android:layout_marginRight="@dimen/margin_5"
                     android:layout_marginBottom="@dimen/margin_5"
                     android:layout_weight="1"
-                    card_view:cardCornerRadius="3dp">
+                    card_view:cardCornerRadius="20dp"
+                    card_view:cardElevation="1dp">
 
                     <LinearLayout
                         android:id="@+id/ll_audios"
@@ -197,8 +206,8 @@
                             android:ellipsize="end"
                             android:text="@string/audios"
                             android:textColor="@color/text_color"
-                            android:textSize="@dimen/font_16"
-                            app:fontFamily="@font/roboto_medium" />
+                            android:textSize="14sp"
+                            app:fontFamily="@font/pop_medium" />
 
                         <TextView
                             android:id="@+id/tv_audios_count"
@@ -210,7 +219,7 @@
                             android:textColor="@color/colorPrimaryDark"
                             android:textSize="@dimen/font_14"
                             android:visibility="gone"
-                            app:fontFamily="@font/roboto_regular" />
+                            app:fontFamily="@font/pop_regular" />
 
                         <ProgressBar
                             android:id="@+id/pbar_audio_count"
@@ -219,17 +228,20 @@
 
                         <TextView
                             android:id="@+id/tv_audios_size"
-                            android:layout_width="match_parent"
+                            android:layout_width="wrap_content"
                             android:layout_height="wrap_content"
                             android:layout_marginTop="@dimen/margin_10"
-                            android:background="@color/colorPrimaryDark"
+                            android:background="@drawable/ui_bg_pill"
+                            android:backgroundTint="@color/ui_brand_soft"
+                            android:layout_marginBottom="12dp"
+                            android:paddingHorizontal="12dp"
+                            android:paddingVertical="3dp"
                             android:gravity="center"
-                            android:padding="@dimen/margin_2"
-                            android:text=""
-                            android:textColor="@android:color/white"
+                                                        android:text=""
+                            android:textColor="@color/ui_brand"
                             android:textSize="@dimen/font_14"
                             android:visibility="invisible"
-                            app:fontFamily="@font/roboto_medium" />
+                            app:fontFamily="@font/pop_medium" />
 
                     </LinearLayout>
                 </androidx.cardview.widget.CardView>
@@ -251,7 +263,8 @@
                     android:layout_marginRight="@dimen/margin_5"
                     android:layout_marginBottom="@dimen/margin_5"
                     android:layout_weight="1"
-                    card_view:cardCornerRadius="3dp">
+                    card_view:cardCornerRadius="20dp"
+                    card_view:cardElevation="1dp">
 
                     <LinearLayout
                         android:id="@+id/ll_documents"
@@ -275,8 +288,8 @@
                             android:maxLines="1"
                             android:text="@string/documents"
                             android:textColor="@color/text_color"
-                            android:textSize="@dimen/font_16"
-                            app:fontFamily="@font/roboto_medium" />
+                            android:textSize="14sp"
+                            app:fontFamily="@font/pop_medium" />
 
                         <TextView
                             android:id="@+id/tv_documents_count"
@@ -288,7 +301,7 @@
                             android:textColor="@color/colorPrimaryDark"
                             android:textSize="@dimen/font_14"
                             android:visibility="gone"
-                            app:fontFamily="@font/roboto_regular" />
+                            app:fontFamily="@font/pop_regular" />
 
                         <ProgressBar
                             android:id="@+id/pbar_docs_count"
@@ -297,17 +310,20 @@
 
                         <TextView
                             android:id="@+id/tv_documents_size"
-                            android:layout_width="match_parent"
+                            android:layout_width="wrap_content"
                             android:layout_height="wrap_content"
                             android:layout_marginTop="@dimen/margin_10"
-                            android:background="@color/colorPrimaryDark"
+                            android:background="@drawable/ui_bg_pill"
+                            android:backgroundTint="@color/ui_brand_soft"
+                            android:layout_marginBottom="12dp"
+                            android:paddingHorizontal="12dp"
+                            android:paddingVertical="3dp"
                             android:gravity="center"
-                            android:padding="@dimen/margin_2"
-                            android:text=""
-                            android:textColor="@android:color/white"
+                                                        android:text=""
+                            android:textColor="@color/ui_brand"
                             android:textSize="@dimen/font_14"
                             android:visibility="invisible"
-                            app:fontFamily="@font/roboto_medium" />
+                            app:fontFamily="@font/pop_medium" />
 
                     </LinearLayout>
                 </androidx.cardview.widget.CardView>
@@ -322,7 +338,8 @@
                     android:layout_marginRight="@dimen/margin_5"
                     android:layout_marginBottom="@dimen/margin_5"
                     android:layout_weight="1"
-                    card_view:cardCornerRadius="3dp">
+                    card_view:cardCornerRadius="20dp"
+                    card_view:cardElevation="1dp">
 
                     <LinearLayout
                         android:id="@+id/ll_others"
@@ -347,8 +364,8 @@
                             android:maxLines="1"
                             android:text="@string/str_myothers"
                             android:textColor="@color/text_color"
-                            android:textSize="@dimen/font_16"
-                            app:fontFamily="@font/roboto_medium" />
+                            android:textSize="14sp"
+                            app:fontFamily="@font/pop_medium" />
 
                         <TextView
                             android:id="@+id/tv_others_count"
@@ -361,7 +378,7 @@
                             android:textColor="@color/colorPrimaryDark"
                             android:textSize="@dimen/font_14"
                             android:visibility="gone"
-                            app:fontFamily="@font/roboto_regular" />
+                            app:fontFamily="@font/pop_regular" />
 
                         <ProgressBar
                             android:id="@+id/pbar_others_count"
@@ -370,17 +387,20 @@
 
                         <TextView
                             android:id="@+id/tv_others_size"
-                            android:layout_width="match_parent"
+                            android:layout_width="wrap_content"
                             android:layout_height="wrap_content"
                             android:layout_marginTop="@dimen/margin_10"
-                            android:background="@color/colorPrimaryDark"
+                            android:background="@drawable/ui_bg_pill"
+                            android:backgroundTint="@color/ui_brand_soft"
+                            android:layout_marginBottom="12dp"
+                            android:paddingHorizontal="12dp"
+                            android:paddingVertical="3dp"
                             android:gravity="center"
-                            android:padding="@dimen/margin_2"
-                            android:text=""
-                            android:textColor="@android:color/white"
+                                                        android:text=""
+                            android:textColor="@color/ui_brand"
                             android:textSize="@dimen/font_14"
                             android:visibility="invisible"
-                            app:fontFamily="@font/roboto_medium" />
+                            app:fontFamily="@font/pop_medium" />
 
                     </LinearLayout>
                 </androidx.cardview.widget.CardView>
@@ -395,7 +415,8 @@
                     android:layout_marginRight="@dimen/margin_5"
                     android:layout_marginBottom="@dimen/margin_5"
                     android:layout_weight="1"
-                    card_view:cardCornerRadius="3dp">
+                    card_view:cardCornerRadius="20dp"
+                    card_view:cardElevation="1dp">
 
                     <LinearLayout
                         android:id="@+id/ll_downloads"
@@ -419,8 +440,8 @@
                             android:maxLines="1"
                             android:text="@string/str_download"
                             android:textColor="@color/text_color"
-                            android:textSize="@dimen/font_16"
-                            app:fontFamily="@font/roboto_medium" />
+                            android:textSize="14sp"
+                            app:fontFamily="@font/pop_medium" />
 
                         <TextView
                             android:id="@+id/tv_downloads_count"
@@ -432,7 +453,7 @@
                             android:textColor="@color/colorPrimaryDark"
                             android:textSize="@dimen/font_14"
                             android:visibility="gone"
-                            app:fontFamily="@font/roboto_regular" />
+                            app:fontFamily="@font/pop_regular" />
 
                         <ProgressBar
                             android:id="@+id/pbar_downloads_count"
@@ -441,17 +462,20 @@
 
                         <TextView
                             android:id="@+id/tv_downloads_size"
-                            android:layout_width="match_parent"
+                            android:layout_width="wrap_content"
                             android:layout_height="wrap_content"
                             android:layout_marginTop="@dimen/margin_10"
-                            android:background="@color/colorPrimaryDark"
+                            android:background="@drawable/ui_bg_pill"
+                            android:backgroundTint="@color/ui_brand_soft"
+                            android:layout_marginBottom="12dp"
+                            android:paddingHorizontal="12dp"
+                            android:paddingVertical="3dp"
                             android:gravity="center"
-                            android:padding="@dimen/margin_2"
-                            android:text=""
-                            android:textColor="@android:color/white"
+                                                        android:text=""
+                            android:textColor="@color/ui_brand"
                             android:textSize="@dimen/font_14"
                             android:visibility="invisible"
-                            app:fontFamily="@font/roboto_medium" />
+                            app:fontFamily="@font/pop_medium" />
 
                     </LinearLayout>
                 </androidx.cardview.widget.CardView>
@@ -474,7 +498,8 @@
                     android:layout_marginRight="@dimen/margin_5"
                     android:layout_marginBottom="@dimen/margin_5"
                     android:layout_weight="1"
-                    card_view:cardCornerRadius="3dp">
+                    card_view:cardCornerRadius="20dp"
+                    card_view:cardElevation="1dp">
 
                     <LinearLayout
                         android:id="@+id/ll_duplicates"
@@ -498,8 +523,8 @@
                             android:maxLines="1"
                             android:text="@string/str_duplicatse"
                             android:textColor="@color/text_color"
-                            android:textSize="@dimen/font_16"
-                            app:fontFamily="@font/roboto_medium" />
+                            android:textSize="14sp"
+                            app:fontFamily="@font/pop_medium" />
 
                         <TextView
                             android:id="@+id/tv_duplicates_count"
@@ -510,7 +535,7 @@
                             android:textColor="@color/colorPrimaryDark"
                             android:textSize="@dimen/font_14"
                             android:visibility="gone"
-                            app:fontFamily="@font/roboto_regular" />
+                            app:fontFamily="@font/pop_regular" />
 
                         <ProgressBar
                             android:id="@+id/pbar_dup_count"
@@ -520,16 +545,19 @@
 
                         <TextView
                             android:id="@+id/tv_duplicates_size"
-                            android:layout_width="match_parent"
+                            android:layout_width="wrap_content"
                             android:layout_height="wrap_content"
                             android:layout_marginTop="@dimen/margin_5"
-                            android:background="@color/colorPrimaryDark"
+                            android:background="@drawable/ui_bg_pill"
+                            android:backgroundTint="@color/ui_brand_soft"
+                            android:layout_marginBottom="12dp"
+                            android:paddingHorizontal="12dp"
+                            android:paddingVertical="3dp"
                             android:gravity="center"
-                            android:padding="@dimen/margin_2"
-                            android:text="@string/str_scan"
-                            android:textColor="@android:color/white"
+                                                        android:text="@string/str_scan"
+                            android:textColor="@color/ui_brand"
                             android:textSize="@dimen/font_14"
-                            app:fontFamily="@font/roboto_medium" />
+                            app:fontFamily="@font/pop_medium" />
 
                     </LinearLayout>
                 </androidx.cardview.widget.CardView>
@@ -543,7 +571,8 @@
                     android:layout_marginRight="@dimen/margin_5"
                     android:layout_marginBottom="@dimen/margin_5"
                     android:layout_weight="1"
-                    card_view:cardCornerRadius="3dp">
+                    card_view:cardCornerRadius="20dp"
+                    card_view:cardElevation="1dp">
 
                     <LinearLayout
                         android:id="@+id/ll_apk_files"
@@ -567,8 +596,8 @@
                             android:maxLines="1"
                             android:text="@string/str_apk_files"
                             android:textColor="@color/text_color"
-                            android:textSize="@dimen/font_16"
-                            app:fontFamily="@font/roboto_medium" />
+                            android:textSize="14sp"
+                            app:fontFamily="@font/pop_medium" />
 
                         <TextView
                             android:id="@+id/tv_apk_count"
@@ -580,7 +609,7 @@
                             android:textColor="@color/colorPrimaryDark"
                             android:textSize="@dimen/font_14"
                             android:visibility="gone"
-                            app:fontFamily="@font/roboto_regular" />
+                            app:fontFamily="@font/pop_regular" />
 
                         <ProgressBar
                             android:id="@+id/pbar_apk_count"
@@ -589,17 +618,20 @@
 
                         <TextView
                             android:id="@+id/tv_apk_size"
-                            android:layout_width="match_parent"
+                            android:layout_width="wrap_content"
                             android:layout_height="wrap_content"
                             android:layout_marginTop="@dimen/margin_10"
-                            android:background="@color/colorPrimaryDark"
+                            android:background="@drawable/ui_bg_pill"
+                            android:backgroundTint="@color/ui_brand_soft"
+                            android:layout_marginBottom="12dp"
+                            android:paddingHorizontal="12dp"
+                            android:paddingVertical="3dp"
                             android:gravity="center"
-                            android:padding="@dimen/margin_2"
-                            android:text=""
-                            android:textColor="@android:color/white"
+                                                        android:text=""
+                            android:textColor="@color/ui_brand"
                             android:textSize="@dimen/font_14"
                             android:visibility="invisible"
-                            app:fontFamily="@font/roboto_medium" />
+                            app:fontFamily="@font/pop_medium" />
 
                     </LinearLayout>
                 </androidx.cardview.widget.CardView>
@@ -613,7 +645,8 @@
                     android:layout_marginRight="@dimen/margin_5"
                     android:layout_marginBottom="@dimen/margin_5"
                     android:layout_weight="1"
-                    card_view:cardCornerRadius="3dp">
+                    card_view:cardCornerRadius="20dp"
+                    card_view:cardElevation="1dp">
 
                     <LinearLayout
                         android:id="@+id/ll_all_files"
@@ -638,8 +671,8 @@
                             android:maxLines="1"
                             android:text="@string/all_files"
                             android:textColor="@color/text_color"
-                            android:textSize="@dimen/font_16"
-                            app:fontFamily="@font/roboto_medium" />
+                            android:textSize="14sp"
+                            app:fontFamily="@font/pop_medium" />
 
                         <TextView
                             android:id="@+id/tv_all_files_count"
@@ -652,7 +685,7 @@
                             android:textColor="@color/colorPrimaryDark"
                             android:textSize="@dimen/font_14"
                             android:visibility="gone"
-                            app:fontFamily="@font/roboto_regular" />
+                            app:fontFamily="@font/pop_regular" />
 
                         <ProgressBar
                             android:id="@+id/pbar_all_count"
@@ -661,17 +694,20 @@
 
                         <TextView
                             android:id="@+id/tv_all_files_size"
-                            android:layout_width="match_parent"
+                            android:layout_width="wrap_content"
                             android:layout_height="wrap_content"
                             android:layout_marginTop="@dimen/margin_10"
-                            android:background="@color/colorPrimaryDark"
+                            android:background="@drawable/ui_bg_pill"
+                            android:backgroundTint="@color/ui_brand_soft"
+                            android:layout_marginBottom="12dp"
+                            android:paddingHorizontal="12dp"
+                            android:paddingVertical="3dp"
                             android:gravity="center"
-                            android:padding="@dimen/margin_2"
-                            android:text=""
-                            android:textColor="@android:color/white"
+                                                        android:text=""
+                            android:textColor="@color/ui_brand"
                             android:textSize="@dimen/font_14"
                             android:visibility="invisible"
-                            app:fontFamily="@font/roboto_medium" />
+                            app:fontFamily="@font/pop_medium" />
 
                     </LinearLayout>
                 </androidx.cardview.widget.CardView>

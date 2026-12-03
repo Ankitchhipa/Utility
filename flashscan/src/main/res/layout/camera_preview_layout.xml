@@ -109,14 +109,15 @@
                     android:layout_height="42dp"
                     android:layout_alignParentEnd="true"
                     android:layout_centerVertical="true"
-                    android:background="@color/pdf_size_radio_checked"
+                    android:background="@drawable/ui_bg_pill"
+                    android:backgroundTint="@color/ui_brand"
                     android:gravity="center"
                     android:minWidth="76dp"
                     android:paddingHorizontal="16dp"
                     android:text="@string/str_done"
                     android:textColor="@color/white"
                     android:textSize="14sp"
-                    app:fontFamily="@font/roboto_medium" />
+                    app:fontFamily="@font/pop_medium" />
 
             </RelativeLayout>
         </androidx.cardview.widget.CardView>

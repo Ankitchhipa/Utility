@@ -23,7 +23,7 @@
         android:layout_marginLeft="@dimen/margin_8"
         android:layout_marginStart="@dimen/margin_8"
         android:layout_weight="1"
-        app:fontFamily="@font/roboto_regular"
+        app:fontFamily="@font/pop_regular"
         android:gravity="start"
         android:paddingBottom="@dimen/margin_3"
         android:paddingTop="@dimen/margin_3"

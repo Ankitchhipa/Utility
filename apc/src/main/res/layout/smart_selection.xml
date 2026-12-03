@@ -37,7 +37,7 @@
                 android:paddingLeft="@dimen/margin_10"
                 android:scaleX=".8"
                 android:scaleY=".8"
-                app:fontFamily="@font/roboto_regular"
+                app:fontFamily="@font/pop_regular"
                 android:visibility="gone"
                 android:text="@string/str_show_again"
                 android:textColor="@color/txt_color"
@@ -305,7 +305,7 @@
             style="@style/BottomButtonStyle"
             android:gravity="center"
             android:text="@string/str_mark_save"
-            app:fontFamily="@font/roboto_medium" />
+            app:fontFamily="@font/pop_medium" />
 
         <include layout="@layout/btm_ads" />
 

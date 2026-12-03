@@ -70,7 +70,7 @@
                         android:layout_height="match_parent"
                         android:layout_weight=".3"
                         android:padding="5dp"
-                        app:fontFamily="@font/roboto_medium"
+                        app:fontFamily="@font/pop_medium"
                         android:textAppearance="?android:attr/textAppearanceSmall"
                         android:textColor="@color/txt_color" />
 
@@ -81,7 +81,7 @@
                         android:layout_weight=".7"
                         android:gravity="right"
                         android:padding="5dp"
-                        app:fontFamily="@font/roboto_medium"
+                        app:fontFamily="@font/pop_medium"
                         android:textColor="@color/txt_color" />
 
                 </LinearLayout>

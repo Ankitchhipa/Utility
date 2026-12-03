@@ -65,7 +65,7 @@
                             android:text="@string/str_model"
                             android:textColor="@color/list_item_sub_header_color"
                             android:textSize="@dimen/_10ssp"
-                            app:fontFamily="@font/roboto_regular" />
+                            app:fontFamily="@font/pop_regular" />
 
                         <TextView
                             android:id="@+id/model_name"
@@ -75,7 +75,7 @@
                             android:text="MI Max"
                             android:textColor="@color/colorPrimaryDark"
                             android:textSize="@dimen/_15ssp"
-                            app:fontFamily="@font/roboto_bold" />
+                            app:fontFamily="@font/pop_semi_bold" />
 
                     </LinearLayout>
 
@@ -99,7 +99,7 @@
                             android:text="@string/str_battery_capicty"
                             android:textColor="@color/list_item_sub_header_color"
                             android:textSize="@dimen/_10ssp"
-                            app:fontFamily="@font/roboto_regular" />
+                            app:fontFamily="@font/pop_regular" />
 
                         <TextView
                             android:id="@+id/uptime_sys"
@@ -109,7 +109,7 @@
                             android:text=""
                             android:textColor="@color/colorPrimaryDark"
                             android:textSize="@dimen/_15ssp"
-                            app:fontFamily="@font/roboto_bold" />
+                            app:fontFamily="@font/pop_semi_bold" />
 
                     </LinearLayout>
 
@@ -132,7 +132,7 @@
                             android:text="@string/android"
                             android:textColor="@color/list_item_sub_header_color"
                             android:textSize="@dimen/_10ssp"
-                            app:fontFamily="@font/roboto_regular" />
+                            app:fontFamily="@font/pop_regular" />
 
                         <TextView
                             android:id="@+id/version_name"
@@ -141,7 +141,7 @@
                             android:text="7.0 N"
                             android:textColor="@color/colorPrimaryDark"
                             android:textSize="@dimen/_15ssp"
-                            app:fontFamily="@font/roboto_bold" />
+                            app:fontFamily="@font/pop_semi_bold" />
 
                     </LinearLayout>
 
@@ -187,7 +187,7 @@
                                 android:text="@string/str_network"
                                 android:textColor="@color/black"
                                 android:textSize="@dimen/_12ssp"
-                                app:fontFamily="@font/roboto_medium" />
+                                app:fontFamily="@font/pop_medium" />
 
                             <RelativeLayout
                                 android:layout_width="match_parent"
@@ -209,7 +209,7 @@
                                     android:text="@string/str_wifi"
                                     android:textColor="@color/grey"
                                     android:textSize="@dimen/_10ssp"
-                                    app:fontFamily="@font/roboto_regular" />
+                                    app:fontFamily="@font/pop_regular" />
 
                                 <TextView
                                     android:id="@+id/tv_wifi_status"
@@ -220,7 +220,7 @@
                                     android:text=""
                                     android:textColor="@color/grey"
                                     android:textSize="@dimen/_10ssp"
-                                    app:fontFamily="@font/roboto_regular" />
+                                    app:fontFamily="@font/pop_regular" />
 
                             </RelativeLayout>
 
@@ -246,7 +246,7 @@
                                     android:text="@string/str_bluetooth"
                                     android:textColor="@color/grey"
                                     android:textSize="@dimen/_10ssp"
-                                    app:fontFamily="@font/roboto_regular" />
+                                    app:fontFamily="@font/pop_regular" />
 
                                 <TextView
                                     android:id="@+id/tv_bluetooth_status"
@@ -257,7 +257,7 @@
                                     android:text=""
                                     android:textColor="@color/grey"
                                     android:textSize="@dimen/_10ssp"
-                                    app:fontFamily="@font/roboto_regular" />
+                                    app:fontFamily="@font/pop_regular" />
 
                             </RelativeLayout>
 
@@ -282,7 +282,7 @@
                                     android:text="@string/str_location"
                                     android:textColor="@color/grey"
                                     android:textSize="@dimen/_10ssp"
-                                    app:fontFamily="@font/roboto_regular" />
+                                    app:fontFamily="@font/pop_regular" />
 
                                 <TextView
                                     android:id="@+id/tv_gps_status"
@@ -293,7 +293,7 @@
                                     android:text=""
                                     android:textColor="@color/grey"
                                     android:textSize="@dimen/_10ssp"
-                                    app:fontFamily="@font/roboto_regular" />
+                                    app:fontFamily="@font/pop_regular" />
 
                             </RelativeLayout>
 
@@ -337,7 +337,7 @@
                                 android:text="@string/str_memory"
                                 android:textColor="@color/black"
                                 android:textSize="@dimen/_12ssp"
-                                app:fontFamily="@font/roboto_medium" />
+                                app:fontFamily="@font/pop_medium" />
 
                             <RelativeLayout
                                 android:layout_width="match_parent"
@@ -376,7 +376,7 @@
                                     android:text="@string/str_memory_used"
                                     android:textColor="@color/grey"
                                     android:textSize="@dimen/_10ssp"
-                                    app:fontFamily="@font/roboto_regular" />
+                                    app:fontFamily="@font/pop_regular" />
 
                                 <TextView
                                     android:id="@+id/used_ram"
@@ -387,7 +387,7 @@
                                     android:text="2.09 GB"
                                     android:textColor="@color/grey"
                                     android:textSize="@dimen/_10ssp"
-                                    app:fontFamily="@font/roboto_regular" />
+                                    app:fontFamily="@font/pop_regular" />
 
                             </RelativeLayout>
 
@@ -407,7 +407,7 @@
                                     android:text="@string/str_available"
                                     android:textColor="@color/grey"
                                     android:textSize="@dimen/_10ssp"
-                                    app:fontFamily="@font/roboto_regular" />
+                                    app:fontFamily="@font/pop_regular" />
 
                                 <TextView
                                     android:id="@+id/avail_ram"
@@ -418,7 +418,7 @@
                                     android:text="695 MB"
                                     android:textColor="@color/grey"
                                     android:textSize="@dimen/_10ssp"
-                                    app:fontFamily="@font/roboto_regular" />
+                                    app:fontFamily="@font/pop_regular" />
 
                             </RelativeLayout>
 
@@ -438,7 +438,7 @@
                                     android:text="@string/str_total"
                                     android:textColor="@color/grey"
                                     android:textSize="@dimen/_10ssp"
-                                    app:fontFamily="@font/roboto_regular" />
+                                    app:fontFamily="@font/pop_regular" />
 
                                 <TextView
                                     android:id="@+id/tvtot_ram"
@@ -449,7 +449,7 @@
                                     android:text="695 MB"
                                     android:textColor="@color/grey"
                                     android:textSize="@dimen/_10ssp"
-                                    app:fontFamily="@font/roboto_regular" />
+                                    app:fontFamily="@font/pop_regular" />
 
                             </RelativeLayout>
 
@@ -494,7 +494,7 @@
                                 android:text="@string/str_storage"
                                 android:textColor="@color/black"
                                 android:textSize="@dimen/_12ssp"
-                                app:fontFamily="@font/roboto_medium" />
+                                app:fontFamily="@font/pop_medium" />
 
                             <RelativeLayout
                                 android:layout_width="match_parent"
@@ -535,7 +535,7 @@
                                     android:text="@string/str_used_space"
                                     android:textColor="@color/grey"
                                     android:textSize="@dimen/_10ssp"
-                                    app:fontFamily="@font/roboto_regular" />
+                                    app:fontFamily="@font/pop_regular" />
 
                                 <TextView
                                     android:id="@+id/used_space"
@@ -546,7 +546,7 @@
                                     android:text="2.09 GB"
                                     android:textColor="@color/grey"
                                     android:textSize="@dimen/_10ssp"
-                                    app:fontFamily="@font/roboto_regular" />
+                                    app:fontFamily="@font/pop_regular" />
 
                             </RelativeLayout>
 
@@ -564,7 +564,7 @@
                                     android:text="@string/str_available"
                                     android:textColor="@color/grey"
                                     android:textSize="@dimen/_10ssp"
-                                    app:fontFamily="@font/roboto_regular" />
+                                    app:fontFamily="@font/pop_regular" />
 
                                 <TextView
                                     android:id="@+id/avail_space"
@@ -575,7 +575,7 @@
                                     android:text="695 MB"
                                     android:textColor="@color/grey"
                                     android:textSize="@dimen/_10ssp"
-                                    app:fontFamily="@font/roboto_regular" />
+                                    app:fontFamily="@font/pop_regular" />
 
                             </RelativeLayout>
 
@@ -593,7 +593,7 @@
                                     android:text="@string/str_total"
                                     android:textColor="@color/grey"
                                     android:textSize="@dimen/_10ssp"
-                                    app:fontFamily="@font/roboto_regular" />
+                                    app:fontFamily="@font/pop_regular" />
 
                                 <TextView
                                     android:id="@+id/tot_space"
@@ -604,7 +604,7 @@
                                     android:text="695 MB"
                                     android:textColor="@color/grey"
                                     android:textSize="@dimen/_10ssp"
-                                    app:fontFamily="@font/roboto_regular" />
+                                    app:fontFamily="@font/pop_regular" />
 
                             </RelativeLayout>
 
@@ -639,7 +639,7 @@
                             android:text="@string/battery_info"
                             android:textColor="@color/black"
                             android:textSize="@dimen/_12ssp"
-                            app:fontFamily="@font/roboto_medium" />
+                            app:fontFamily="@font/pop_medium" />
 
                         <RelativeLayout
                             android:layout_width="match_parent"
@@ -677,7 +677,7 @@
                                 android:text="@string/str_battery_health"
                                 android:textColor="@color/grey"
                                 android:textSize="@dimen/_10ssp"
-                                app:fontFamily="@font/roboto_regular" />
+                                app:fontFamily="@font/pop_regular" />
 
                             <TextView
                                 android:id="@+id/tv_battery_health"
@@ -687,7 +687,7 @@
                                 android:text=""
                                 android:textColor="@color/grey"
                                 android:textSize="@dimen/_10ssp"
-                                app:fontFamily="@font/roboto_regular" />
+                                app:fontFamily="@font/pop_regular" />
 
                         </RelativeLayout>
 
@@ -706,7 +706,7 @@
                                 android:text="@string/str_battery_status"
                                 android:textColor="@color/grey"
                                 android:textSize="@dimen/_10ssp"
-                                app:fontFamily="@font/roboto_regular" />
+                                app:fontFamily="@font/pop_regular" />
 
                             <TextView
                                 android:id="@+id/tv_battery_status"
@@ -717,7 +717,7 @@
                                 android:text=""
                                 android:textColor="@color/grey"
                                 android:textSize="@dimen/_10ssp"
-                                app:fontFamily="@font/roboto_regular" />
+                                app:fontFamily="@font/pop_regular" />
 
                         </RelativeLayout>
 
@@ -741,7 +741,7 @@
                                 android:text="@string/str_battery_voltage"
                                 android:textColor="@color/grey"
                                 android:textSize="@dimen/_10ssp"
-                                app:fontFamily="@font/roboto_regular" />
+                                app:fontFamily="@font/pop_regular" />
 
                             <TextView
                                 android:id="@+id/tv_battery_voltage"
@@ -752,7 +752,7 @@
                                 android:text=""
                                 android:textColor="@color/grey"
                                 android:textSize="@dimen/_10ssp"
-                                app:fontFamily="@font/roboto_regular" />
+                                app:fontFamily="@font/pop_regular" />
 
                         </RelativeLayout>
 
@@ -776,7 +776,7 @@
                                 android:text="@string/str_battery_temp"
                                 android:textColor="@color/grey"
                                 android:textSize="@dimen/_10ssp"
-                                app:fontFamily="@font/roboto_regular" />
+                                app:fontFamily="@font/pop_regular" />
 
                             <TextView
                                 android:id="@+id/tv_battery_temp"
@@ -786,7 +786,7 @@
                                 android:text=""
                                 android:textColor="@color/grey"
                                 android:textSize="@dimen/_10ssp"
-                                app:fontFamily="@font/roboto_regular" />
+                                app:fontFamily="@font/pop_regular" />
 
                         </RelativeLayout>
 
@@ -811,7 +811,7 @@
                                 android:text="@string/str_battery_type"
                                 android:textColor="@color/grey"
                                 android:textSize="@dimen/_10ssp"
-                                app:fontFamily="@font/roboto_regular" />
+                                app:fontFamily="@font/pop_regular" />
 
                             <TextView
                                 android:layout_width="wrap_content"
@@ -820,7 +820,7 @@
                                 android:text=""
                                 android:textColor="@color/grey"
                                 android:textSize="@dimen/_10ssp"
-                                app:fontFamily="@font/roboto_regular" />
+                                app:fontFamily="@font/pop_regular" />
 
                         </RelativeLayout>
 
@@ -844,7 +844,7 @@
                                 android:text="@string/str_battery_status"
                                 android:textColor="@color/grey"
                                 android:textSize="@dimen/_10ssp"
-                                app:fontFamily="@font/roboto_regular" />
+                                app:fontFamily="@font/pop_regular" />
 
                             <TextView
                                 android:id="@+id/tv_battery_level"
@@ -854,7 +854,7 @@
                                 android:text=""
                                 android:textColor="@color/grey"
                                 android:textSize="@dimen/_10ssp"
-                                app:fontFamily="@font/roboto_regular" />
+                                app:fontFamily="@font/pop_regular" />
 
                         </RelativeLayout>
 

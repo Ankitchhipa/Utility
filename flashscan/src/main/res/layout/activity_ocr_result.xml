@@ -47,7 +47,7 @@
                             android:background="@null"
                             android:gravity="start|top"
                             android:lineSpacingExtra="2dp"
-                            app:fontFamily="@font/roboto_regular"
+                            app:fontFamily="@font/pop_regular"
                             android:padding="15dp"
                             android:textColor="@android:color/black"
                             android:textCursorDrawable="@null"
@@ -85,7 +85,7 @@
                             android:layout_weight="1"
                             android:background="@drawable/button_bg"
                             android:text="@string/save_as_text"
-                            app:fontFamily="@font/roboto_medium"
+                            app:fontFamily="@font/pop_medium"
                             android:textAllCaps="false"
                             android:textColor="@color/sky_blue"
                             android:textSize="14sp" />
@@ -100,7 +100,7 @@
                             android:background="@drawable/button_bg"
                             android:text="@string/view_image"
                             android:textAllCaps="false"
-                            app:fontFamily="@font/roboto_medium"
+                            app:fontFamily="@font/pop_medium"
                             android:textColor="@color/sky_blue"
                             android:textSize="14sp" />
 

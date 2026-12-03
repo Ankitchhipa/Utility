@@ -18,7 +18,7 @@
             android:layout_height="wrap_content"
             android:layout_marginTop="@dimen/_10sdp"
             android:layout_gravity="center_horizontal"
-            android:fontFamily="@font/roboto_medium"
+            android:fontFamily="@font/pop_medium"
             android:includeFontPadding="false"
             android:text="PDF Created Sucessfully"
             android:textColor="@color/black"

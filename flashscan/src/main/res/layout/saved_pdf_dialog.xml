@@ -17,7 +17,7 @@
         android:layout_width="wrap_content"
         android:layout_height="wrap_content"
         android:layout_gravity="center_horizontal"
-        android:fontFamily="@font/roboto_medium"
+        android:fontFamily="@font/pop_medium"
         android:text="@string/pdf_created_successfully"
         android:textColor="#303030"
         android:textSize="20sp" />
@@ -32,7 +32,7 @@
         <TextView
             android:layout_width="wrap_content"
             android:layout_height="wrap_content"
-            android:fontFamily="@font/roboto_bold"
+            android:fontFamily="@font/pop_semi_bold"
             android:text="@string/path"
             android:textColor="#303030"
             android:textSize="16sp" />
@@ -52,7 +52,7 @@
         android:layout_height="wrap_content"
         android:layout_gravity="center_horizontal"
         android:layout_marginTop="15dp"
-        android:fontFamily="@font/roboto_medium"
+        android:fontFamily="@font/pop_medium"
         android:text="@string/do_want_open_file"
         android:textColor="#303030"
         android:textSize="18sp" />
@@ -69,7 +69,7 @@
             android:layout_width="wrap_content"
             android:layout_height="wrap_content"
             android:background="@android:color/transparent"
-            android:fontFamily="@font/roboto_medium"
+            android:fontFamily="@font/pop_medium"
             android:text="@string/no"
             android:textColor="#303030"
             android:textSize="16sp" />
@@ -79,7 +79,7 @@
             android:layout_width="wrap_content"
             android:layout_height="wrap_content"
             android:background="@android:color/transparent"
-            android:fontFamily="@font/roboto_medium"
+            android:fontFamily="@font/pop_medium"
             android:text="@string/open"
             android:textColor="@color/sky_blue"
             android:textSize="16sp" />

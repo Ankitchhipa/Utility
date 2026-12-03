@@ -5,7 +5,7 @@
     android:id="@+id/activity_junk_delete_animation_screen"
     android:layout_width="match_parent"
     android:layout_height="match_parent"
-    android:background="@color/white"
+    android:background="@color/ui_bg"
     android:gravity="center_horizontal"
     android:orientation="vertical"
     tools:context="com.advanced.phone.junk.cache.cleaner.booster.antimalware.JunkDeleteAnimationScreen">
@@ -64,7 +64,7 @@
         android:layout_below="@+id/_layout"
         android:gravity="center"
         android:textColor="@color/txt_color"
-        app:fontFamily="@font/roboto_medium"
+        app:fontFamily="@font/pop_medium"
         android:textSize="@dimen/_14ssp"
         android:includeFontPadding="false"
         android:visibility="invisible" />
@@ -96,7 +96,7 @@
                     android:layout_width="wrap_content"
                     android:layout_height="wrap_content"
                     android:text="0"
-                    app:fontFamily="@font/roboto_medium"
+                    app:fontFamily="@font/pop_medium"
                     android:textColor="@color/colorPrimaryDark" />
 
                 <TextView
@@ -108,7 +108,7 @@
                     android:layout_marginTop="@dimen/margin_1"
                     android:gravity="top"
                     android:text="\u2103"
-                    app:fontFamily="@font/roboto_medium"
+                    app:fontFamily="@font/pop_medium"
                     android:textColor="@color/txt_color"
                     android:textSize="@dimen/font_26"
                     android:textStyle="bold" />
@@ -130,7 +130,7 @@
                 android:text="@string/str_normal"
                 android:textColor="@color/txt_color"
                 android:textSize="@dimen/font_14"
-                app:fontFamily="@font/roboto_regular"
+                app:fontFamily="@font/pop_regular"
                 tools:ignore="NotSibling" />
             <!--</RelativeLayout>-->
 
@@ -166,7 +166,7 @@
                     android:layout_width="wrap_content"
                     android:layout_height="wrap_content"
                     android:text="0"
-                    app:fontFamily="@font/roboto_medium"
+                    app:fontFamily="@font/pop_medium"
                     android:textColor="@color/colorPrimaryDark" />
 
                 <TextView
@@ -180,7 +180,7 @@
                     android:text="%"
                     android:textColor="@color/txt_color"
                     android:textSize="@dimen/font_26"
-                    app:fontFamily="@font/roboto_medium"/>
+                    app:fontFamily="@font/pop_medium"/>
             </LinearLayout>
 
 
@@ -196,7 +196,7 @@
                 android:layout_height="wrap_content"
                 android:text="@string/str_cpu_usage"
                 android:textColor="@color/txt_color"
-                app:fontFamily="@font/roboto_regular"
+                app:fontFamily="@font/pop_regular"
                 android:textSize="@dimen/font_14" />
             <!--   </RelativeLayout>-->
 
@@ -213,7 +213,7 @@
         android:layout_marginTop="@dimen/margin_5"
         android:gravity="center"
         android:text=""
-        app:fontFamily="@font/roboto_medium"
+        app:fontFamily="@font/pop_medium"
         android:textColor="@color/txt_color" />
 
     <!--<ImageView-->

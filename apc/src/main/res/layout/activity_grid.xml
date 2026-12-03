@@ -3,7 +3,7 @@
     android:layout_width="match_parent"
     android:layout_height="match_parent"
     android:animateLayoutChanges="true"
-    android:background="@android:color/white"
+    android:background="@color/ui_bg"
     android:orientation="vertical">
 
     <include
@@ -30,7 +30,7 @@
                 android:layout_marginLeft="@dimen/margin_20"
                 android:text="@string/str_size_filter"
                 android:layout_weight="1"
-                app:fontFamily="@font/roboto_regular"
+                app:fontFamily="@font/pop_regular"
                 android:layout_marginRight="@dimen/margin_20"
                 android:textColor="@color/text_color" />
 
@@ -40,7 +40,7 @@
                 android:layout_height="wrap_content"
                 android:layout_gravity="end"
                 android:layout_marginEnd="@dimen/margin_20"
-                app:fontFamily="@font/roboto_regular"
+                app:fontFamily="@font/pop_regular"
                 android:layout_marginRight="@dimen/margin_20"
                 android:textColor="@color/text_color" />
         </LinearLayout>
@@ -77,7 +77,7 @@
                 android:layout_weight="1"
                 android:gravity="start"
                 android:text="@string/low"
-                app:fontFamily="@font/roboto_medium"
+                app:fontFamily="@font/pop_medium"
                 android:textColor="@color/text_color"
                 android:textSize="@dimen/font_12" />
 
@@ -98,7 +98,7 @@
                 android:layout_height="wrap_content"
                 android:layout_weight="1"
                 android:gravity="end"
-                app:fontFamily="@font/roboto_medium"
+                app:fontFamily="@font/pop_medium"
                 android:text="@string/str_high"
                 android:textColor="@color/text_color"
                 android:textSize="@dimen/font_12" />
@@ -134,7 +134,7 @@
             android:layout_height="match_parent"
             android:gravity="center"
             android:text="@string/str_notfound"
-            app:fontFamily="@font/roboto_medium"
+            app:fontFamily="@font/pop_medium"
             android:textAppearance="?android:attr/textAppearanceMedium"
             android:textColor="@color/txt_color"
             android:visibility="gone" />
@@ -171,7 +171,7 @@
                 android:layout_height="wrap_content"
                 style="@style/BottomButtonStyle"
                 android:text="@string/str_delete"
-                app:fontFamily="@font/roboto_medium" />
+                app:fontFamily="@font/pop_medium" />
         </LinearLayout>
     </RelativeLayout>
 

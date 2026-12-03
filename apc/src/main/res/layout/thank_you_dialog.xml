@@ -31,7 +31,7 @@
             android:gravity="center"
             android:textColor="@color/colorPrimaryDark"
             android:textSize="@dimen/font_18"
-            app:fontFamily="@font/roboto_medium"
+            app:fontFamily="@font/pop_medium"
             />
 
 
@@ -44,7 +44,7 @@
             android:gravity="center"
             android:text="@string/thank_you_msg"
             android:textColor="@color/text_color"
-            app:fontFamily="@font/roboto_medium"
+            app:fontFamily="@font/pop_medium"
             android:textSize="@dimen/font_14" />
 
     </LinearLayout>
@@ -65,7 +65,7 @@
             android:layout_gravity="center"
             android:gravity="center"
             android:text="@string/str_drawer_clos"
-            app:fontFamily="@font/roboto_medium"
+            app:fontFamily="@font/pop_medium"
             android:textColor="@color/white"
             android:textSize="@dimen/font_16" />
 

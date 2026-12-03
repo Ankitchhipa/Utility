@@ -24,7 +24,7 @@
         android:paddingBottom="@dimen/margin_3"
         android:text="@string/str_app_cache"
         android:textColor="@color/txt_color"
-        app:fontFamily="@font/roboto_regular" />
+        app:fontFamily="@font/pop_regular" />
 
     <TextView
         android:id="@+id/tvdownload_app_size"
@@ -38,7 +38,7 @@
         android:paddingBottom="@dimen/margin_3"
         android:text="1mb"
         android:textColor="@color/txt_color"
-        app:fontFamily="@font/roboto_regular" />
+        app:fontFamily="@font/pop_regular" />
 
     <LinearLayout
         android:id="@+id/check_down_layout"

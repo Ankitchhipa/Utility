@@ -4,7 +4,7 @@
     xmlns:tools="http://schemas.android.com/tools"
     android:layout_width="match_parent"
     android:layout_height="match_parent"
-    android:background="@android:color/white"
+    android:background="@color/ui_bg"
     tools:context="com.advanced.phone.junk.cache.cleaner.booster.antimalware.socialmedia.SocialScanResultActivity">
 
     <RelativeLayout
@@ -51,7 +51,7 @@
                     android:layout_height="wrap_content"
                     android:text="0"
                     android:textColor="@color/colorPrimaryDark"
-                    app:fontFamily="@font/roboto_medium" />
+                    app:fontFamily="@font/pop_medium" />
 
                 <RelativeLayout
                     android:layout_width="wrap_content"
@@ -67,7 +67,7 @@
                         android:layout_marginLeft="@dimen/margin_2"
                         android:text=""
                         android:textColor="@color/txt_color"
-                        app:fontFamily="@font/roboto_medium" />
+                        app:fontFamily="@font/pop_medium" />
 
                     <TextView
                         android:id="@+id/symbol"
@@ -76,7 +76,7 @@
                         android:layout_below="@+id/junkdisplay_sizetv_unit"
                         android:text=""
                         android:textColor="@color/txt_color"
-                        app:fontFamily="@font/roboto_medium" />
+                        app:fontFamily="@font/pop_medium" />
                 </RelativeLayout>
 
 
@@ -91,7 +91,7 @@
                 android:text="@string/str_space_optimized"
                 android:textColor="@color/txt_color"
                 android:textSize="@dimen/_14ssp"
-                app:fontFamily="@font/roboto_regular" />
+                app:fontFamily="@font/pop_regular" />
 
         </LinearLayout>
 

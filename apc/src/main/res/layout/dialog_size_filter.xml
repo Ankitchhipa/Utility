@@ -22,19 +22,19 @@
             android:layout_width="wrap_content"
             android:layout_height="wrap_content"
             android:text="@string/level"
-            app:fontFamily="@font/roboto_medium" />
+            app:fontFamily="@font/pop_medium" />
 
         <com.google.android.material.tabs.TabItem
             android:layout_width="wrap_content"
             android:layout_height="wrap_content"
             android:text="@string/time_gap"
-            app:fontFamily="@font/roboto_medium" />
+            app:fontFamily="@font/pop_medium" />
 
         <com.google.android.material.tabs.TabItem
             android:layout_width="wrap_content"
             android:layout_height="wrap_content"
             android:text="@string/str_gps"
-            app:fontFamily="@font/roboto_medium" />
+            app:fontFamily="@font/pop_medium" />
 
 
     </com.google.android.material.tabs.TabLayout>
@@ -49,7 +49,7 @@
         android:text="@string/str_matchingleab"
         android:textColor="@android:color/white"
         android:textSize="16sp"
-        app:fontFamily="@font/roboto_regular" />
+        app:fontFamily="@font/pop_regular" />
 
     <LinearLayout
         android:layout_width="match_parent"
@@ -69,7 +69,7 @@
             android:text="Level"
             android:textColor="@color/filter_tab_text_color"
             android:textSize="@dimen/font_14"
-            app:fontFamily="@font/roboto_medium" />
+            app:fontFamily="@font/pop_medium" />
 
         <androidx.legacy.widget.Space
             android:layout_width="@dimen/margin_1"
@@ -86,7 +86,7 @@
             android:text="@string/time_gap"
             android:textColor="@color/filter_tab_text_color"
             android:textSize="@dimen/font_14"
-            app:fontFamily="@font/roboto_medium" />
+            app:fontFamily="@font/pop_medium" />
 
         <androidx.legacy.widget.Space
             android:layout_width="@dimen/margin_1"
@@ -103,7 +103,7 @@
             android:text="@string/str_gps"
             android:textColor="@color/filter_tab_text_color"
             android:textSize="@dimen/font_14"
-            app:fontFamily="@font/roboto_medium" />
+            app:fontFamily="@font/pop_medium" />
     </LinearLayout>
 
     <TextView
@@ -115,7 +115,7 @@
         android:layout_marginEnd="@dimen/margin_20"
         android:layout_marginRight="@dimen/margin_20"
         android:textColor="@color/text_color"
-        app:fontFamily="@font/roboto_regular" />
+        app:fontFamily="@font/pop_regular" />
 
 
     <ImageView
@@ -151,7 +151,7 @@
             android:text="@string/low"
             android:textColor="@color/text_color"
             android:textSize="@dimen/font_12"
-            app:fontFamily="@font/roboto_regular" />
+            app:fontFamily="@font/pop_regular" />
 
         <androidx.appcompat.widget.AppCompatCheckBox
             android:id="@+id/default_chkBox"
@@ -173,7 +173,7 @@
             android:text="@string/str_high"
             android:textColor="@color/text_color"
             android:textSize="@dimen/font_12"
-            app:fontFamily="@font/roboto_regular" />
+            app:fontFamily="@font/pop_regular" />
     </LinearLayout>
 
     <LinearLayout
@@ -191,7 +191,7 @@
             android:text="@string/str_cancel"
             android:layout_margin="@dimen/_10sdp"
             android:textColor="@android:color/white"
-            app:fontFamily="@font/roboto_medium" />
+            app:fontFamily="@font/pop_medium" />
 
         <Button
             android:id="@+id/btn_ok"
@@ -203,7 +203,7 @@
             android:layout_margin="@dimen/_10sdp"
             android:text="@string/str_ok"
             android:textColor="@android:color/white"
-            app:fontFamily="@font/roboto_medium" />
+            app:fontFamily="@font/pop_medium" />
 
     </LinearLayout>
 

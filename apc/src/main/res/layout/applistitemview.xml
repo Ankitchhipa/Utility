@@ -34,7 +34,7 @@
             android:text=""
             android:textSize="@dimen/_12ssp"
             android:textColor="@color/black"
-            app:fontFamily="@font/roboto_regular" />
+            app:fontFamily="@font/pop_regular" />
 
         <TextView
             android:id="@+id/appitem_size"
@@ -44,7 +44,7 @@
             android:layout_marginEnd="@dimen/margin_8"
             android:text=""
             android:textColor="@color/black"
-            app:fontFamily="@font/roboto_regular" />
+            app:fontFamily="@font/pop_regular" />
 
         <CheckBox
             android:id="@+id/appitem_check"

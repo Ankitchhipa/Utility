@@ -35,7 +35,7 @@
                 android:text="Preferences"
                 android:textColor="@color/black_text_color"
                 android:textSize="@dimen/_10ssp"
-                app:fontFamily="@font/roboto_medium" />
+                app:fontFamily="@font/pop_medium" />
 
             <androidx.appcompat.widget.AppCompatTextView
                 android:layout_width="match_parent"
@@ -45,7 +45,7 @@
                 android:text="Personalize how documents are sorted, saved, and processed."
                 android:textColor="#6E7C8F"
                 android:textSize="@dimen/_10ssp"
-                app:fontFamily="@font/roboto_regular" />
+                app:fontFamily="@font/pop_regular" />
 
             <androidx.cardview.widget.CardView
                 android:layout_width="match_parent"
@@ -99,7 +99,7 @@
                                 android:id="@+id/tv_default_sorting"
                                 android:layout_width="wrap_content"
                                 android:layout_height="wrap_content"
-                                android:fontFamily="@font/roboto_medium"
+                                android:fontFamily="@font/pop_medium"
                                 android:includeFontPadding="false"
                                 android:text="@string/default_sorting"
                                 android:textColor="@color/black"
@@ -112,7 +112,7 @@
                                 android:text="Choose the default order for your files."
                                 android:textColor="#748196"
                                 android:textSize="@dimen/_9ssp"
-                                app:fontFamily="@font/roboto_regular" />
+                                app:fontFamily="@font/pop_regular" />
                         </LinearLayout>
 
                         <androidx.appcompat.widget.AppCompatImageView
@@ -148,7 +148,7 @@
                             <TextView
                                 android:layout_width="wrap_content"
                                 android:layout_height="wrap_content"
-                                android:fontFamily="@font/roboto_medium"
+                                android:fontFamily="@font/pop_medium"
                                 android:includeFontPadding="false"
                                 android:text="@string/sort_by"
                                 android:textColor="@color/black"
@@ -188,7 +188,7 @@
                                     android:layout_height="wrap_content"
                                     android:buttonTint="@color/black_text_color"
                                     android:checked="false"
-                                    android:fontFamily="@font/roboto_regular"
+                                    android:fontFamily="@font/pop_regular"
                                     android:includeFontPadding="false"
                                     android:text="@string/modification_time_ascending"
                                     android:textColor="@color/black_text_color"
@@ -200,7 +200,7 @@
                                     android:layout_height="wrap_content"
                                     android:layout_marginTop="10dp"
                                     android:buttonTint="@color/black_text_color"
-                                    android:fontFamily="@font/roboto_regular"
+                                    android:fontFamily="@font/pop_regular"
                                     android:text="@string/modification_time_descending"
                                     android:textColor="@color/black_text_color"
                                     android:textSize="@dimen/_10ssp" />
@@ -212,7 +212,7 @@
                                     android:layout_marginTop="10dp"
                                     android:buttonTint="@color/black_text_color"
                                     android:checked="false"
-                                    android:fontFamily="@font/roboto_regular"
+                                    android:fontFamily="@font/pop_regular"
                                     android:text="@string/name_a_to_z"
                                     android:textColor="@color/black_text_color"
                                     android:textSize="@dimen/_10ssp" />
@@ -224,7 +224,7 @@
                                     android:layout_marginTop="10dp"
                                     android:buttonTint="@color/black_text_color"
                                     android:checked="false"
-                                    android:fontFamily="@font/roboto_regular"
+                                    android:fontFamily="@font/pop_regular"
                                     android:text="@string/name_z_to_a"
                                     android:textColor="@color/black_text_color"
                                     android:textSize="@dimen/_10ssp" />
@@ -249,7 +249,7 @@
                                 android:layout_marginEnd="@dimen/_5sdp"
                                 android:layout_weight="1"
                                 android:background="@drawable/bg_button"
-                                android:fontFamily="@font/roboto_medium"
+                                android:fontFamily="@font/pop_medium"
                                 android:gravity="center"
                                 android:paddingVertical="@dimen/_8sdp"
                                 android:text="@string/cancel"
@@ -263,7 +263,7 @@
                                 android:layout_marginStart="@dimen/_5sdp"
                                 android:layout_weight="1"
                                 android:background="@drawable/bg_button"
-                                android:fontFamily="@font/roboto_medium"
+                                android:fontFamily="@font/pop_medium"
                                 android:gravity="center"
                                 android:paddingVertical="@dimen/_8sdp"
                                 android:text="@string/save"
@@ -351,7 +351,7 @@
                                 android:id="@+id/tv_pdf_page_size"
                                 android:layout_width="wrap_content"
                                 android:layout_height="wrap_content"
-                                android:fontFamily="@font/roboto_medium"
+                                android:fontFamily="@font/pop_medium"
                                 android:includeFontPadding="false"
                                 android:text="@string/pdf_page_size"
                                 android:textColor="@android:color/black"
@@ -364,7 +364,7 @@
                                 android:text="Select the PDF page format used when exporting."
                                 android:textColor="#748196"
                                 android:textSize="@dimen/_9ssp"
-                                app:fontFamily="@font/roboto_regular" />
+                                app:fontFamily="@font/pop_regular" />
                         </LinearLayout>
 
                         <androidx.appcompat.widget.AppCompatImageView
@@ -411,7 +411,7 @@
                                 android:layout_marginEnd="@dimen/_5sdp"
                                 android:layout_weight="1"
                                 android:background="@drawable/bg_button"
-                                android:fontFamily="@font/roboto_medium"
+                                android:fontFamily="@font/pop_medium"
                                 android:gravity="center"
                                 android:paddingVertical="@dimen/_8sdp"
                                 android:text="@android:string/cancel"
@@ -425,7 +425,7 @@
                                 android:layout_marginStart="@dimen/_5sdp"
                                 android:layout_weight="1"
                                 android:background="@drawable/bg_button"
-                                android:fontFamily="@font/roboto_medium"
+                                android:fontFamily="@font/pop_medium"
                                 android:gravity="center"
                                 android:paddingVertical="@dimen/_8sdp"
                                 android:text="@string/save"
@@ -551,7 +551,7 @@
                             <TextView
                                 android:layout_width="match_parent"
                                 android:layout_height="wrap_content"
-                                android:fontFamily="@font/roboto_medium"
+                                android:fontFamily="@font/pop_medium"
                                 android:includeFontPadding="false"
                                 android:text="@string/auto_crop"
                                 android:textColor="@color/black"
@@ -560,7 +560,7 @@
                             <TextView
                                 android:layout_width="wrap_content"
                                 android:layout_height="wrap_content"
-                                android:fontFamily="@font/roboto_regular"
+                                android:fontFamily="@font/pop_regular"
                                 android:includeFontPadding="false"
                                 android:text="@string/auto_crop_setting_desc"
                                 android:textColor="#757575"

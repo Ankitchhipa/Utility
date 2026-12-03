@@ -40,7 +40,7 @@
                 android:text="@string/tut_add_sign_txt"
                 android:textColor="@android:color/white"
                 android:textSize="16sp"
-                app:fontFamily="@font/roboto_regular" />
+                app:fontFamily="@font/pop_regular" />
 
             <Button
                 android:id="@+id/btn_got_it"
@@ -53,7 +53,7 @@
                 android:text="@string/got_it"
                 android:textAllCaps="false"
                 android:textColor="@android:color/white"
-                app:fontFamily="@font/roboto_medium" />
+                app:fontFamily="@font/pop_medium" />
         </LinearLayout>
 
         <LinearLayout

@@ -29,7 +29,7 @@
                 android:paddingTop="4dp"
                 android:paddingBottom="4dp"
                 android:textColor="@color/black"
-                app:fontFamily="@font/roboto_bold"
+                app:fontFamily="@font/pop_semi_bold"
                 android:text="@string/scanned_text"
                 android:textSize="@dimen/_12ssp" />
 

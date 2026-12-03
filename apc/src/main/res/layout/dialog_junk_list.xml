@@ -21,7 +21,7 @@
             android:gravity="center"
             android:text="@string/str_path"
             android:textColor="@color/text_color"
-            app:fontFamily="@font/roboto_medium"
+            app:fontFamily="@font/pop_medium"
             android:textSize="@dimen/font_18" />
 
         <!--<View-->
@@ -59,7 +59,7 @@
             android:gravity="center"
             android:text="@string/str_ok"
             android:textColor="@android:color/white"
-            app:fontFamily="@font/roboto_medium"
+            app:fontFamily="@font/pop_medium"
             android:textSize="@dimen/font_18" />
     </LinearLayout>
 </RelativeLayout>

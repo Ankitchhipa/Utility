@@ -117,7 +117,7 @@
                 android:text="0"
                 android:textColor="@color/colorPrimaryDark"
                 android:textSize="@dimen/_30sdp"
-                app:fontFamily="@font/roboto_medium" />
+                app:fontFamily="@font/pop_medium" />
 
             <RelativeLayout
                 android:layout_width="wrap_content"
@@ -134,7 +134,7 @@
                     android:text="Image(s)"
                     android:textSize="@dimen/_15sdp"
                     android:textColor="@color/text_color"
-                    app:fontFamily="@font/roboto_medium" />
+                    app:fontFamily="@font/pop_medium" />
 
 
             </RelativeLayout>
@@ -151,7 +151,7 @@
             android:text=""
             android:textColor="@color/text_color"
             android:textSize="@dimen/_14ssp"
-            app:fontFamily="@font/roboto_regular" />
+            app:fontFamily="@font/pop_regular" />
     </LinearLayout>
 
     <!--</android.support.design.widget.AppBarLayout>-->
@@ -179,7 +179,7 @@
                 android:paddingBottom="@dimen/margin_15"
                 android:text="@string/str_no_duplicate"
                 android:textColor="@color/txt_color"
-                app:fontFamily="@font/roboto_regular" />
+                app:fontFamily="@font/pop_regular" />
 
             <LinearLayout
                 android:layout_width="match_parent"
@@ -260,7 +260,7 @@
                 android:textAppearance="?android:attr/textAppearanceSmall"
                 android:textColor="@color/txt_color"
                 android:textSize="@dimen/font_18"
-                app:fontFamily="@font/roboto_medium" />
+                app:fontFamily="@font/pop_medium" />
 
             <!--<View-->
             <!--android:layout_width="match_parent"-->
@@ -288,7 +288,7 @@
                         android:text="@string/str_camera"
                         android:textColor="@color/txt_color"
                         app:buttonTint="@color/colorPrimaryDark"
-                        app:fontFamily="@font/roboto_regular" />
+                        app:fontFamily="@font/pop_regular" />
 
                     <View
                         android:layout_width="match_parent"
@@ -307,7 +307,7 @@
                         android:paddingBottom="@dimen/activity_horizontal_marginbig"
                         android:text="@string/str_all_photos"
                         android:textColor="@color/txt_color"
-                        app:fontFamily="@font/roboto_regular" />
+                        app:fontFamily="@font/pop_regular" />
 
                     <View
                         android:layout_width="match_parent"
@@ -325,7 +325,7 @@
                         android:text="@string/str_select_folder"
                         android:textColor="@color/txt_color"
                         app:buttonTint="@color/colorPrimaryDark"
-                        app:fontFamily="@font/roboto_regular" />
+                        app:fontFamily="@font/pop_regular" />
                 </RadioGroup>
             </LinearLayout>
 
@@ -361,7 +361,7 @@
             android:onClick="scanClick"
             android:text="@string/str_re_scan"
             style="@style/BottomButtonStyle"
-            app:fontFamily="@font/roboto_medium" />
+            app:fontFamily="@font/pop_medium" />
     </LinearLayout>
 
 </LinearLayout>

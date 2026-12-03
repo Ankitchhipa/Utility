@@ -121,7 +121,7 @@
                                 android:includeFontPadding="false"
                                 android:text="0"
                                 android:textColor="@color/colorPrimaryDark"
-                                app:fontFamily="@font/roboto_medium" />
+                                app:fontFamily="@font/pop_medium" />
 
 
                             <TextView
@@ -134,7 +134,7 @@
                                 android:textColor="@color/txt_color"
                                 android:textSize="@dimen/font_18"
                                 android:textStyle="bold"
-                                app:fontFamily="@font/roboto_regular" />
+                                app:fontFamily="@font/pop_regular" />
                         </RelativeLayout>
                     </LinearLayout>
 
@@ -148,7 +148,7 @@
                         android:text="@string/str_normal"
                         android:textColor="@color/txt_color"
                         android:textSize="@dimen/font_16"
-                        app:fontFamily="@font/roboto_regular" />
+                        app:fontFamily="@font/pop_regular" />
                 </RelativeLayout>
 
             </LinearLayout>
@@ -199,7 +199,7 @@
                                 android:text="0"
                                 android:textColor="@color/colorPrimaryDark"
                                 android:textStyle="bold"
-                                app:fontFamily="@font/roboto_medium" />
+                                app:fontFamily="@font/pop_medium" />
 
 
                             <TextView
@@ -211,7 +211,7 @@
                                 android:text="%"
                                 android:textColor="@color/text_color"
                                 android:textSize="@dimen/font_18"
-                                app:fontFamily="@font/roboto_regular" />
+                                app:fontFamily="@font/pop_regular" />
                         </RelativeLayout>
                     </LinearLayout>
 
@@ -224,7 +224,7 @@
                         android:text="@string/str_cpu_usage"
                         android:textColor="@color/text_color"
                         android:textSize="@dimen/font_16"
-                        app:fontFamily="@font/roboto_regular" />
+                        app:fontFamily="@font/pop_regular" />
                 </RelativeLayout>
             </LinearLayout>
 
@@ -395,7 +395,7 @@
                             android:layout_height="wrap_content"
                             android:text="Device getting all heated up?\nCool it down withing seconds."
                             android:textSize="@dimen/font_13"
-                            app:fontFamily="@font/roboto_regular" />
+                            app:fontFamily="@font/pop_regular" />
                     </LinearLayout>
 
                 </androidx.appcompat.widget.LinearLayoutCompat>
@@ -415,7 +415,7 @@
                     android:textAllCaps="true"
                     android:textColor="@color/white"
                     android:textSize="12sp"
-                    app:fontFamily="@font/roboto_medium" />
+                    app:fontFamily="@font/pop_medium" />
             </LinearLayout>
 
             <LinearLayout
@@ -454,7 +454,7 @@
                             android:text="Keep your device free from malicious malware."
                             android:textSize="@dimen/font_13"
                             android:textStyle="bold"
-                            app:fontFamily="@font/roboto_regular" />
+                            app:fontFamily="@font/pop_regular" />
                     </LinearLayout>
 
                 </androidx.appcompat.widget.LinearLayoutCompat>
@@ -475,7 +475,7 @@
                     android:textColor="@color/white"
                     android:textSize="12sp"
                     android:textStyle="bold"
-                    app:fontFamily="@font/roboto_medium" />
+                    app:fontFamily="@font/pop_medium" />
             </LinearLayout>
 
             <LinearLayout
@@ -514,7 +514,7 @@
                             android:text="Many duplicate photos are occupying your device's space!"
                             android:textSize="@dimen/font_13"
                             android:textStyle="bold"
-                            app:fontFamily="@font/roboto_regular" />
+                            app:fontFamily="@font/pop_regular" />
                     </LinearLayout>
 
                 </androidx.appcompat.widget.LinearLayoutCompat>
@@ -534,7 +534,7 @@
                     android:textAllCaps="true"
                     android:textColor="@color/white"
                     android:textSize="12sp"
-                    app:fontFamily="@font/roboto_medium" />
+                    app:fontFamily="@font/pop_medium" />
             </LinearLayout>
 
             <LinearLayout
@@ -572,7 +572,7 @@
                             android:layout_height="wrap_content"
                             android:text="Battery getting drained? Enjoy your phone for longer hours!"
                             android:textSize="@dimen/font_13"
-                            app:fontFamily="@font/roboto_regular" />
+                            app:fontFamily="@font/pop_regular" />
                     </LinearLayout>
 
                 </androidx.appcompat.widget.LinearLayoutCompat>
@@ -592,7 +592,7 @@
                     android:textAllCaps="true"
                     android:textColor="@color/white"
                     android:textSize="12sp"
-                    app:fontFamily="@font/roboto_medium" />
+                    app:fontFamily="@font/pop_medium" />
             </LinearLayout>
 
             <LinearLayout
@@ -630,7 +630,7 @@
                             android:layout_height="wrap_content"
                             android:text="Phone slowing down? Improve your device's speed in one click!"
                             android:textSize="@dimen/font_13"
-                            app:fontFamily="@font/roboto_regular" />
+                            app:fontFamily="@font/pop_regular" />
                     </LinearLayout>
 
                 </androidx.appcompat.widget.LinearLayoutCompat>
@@ -650,7 +650,7 @@
                     android:textAllCaps="true"
                     android:textColor="@color/white"
                     android:textSize="12sp"
-                    app:fontFamily="@font/roboto_medium" />
+                    app:fontFamily="@font/pop_medium" />
             </LinearLayout>
 
             <LinearLayout
@@ -688,7 +688,7 @@
                             android:layout_height="wrap_content"
                             android:text="A lot of junk is affecting your phone's performance"
                             android:textSize="@dimen/font_13"
-                            app:fontFamily="@font/roboto_regular" />
+                            app:fontFamily="@font/pop_regular" />
                     </LinearLayout>
 
                 </androidx.appcompat.widget.LinearLayoutCompat>
@@ -708,7 +708,7 @@
                     android:textAllCaps="true"
                     android:textColor="@color/white"
                     android:textSize="12sp"
-                    app:fontFamily="@font/roboto_medium" />
+                    app:fontFamily="@font/pop_medium" />
             </LinearLayout>
         </LinearLayout>
 

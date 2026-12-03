@@ -108,6 +108,13 @@
     </style>
 
     <!-- ===================== Text ===================== -->
+    <style name="UiTabText" parent="TextAppearance.Design.Tab">
+        <item name="android:textSize">14sp</item>
+        <item name="android:textAllCaps">false</item>
+        <item name="android:fontFamily">@font/pop_semi_bold</item>
+        <item name="fontFamily">@font/pop_semi_bold</item>
+    </style>
+
     <style name="UI.Text" parent="">
         <item name="android:textColor">@color/ui_text_primary</item>
         <item name="android:includeFontPadding">false</item>

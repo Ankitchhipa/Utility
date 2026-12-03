@@ -35,7 +35,7 @@
             android:layout_width="match_parent"
             android:layout_height="0dp"
             android:layout_weight="1"
-            app:fontFamily="@font/roboto_bold"
+            app:fontFamily="@font/pop_semi_bold"
             android:gravity="center"
             android:text="@string/no_document_found"
             android:textSize="18sp"
@@ -63,7 +63,7 @@
                 android:layout_gravity="center"
                 android:layout_marginTop="20dp"
                 android:gravity="center"
-                app:fontFamily="@font/roboto_medium"
+                app:fontFamily="@font/pop_medium"
                 android:text="@string/no_favorite_document"
                 android:textColor="#464646"
                 android:textSize="18sp" />
@@ -76,7 +76,7 @@
                 android:layout_marginTop="8dp"
                 android:layout_marginEnd="30dp"
                 android:gravity="center"
-                app:fontFamily="@font/roboto_regular"
+                app:fontFamily="@font/pop_regular"
                 android:text="@string/click_star_doc"
                 android:textColor="#464646"
                 android:textSize="14sp" />

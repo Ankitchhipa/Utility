@@ -20,7 +20,7 @@
         android:text="@string/storage"
         android:textColor="@color/grey_200"
         android:textSize="@dimen/_12ssp"
-        app:fontFamily="@font/roboto_regular" />
+        app:fontFamily="@font/pop_regular" />
 
     <LinearLayout
         android:layout_width="match_parent"
@@ -45,7 +45,7 @@
                 android:text="@string/apps"
                 android:textColor="@color/black"
                 android:textSize="@dimen/_11ssp"
-                app:fontFamily="@font/roboto_regular" />
+                app:fontFamily="@font/pop_regular" />
 
             <androidx.appcompat.widget.AppCompatTextView
                 android:id="@+id/tv_apps"
@@ -56,7 +56,7 @@
                 android:text="6.36 GB"
                 android:textColor="@color/black"
                 android:textSize="@dimen/_11ssp"
-                app:fontFamily="@font/roboto_regular" />
+                app:fontFamily="@font/pop_regular" />
 
         </LinearLayout>
 
@@ -75,7 +75,7 @@
                 android:text="@string/photos"
                 android:textColor="@color/black"
                 android:textSize="@dimen/_11ssp"
-                app:fontFamily="@font/roboto_regular" />
+                app:fontFamily="@font/pop_regular" />
 
             <androidx.appcompat.widget.AppCompatTextView
                 android:id="@+id/tv_photos"
@@ -86,7 +86,7 @@
                 android:text="2.37 GB"
                 android:textColor="@color/black"
                 android:textSize="@dimen/_11ssp"
-                app:fontFamily="@font/roboto_regular" />
+                app:fontFamily="@font/pop_regular" />
 
         </LinearLayout>
 
@@ -104,7 +104,7 @@
                 android:text="@string/audio"
                 android:textColor="@color/black"
                 android:textSize="@dimen/_11ssp"
-                app:fontFamily="@font/roboto_regular" />
+                app:fontFamily="@font/pop_regular" />
 
             <androidx.appcompat.widget.AppCompatTextView
                 android:id="@+id/tv_audio"
@@ -115,7 +115,7 @@
                 android:text="1.17 GB"
                 android:textColor="@color/black"
                 android:textSize="@dimen/_11ssp"
-                app:fontFamily="@font/roboto_regular" />
+                app:fontFamily="@font/pop_regular" />
 
         </LinearLayout>
 
@@ -134,7 +134,7 @@
                 android:text="@string/videos"
                 android:textColor="@color/black"
                 android:textSize="@dimen/_11ssp"
-                app:fontFamily="@font/roboto_regular" />
+                app:fontFamily="@font/pop_regular" />
 
             <androidx.appcompat.widget.AppCompatTextView
                 android:id="@+id/tv_videos"
@@ -145,7 +145,7 @@
                 android:text="9.64 GB"
                 android:textColor="@color/black"
                 android:textSize="@dimen/_11ssp"
-                app:fontFamily="@font/roboto_regular" />
+                app:fontFamily="@font/pop_regular" />
 
         </LinearLayout>
 
@@ -163,7 +163,7 @@
                 android:text="Other files"
                 android:textColor="@color/black"
                 android:textSize="@dimen/_11ssp"
-                app:fontFamily="@font/roboto_regular" />
+                app:fontFamily="@font/pop_regular" />
 
             <androidx.appcompat.widget.AppCompatTextView
                 android:id="@+id/tv_other_files"
@@ -174,7 +174,7 @@
                 android:text="130 MB"
                 android:textColor="@color/black"
                 android:textSize="@dimen/_11ssp"
-                app:fontFamily="@font/roboto_regular" />
+                app:fontFamily="@font/pop_regular" />
 
         </LinearLayout>
 

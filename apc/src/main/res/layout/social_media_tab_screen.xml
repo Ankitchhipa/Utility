@@ -55,7 +55,7 @@
                         android:layout_height="wrap_content"
                         android:text="0"
                         android:textColor="@color/colorPrimaryDark"
-                        app:fontFamily="@font/roboto_medium" />
+                        app:fontFamily="@font/pop_medium" />
 
                     <RelativeLayout
                         android:layout_width="wrap_content"
@@ -69,7 +69,7 @@
                             android:layout_height="wrap_content"
                             android:layout_marginStart="@dimen/margin_2"
                             android:layout_marginLeft="@dimen/margin_2"
-                            app:fontFamily="@font/roboto_medium"
+                            app:fontFamily="@font/pop_medium"
                             android:textColor="@color/txt_color" />
 
                         <TextView
@@ -80,7 +80,7 @@
                             android:layout_alignParentStart="true"
                             android:layout_marginStart="0dp"
                             android:text=""
-                            app:fontFamily="@font/roboto_medium"
+                            app:fontFamily="@font/pop_medium"
                             android:textColor="@color/txt_color" />
                     </RelativeLayout>
                 </LinearLayout>
@@ -91,7 +91,7 @@
                     android:layout_height="wrap_content"
                     android:text="@string/str_space_optimized"
                     android:textColor="@color/text_color"
-                    app:fontFamily="@font/roboto_regular"
+                    app:fontFamily="@font/pop_regular"
                     android:textSize="@dimen/font_17" />
 
             </LinearLayout>
@@ -151,7 +151,7 @@
                 style="@style/BottomButtonStyle"
                 android:layout_height="wrap_content"
                 android:text="@string/str_clean"
-                app:fontFamily="@font/roboto_medium"
+                app:fontFamily="@font/pop_medium"
                 android:textSize="@dimen/font_18" />
 
 

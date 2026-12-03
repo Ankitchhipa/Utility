@@ -35,7 +35,7 @@
                 android:layout_weight="1"
                 android:gravity="center"
                 android:paddingLeft="@dimen/margin_8"
-                app:fontFamily="@font/roboto_medium"
+                app:fontFamily="@font/pop_medium"
                 android:paddingRight="@dimen/margin_8"
                 android:text="@string/str_wait_have"
                 android:textColor="@color/text_color"
@@ -64,7 +64,7 @@
                     android:layout_gravity="center"
                     android:layout_weight="1"
                     android:padding="@dimen/margin_8"
-                    app:fontFamily="@font/roboto_medium"
+                    app:fontFamily="@font/pop_medium"
                     android:text="@string/str_manyphoto"
                     android:textColor="@color/text_color"
                     android:textSize="@dimen/font_16" />

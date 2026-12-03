@@ -33,7 +33,7 @@
                 android:layout_height="wrap_content"
                 android:layout_marginLeft="@dimen/margin_16"
                 android:layout_marginRight="@dimen/margin_16"
-                app:fontFamily="@font/roboto_regular"
+                app:fontFamily="@font/pop_regular"
                 android:gravity="center"
                 android:text="@string/permission_to_access_media_files_photos"
                 android:textColor="@color/txt_color"
@@ -65,7 +65,7 @@
                     android:layout_centerInParent="true"
                     android:background="@null"
                     android:text="@string/go_to_settings"
-                    app:fontFamily="@font/roboto_medium"
+                    app:fontFamily="@font/pop_medium"
                     android:textColor="@android:color/white"
                     android:textSize="@dimen/font_18" />
             </RelativeLayout>

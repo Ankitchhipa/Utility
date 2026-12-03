@@ -108,7 +108,7 @@
                 android:textColor="@color/txt_color"
                 android:includeFontPadding="false"
                 android:textSize="@dimen/_14ssp"
-                app:fontFamily="@font/roboto_medium" />
+                app:fontFamily="@font/pop_medium" />
         </RelativeLayout>
 
     </LinearLayout>

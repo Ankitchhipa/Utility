@@ -22,7 +22,7 @@
             android:layout_height="wrap_content"
             style="@style/BottomButtonStyle"
             android:text="@string/str_socialdelete"
-            app:fontFamily="@font/roboto_medium"/>
+            app:fontFamily="@font/pop_medium"/>
     </LinearLayout>
 
     <ListView

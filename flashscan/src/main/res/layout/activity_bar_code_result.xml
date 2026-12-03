@@ -62,7 +62,7 @@
                         android:text="@string/detect_code_successfully"
                         android:textColor="#66687A"
                         android:textSize="16sp"
-                        app:fontFamily="@font/roboto_medium" />
+                        app:fontFamily="@font/pop_medium" />
 
                     <TextView
                         android:id="@+id/tv_date"
@@ -72,7 +72,7 @@
                         android:gravity="center"
                         android:textColor="#686C6D"
                         android:textSize="14sp"
-                        app:fontFamily="@font/roboto_regular"
+                        app:fontFamily="@font/pop_regular"
                         tools:text="22nd April 2020, 11:45 PM" />
 
                     <TextView
@@ -84,7 +84,7 @@
                         android:text="@string/recognization_result"
                         android:textColor="@android:color/black"
                         android:textSize="14sp"
-                        app:fontFamily="@font/roboto_medium" />
+                        app:fontFamily="@font/pop_medium" />
 
                     <ScrollView
                         android:layout_width="match_parent"
@@ -104,7 +104,7 @@
                             android:padding="15dp"
                             android:textColor="@color/sky_blue"
                             android:textSize="14sp"
-                            app:fontFamily="@font/roboto_regular"
+                            app:fontFamily="@font/pop_regular"
                             tools:text="https://www.google.com/search?q=qr+code+ scanner&amp;safe=active&amp;rlz=1C1CHB" />
                     </ScrollView>
 
@@ -135,7 +135,7 @@
                             android:textAllCaps="false"
                             android:textColor="@color/sky_blue"
                             android:textSize="14sp"
-                            app:fontFamily="@font/roboto_medium"
+                            app:fontFamily="@font/pop_medium"
                             tools:text="@string/open_url" />
 
                         <Button

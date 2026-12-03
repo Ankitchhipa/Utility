@@ -256,7 +256,7 @@
                                 android:gravity="center"
                                 android:singleLine="true"
                                 android:textColor="@color/text_color"
-                                app:fontFamily="@font/roboto_regular" />
+                                app:fontFamily="@font/pop_regular" />
 
                             <ProgressBar
                                 android:id="@+id/progressBar"
@@ -297,7 +297,7 @@
                                     android:singleLine="true"
                                     android:textColor="@color/card_orange"
                                     android:textSize="@dimen/font_16"
-                                    app:fontFamily="@font/roboto_medium" />
+                                    app:fontFamily="@font/pop_medium" />
 
                             </LinearLayout>
 
@@ -314,7 +314,7 @@
                                 android:singleLine="true"
                                 android:textColor="@color/txt_color"
                                 android:textSize="@dimen/font_14"
-                                app:fontFamily="@font/roboto_regular" />
+                                app:fontFamily="@font/pop_regular" />
                         </LinearLayout>
 
                         <TextView
@@ -365,7 +365,7 @@
                             android:textColor="@color/txt_color"
                             android:textSize="@dimen/font_20"
                             android:textStyle="bold"
-                            app:fontFamily="@font/roboto_medium" />
+                            app:fontFamily="@font/pop_medium" />
 
                         <TextView
                             android:layout_width="wrap_content"
@@ -378,7 +378,7 @@
                             android:text="@string/str_recommended_scan"
                             android:textColor="@color/txt_color"
                             android:textSize="@dimen/font_13"
-                            app:fontFamily="@font/roboto_regular" />
+                            app:fontFamily="@font/pop_regular" />
 
                         <androidx.legacy.widget.Space
                             android:layout_width="match_parent"
@@ -394,7 +394,7 @@
                             android:text="@string/str_scan_file"
                             android:textColor="@android:color/white"
                             android:textSize="@dimen/font_16"
-                            app:fontFamily="@font/roboto_medium" />
+                            app:fontFamily="@font/pop_medium" />
 
                     </LinearLayout>
 
@@ -423,7 +423,7 @@
                             android:text="@string/powered_by"
                             android:textColor="@color/text_color"
                             android:textSize="@dimen/font_12"
-                            app:fontFamily="@font/roboto_medium" />
+                            app:fontFamily="@font/pop_medium" />
 
                         <ImageView
                             android:layout_width="wrap_content"
@@ -437,7 +437,7 @@
                             android:text="@string/avira"
                             android:textColor="@color/text_color"
                             android:textSize="@dimen/font_12"
-                            app:fontFamily="@font/roboto_regular" />
+                            app:fontFamily="@font/pop_regular" />
                     </LinearLayout>
 
                     <Button
@@ -455,7 +455,7 @@
                         android:textColor="#2048A7"
                         android:textSize="@dimen/font_17"
                         android:visibility="gone"
-                        app:fontFamily="@font/roboto_medium" />
+                        app:fontFamily="@font/pop_medium" />
 
                     <LinearLayout
                         android:id="@+id/ad_view_banner_container"
@@ -482,7 +482,7 @@
                         android:layout_height="wrap_content"
                         style="@style/BottomButtonStyle"
                         android:text="@string/stop_scan"
-                        app:fontFamily="@font/roboto_medium" />
+                        app:fontFamily="@font/pop_medium" />
 
 
                 </LinearLayout>

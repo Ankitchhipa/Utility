@@ -5,7 +5,7 @@
     android:layout_width="match_parent"
     android:layout_height="match_parent"
     android:layout_below="@id/toolbar"
-    android:background="@color/white"
+    android:background="@color/ui_bg"
     app:layout_behavior="@string/appbar_scrolling_view_behavior"
     tools:context="com.advanced.phone.junk.cache.cleaner.booster.antimalware.DownloadsScreen"
     tools:showIn="@layout/activity_downloads_screen">
@@ -48,7 +48,7 @@
             android:layout_width="match_parent"
             android:layout_height="wrap_content"
             android:text="@string/str_delete"
-            app:fontFamily="@font/roboto_medium" />
+            app:fontFamily="@font/pop_medium" />
 
         <include layout="@layout/btm_ads" />
 

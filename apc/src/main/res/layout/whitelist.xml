@@ -32,7 +32,7 @@
             android:text="@string/str_no_record"
             android:textColor="@color/black"
             android:textSize="@dimen/font_17"
-            app:fontFamily="@font/roboto_medium" />
+            app:fontFamily="@font/pop_medium" />
     </LinearLayout>
 
     <ListView
