@@ -23,31 +23,31 @@
         <item quantity="many">You can only select up to %1$d media files</item>
     </plurals>
 
-    <string name="app_sub_title">All Tools &amp; Utilities</string>
+    <string name="app_sub_title">PDF Scanner &amp; Phone Cleaner</string>
     <string name="smartShare">ShareHub</string>
     <string name="smartShare_desc">Send/Receive files – Fast &amp; Secure.</string>
 
     <string name="scanHub">Quick Scan</string>
-    <string name="scanHub_decs">👉 Scan documents and save as clear PDFs 📄✨</string>
+    <string name="scanHub_decs">Scan documents, receipts and IDs into sharp PDFs in seconds.</string>
 
     <string name="boostX">Phone Cleaner</string>
-    <string name="boostX_desc">👉 Free up space and speed up your phone 📱✨</string>
+    <string name="boostX_desc">Remove junk files and free up storage on your phone.</string>
 
     <string name="refer_friends">Refer to Friends &amp; Family</string>
-    <string name="refer_friends_desc">Refer Mobibuz to friends and family and earn rewards for each successful sign-up!</string>
+    <string name="refer_friends_desc">Share Utilify with friends and family and help them scan and clean smarter.</string>
 
     <string name="many_task_content">One App, Many Solutions!</string>
     <string name="fast_file_transfer">Fast File Transfer</string>
     <string name="clean_speed_up">Clean &amp; Speed Up</string>
     <string name="scan_documents">Scan Documents</string>
-    <string name="everything_you_need_all_in_one">Everything you need,\nright at your fingertips.</string>
+    <string name="everything_you_need_all_in_one">Scan, clean and organise —\nall in one app.</string>
     <string name="storage_access">Storage Access</string>
     <string name="allow_usage_data_access">Allow usage data access</string>
     <string name="share_now"><u>Start Sharing</u></string>
     <string name="scan_now"><u>Start Scanning</u></string>
     <string name="run_boost"><u>Boost Speed</u></string>
 
-    <string name="anti_malware_database_version">TurboClean Database Version : %s</string>
+    <string name="anti_malware_database_version">Utilify Database Version : %s</string>
 
     <string name="t1_content">Share Files Seamlessly – Anytime, Anywhere</string>
     <string name="t2_content">Auto-Detect &amp; Remove Duplicate Media</string>
@@ -55,4 +55,11 @@
     <string name="t4_content">All-in-One PDF Solution: Create, Edit, Sign &amp; Secure.</string>
     <string name="t5_content">Quick Scan for Docs, QR &amp; Barcodes</string>
     <string name="copyrights_msg">Design &amp; Developed by Ankit Chhipa</string>
+    <!-- Brand overrides for strings that come from library modules (commonRes, apc) -->
+    <string name="share_content">Hey! I\'ve been using Utilify to scan documents into PDFs and clear junk files from my phone. It\'s free and really handy — give it a try:\n\n%s</string>
+    <string name="info_icon_txt">This feature lets you exclude apps from Utilify\'s Anti-Malware scan and whitelist them. Just turn on the toggle for the apps you want to skip.</string>
+    <string name="str_update_avl">A newer version of Utilify is available. We recommend updating the app.</string>
+    <string name="str_smart_cleaner">Utilify Cleaner</string>
+    <string name="str_turbo_cleaner_noti_detail">Remind me to clean social junk with Utilify</string>
+    <string name="str_turbo_cleaner_noti_detail_off">Don’t remind me to clean social junk with Utilify</string>
 </resources>

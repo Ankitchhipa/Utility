@@ -431,10 +431,10 @@
     <string name="unlimited_scans">Unlimited Scans</string>
     <string name="batch_scan">Batch Scan</string>
     <string name="rewarded_ads">Rewarded ads</string>
-    <string name="signature_desc">Authenticate your files by placing your signature on the image or PDFs.</string>
-    <string name="pdf_password_protect_desc">Secure confidential files by adding a password on the PDF you share.</string>
-    <string name="anti_counterfeit_desc">Remove watermark and add custom watermark to your files.</string>
-    <string name="ads_free_desc">Don’t let ads interrupt your work.</string>
+    <string name="signature_desc">Sign documents in seconds — place your signature anywhere on a scan or PDF.</string>
+    <string name="pdf_password_protect_desc">Lock sensitive PDFs with a password before you share them.</string>
+    <string name="anti_counterfeit_desc">Remove the app watermark or add your own custom mark.</string>
+    <string name="ads_free_desc">A clean, distraction-free experience with zero ads.</string>
     <string name="get_access_to_premium_tools">Get Access To Premium Features</string>
     <string name="upgrade_to_premium">Upgrade Your Experience</string>
     <string name="premium_features_details">Access Premium Tools</string>
@@ -442,7 +442,7 @@
     <string name="buy_now_for_499_per_month">Buy now for %1$s per month</string>
     <string name="buy_now_quarterly">Buy Now for %1$s Quarterly\n (3 Day Free Trial)</string>
     <!--  <string name="buy_now_yearly">Buy Now for %1$s Yearly\n (3 Day Free Trial)</string> -->
-    <string name="buy_now_yearly">Buy Now for %1$s Yearly</string>
+    <string name="buy_now_yearly">Yearly plan · %1$s / year</string>
     <string name="auto_renews_yearly_cancel_anytime">Subscription Auto Renews. Cancel Anytime.</string>
     <string name="auto_renews_monthly_cancel_anytime">Auto renews monthly. Cancel anytime</string>
     <string name="what_does_this_auto_renewal_plan_offer">What Does This Auto-renewal Plan Offer?</string>
@@ -524,5 +524,19 @@
     <string name="transalate_text">transalate_text</string>
     <string name="pdf_extension_error">File extension should be ".pdf"</string>
     <string name="pdf_extension_name_error">Please enter valid name</string>
+    <!-- Premium screen (redesign) -->
+    <string name="close">Close</string>
+    <string name="premium_hero_badge">UTILIFY PRO</string>
+    <string name="premium_hero_title">Unlock Everything</string>
+    <string name="premium_hero_subtitle">Scan smarter with pro tools — no ads, no limits, no watermarks.</string>
+    <string name="premium_compare_title">Free vs Pro</string>
+    <string name="premium_col_free">Free</string>
+    <string name="premium_col_pro">Pro</string>
+    <string name="premium_why_title">Why go Pro?</string>
+    <string name="premium_trust_line">Secure payment via Google Play · Cancel anytime</string>
+    <string name="premium_trial_title">Start your 3-day free trial</string>
+    <string name="premium_best_value">BEST VALUE</string>
+    <string name="premium_disclaimer_title">Subscription terms</string>
+    <string name="premium_disclaimer_content">Payment is charged to your Google Play account at confirmation of purchase, after the free trial ends. Your subscription renews automatically at the same price unless cancelled at least 24 hours before the end of the current period. You can manage or cancel your subscription anytime in Google Play → Payments &amp; subscriptions.</string>
+    <string name="premium_auto_renew_note">No charge during the trial. Auto-renews, cancel anytime.</string>
 </resources>
-

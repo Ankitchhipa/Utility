@@ -45,7 +45,7 @@
     <string-array name="description_title">
         <item> @string/signature_ </item>
         <item> @string/pdf_password_protect </item>
-        <item> @string/anti_counterfeit </item>
+        <item> @string/anti_counterfeit_2 </item>
         <item> @string/ads_free </item>
     </string-array>
 

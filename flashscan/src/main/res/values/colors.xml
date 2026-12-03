@@ -105,4 +105,14 @@
     <color name="white">#fff</color>
     <color name="device_not">#e63428</color>
 
+    <!-- Premium screen -->
+    <color name="premium_gradient_end">#0A6FC2</color>
+    <color name="premium_gold">#FFC83D</color>
+    <color name="premium_bg">#F4F7FB</color>
+    <color name="premium_surface">#EAF2FB</color>
+    <color name="premium_divider">#DCE3EC</color>
+    <color name="premium_text_primary">#0F1B2D</color>
+    <color name="premium_text_secondary">#5F6B7A</color>
+    <color name="premium_disabled">#9AA7B6</color>
+
 </resources>
