@@ -19,18 +19,18 @@ class ReferFriendActivity : AppCompatActivity() {
         binding = ActivityReferFriendBinding.inflate(layoutInflater)
         setContentView(binding.root)
 
-        binding.referFriendToolbar.ivBack.setOnClickListener { finish() }
-
-        binding.referFriendToolbar.tvTitle.text = "Refer a Friend"
+        binding.header.btnBack.setOnClickListener { finish() }
+        binding.header.headerTitle.text = getString(com.utilify.boost.cleaner.R.string.ui_row_share)
+        com.itl.commonres.ui.UiMotion.popIn(binding.art, 60L)
+        com.itl.commonres.ui.UiMotion.staggerIn(listOf(binding.share), 300L)
 
         binding.share.setOnClickListener {
-            Log.e("Playstore Url==", "onCreate: ${Constants.playStoreUrl}")
             CommonMethods.logCustomFireBaseEvents(
                 "ReferFriendActivity",
                 Constants.CLICK_SHARE
             )
             val shareContent =
-                getString(R.string.share_content, Constants.playStoreUrl)
+                getString(com.utilify.boost.cleaner.R.string.share_content, Constants.playStoreUrl)
             shareLink(shareContent)
         }
 

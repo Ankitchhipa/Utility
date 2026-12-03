@@ -41,6 +41,9 @@ public class OrderToApi {
     }
 
     public void doOrder(Purchase purchase, int whichPlan) {
+        // The original vendor's server is not used in Utilify: skip the network call.
+        if (onApiResult != null) onApiResult.onApiResponse();
+        if (true) return;
         if (util.isConnectingToInternet()) {
             RequestOrder requestOrder = requestParams(purchase, whichPlan);
 
@@ -71,6 +74,9 @@ public class OrderToApi {
     }
 
     public void doOrder(DummyPurchaseModel dummyPurchaseModel, int whichPlan) {
+        // The original vendor's server is not used in Utilify: skip the network call.
+        if (onApiResult != null) onApiResult.onApiResponse();
+        if (true) return;
         if (util.isConnectingToInternet()) {
             RequestOrder requestOrder = requestParams(dummyPurchaseModel, whichPlan);
 

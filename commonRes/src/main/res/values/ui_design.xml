@@ -1,0 +1,251 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+    Utilify design system.
+    Shared by every module (app, flashscan, apc) through commonRes.
+    Everything is prefixed `ui_` / `UI.` / `Theme.Utilify` so it never collides
+    with the older module resources.
+-->
+<resources xmlns:tools="http://schemas.android.com/tools">
+
+    <!-- ===================== Colours ===================== -->
+    <!-- Brand: the cyan-to-blue of the "U" logo -->
+    <color name="ui_brand">#1270F5</color>
+    <color name="ui_brand_dark">#0A4FC4</color>
+    <color name="ui_brand_start">#00B8FF</color>
+    <color name="ui_brand_end">#1462F5</color>
+    <color name="ui_brand_soft">#E8F1FF</color>
+
+    <!-- Feature accents -->
+    <color name="ui_scan">#1270F5</color>
+    <color name="ui_scan_soft">#E8F1FF</color>
+    <color name="ui_clean">#10B981</color>
+    <color name="ui_clean_soft">#E3F8F0</color>
+    <color name="ui_pro">#F5A524</color>
+    <color name="ui_pro_soft">#FFF5DF</color>
+    <color name="ui_danger">#EF4444</color>
+
+    <!-- Neutrals -->
+    <color name="ui_bg">#F4F7FB</color>
+    <color name="ui_surface">#FFFFFF</color>
+    <color name="ui_surface_variant">#EEF3F9</color>
+    <color name="ui_outline">#E3E9F1</color>
+    <color name="ui_text_primary">#0F1B2D</color>
+    <color name="ui_text_secondary">#5F6B7A</color>
+    <color name="ui_text_tertiary">#97A3B3</color>
+    <color name="ui_on_brand">#FFFFFF</color>
+    <color name="ui_scrim">#66000000</color>
+
+    <!-- ===================== Shapes & spacing ===================== -->
+    <dimen name="ui_radius_s">10dp</dimen>
+    <dimen name="ui_radius_m">16dp</dimen>
+    <dimen name="ui_radius_l">22dp</dimen>
+    <dimen name="ui_radius_xl">28dp</dimen>
+    <dimen name="ui_space_xs">4dp</dimen>
+    <dimen name="ui_space_s">8dp</dimen>
+    <dimen name="ui_space_m">16dp</dimen>
+    <dimen name="ui_space_l">20dp</dimen>
+    <dimen name="ui_space_xl">28dp</dimen>
+    <dimen name="ui_screen_padding">20dp</dimen>
+    <dimen name="ui_button_height">54dp</dimen>
+    <dimen name="ui_icon_tile">48dp</dimen>
+    <dimen name="ui_toolbar_height">64dp</dimen>
+
+    <!-- ===================== Theme ===================== -->
+    <!--
+        Bridge theme: Material widgets (MaterialCardView, MaterialButton, chips,
+        switches) work, but plain <Button>s in shared dialogs keep their
+        current AppCompat look.
+    -->
+    <style name="Theme.Utilify" parent="Theme.MaterialComponents.Light.NoActionBar.Bridge">
+        <item name="colorPrimary">@color/ui_brand</item>
+        <item name="colorPrimaryVariant">@color/ui_brand_dark</item>
+        <item name="colorOnPrimary">@color/ui_on_brand</item>
+        <item name="colorSecondary">@color/ui_clean</item>
+        <item name="colorOnSecondary">@color/ui_on_brand</item>
+        <item name="colorAccent">@color/ui_brand</item>
+        <item name="colorControlActivated">@color/ui_brand</item>
+        <item name="colorSurface">@color/ui_surface</item>
+        <item name="colorOnSurface">@color/ui_text_primary</item>
+        <item name="android:colorBackground">@color/ui_bg</item>
+        <item name="android:windowBackground">@color/ui_bg</item>
+        <item name="android:statusBarColor">@color/ui_bg</item>
+        <item name="android:navigationBarColor">@color/ui_surface</item>
+        <item name="android:windowLightStatusBar">true</item>
+        <item name="android:windowLightNavigationBar" tools:targetApi="27">true</item>
+        <item name="android:fontFamily">@font/pop_regular</item>
+        <item name="fontFamily">@font/pop_regular</item>
+        <item name="android:windowAnimationStyle">@style/UI.WindowAnimation</item>
+        <item name="android:windowOptOutEdgeToEdgeEnforcement" tools:targetApi="35">true</item>
+        <item name="materialCardViewStyle">@style/UI.Card</item>
+        <item name="switchStyle">@style/UI.Switch</item>
+        <item name="shapeAppearanceSmallComponent">@style/UI.Shape.Small</item>
+        <item name="shapeAppearanceMediumComponent">@style/UI.Shape.Medium</item>
+    </style>
+
+    <!-- Splash: same as Theme.Utilify, but no preview window flash -->
+    <style name="Theme.Utilify.Splash">
+        <item name="android:windowDisablePreview">true</item>
+    </style>
+
+    <!-- ===================== Motion ===================== -->
+    <!-- Smooth slide + fade for every screen open/close -->
+    <style name="UI.WindowAnimation" parent="@android:style/Animation.Activity">
+        <item name="android:activityOpenEnterAnimation">@anim/ui_screen_open_enter</item>
+        <item name="android:activityOpenExitAnimation">@anim/ui_screen_open_exit</item>
+        <item name="android:activityCloseEnterAnimation">@anim/ui_screen_close_enter</item>
+        <item name="android:activityCloseExitAnimation">@anim/ui_screen_close_exit</item>
+    </style>
+
+    <!-- ===================== Shapes ===================== -->
+    <style name="UI.Shape.Small" parent="">
+        <item name="cornerFamily">rounded</item>
+        <item name="cornerSize">@dimen/ui_radius_s</item>
+    </style>
+
+    <style name="UI.Shape.Medium" parent="">
+        <item name="cornerFamily">rounded</item>
+        <item name="cornerSize">@dimen/ui_radius_m</item>
+    </style>
+
+    <!-- ===================== Text ===================== -->
+    <style name="UI.Text" parent="">
+        <item name="android:textColor">@color/ui_text_primary</item>
+        <item name="android:includeFontPadding">false</item>
+        <item name="android:fontFamily">@font/pop_regular</item>
+        <item name="fontFamily">@font/pop_regular</item>
+    </style>
+
+    <style name="UI.Text.Display">
+        <item name="android:textSize">28sp</item>
+        <item name="android:fontFamily">@font/pop_bold</item>
+        <item name="fontFamily">@font/pop_bold</item>
+        <item name="android:letterSpacing">-0.01</item>
+    </style>
+
+    <style name="UI.Text.Headline">
+        <item name="android:textSize">22sp</item>
+        <item name="android:fontFamily">@font/pop_semi_bold</item>
+        <item name="fontFamily">@font/pop_semi_bold</item>
+    </style>
+
+    <style name="UI.Text.Title">
+        <item name="android:textSize">17sp</item>
+        <item name="android:fontFamily">@font/pop_semi_bold</item>
+        <item name="fontFamily">@font/pop_semi_bold</item>
+    </style>
+
+    <style name="UI.Text.Body">
+        <item name="android:textSize">14sp</item>
+        <item name="android:textColor">@color/ui_text_secondary</item>
+        <item name="android:lineSpacingExtra">3sp</item>
+    </style>
+
+    <style name="UI.Text.BodyStrong">
+        <item name="android:textSize">15sp</item>
+        <item name="android:fontFamily">@font/pop_medium</item>
+        <item name="fontFamily">@font/pop_medium</item>
+    </style>
+
+    <style name="UI.Text.Caption">
+        <item name="android:textSize">12sp</item>
+        <item name="android:textColor">@color/ui_text_secondary</item>
+    </style>
+
+    <style name="UI.Text.Overline">
+        <item name="android:textSize">11sp</item>
+        <item name="android:textColor">@color/ui_text_tertiary</item>
+        <item name="android:fontFamily">@font/pop_semi_bold</item>
+        <item name="fontFamily">@font/pop_semi_bold</item>
+        <item name="android:letterSpacing">0.1</item>
+        <item name="android:textAllCaps">true</item>
+    </style>
+
+    <!-- ===================== Components ===================== -->
+    <style name="UI.Card" parent="Widget.MaterialComponents.CardView">
+        <item name="cardBackgroundColor">@color/ui_surface</item>
+        <item name="cardCornerRadius">@dimen/ui_radius_l</item>
+        <item name="cardElevation">0dp</item>
+        <item name="strokeColor">@color/ui_outline</item>
+        <item name="strokeWidth">1dp</item>
+        <item name="rippleColor">@color/ui_brand_soft</item>
+        <item name="android:stateListAnimator">@animator/ui_press_scale</item>
+    </style>
+
+    <!-- Card that floats a little (hero sections) -->
+    <style name="UI.Card.Raised">
+        <item name="cardElevation">6dp</item>
+        <item name="strokeWidth">0dp</item>
+    </style>
+
+    <style name="UI.Button" parent="Widget.MaterialComponents.Button.UnelevatedButton">
+        <item name="android:minHeight">@dimen/ui_button_height</item>
+        <item name="android:insetTop">0dp</item>
+        <item name="android:insetBottom">0dp</item>
+        <item name="cornerRadius">@dimen/ui_radius_m</item>
+        <item name="android:textAllCaps">false</item>
+        <item name="android:textSize">15sp</item>
+        <item name="android:fontFamily">@font/pop_semi_bold</item>
+        <item name="fontFamily">@font/pop_semi_bold</item>
+        <item name="android:letterSpacing">0</item>
+        <item name="backgroundTint">@color/ui_brand</item>
+        <item name="android:textColor">@color/ui_on_brand</item>
+        <item name="iconTint">@color/ui_on_brand</item>
+        <item name="android:stateListAnimator">@animator/ui_press_scale</item>
+    </style>
+
+    <style name="UI.Button.Tonal">
+        <item name="backgroundTint">@color/ui_brand_soft</item>
+        <item name="android:textColor">@color/ui_brand</item>
+        <item name="iconTint">@color/ui_brand</item>
+    </style>
+
+    <style name="UI.Button.Text" parent="Widget.MaterialComponents.Button.TextButton">
+        <item name="android:textAllCaps">false</item>
+        <item name="android:textSize">14sp</item>
+        <item name="android:fontFamily">@font/pop_medium</item>
+        <item name="fontFamily">@font/pop_medium</item>
+        <item name="android:textColor">@color/ui_text_secondary</item>
+        <item name="android:letterSpacing">0</item>
+    </style>
+
+    <style name="UI.Switch" parent="Widget.MaterialComponents.CompoundButton.Switch">
+        <item name="thumbTint">@color/ui_switch_thumb</item>
+        <item name="trackTint">@color/ui_switch_track</item>
+    </style>
+
+    <!-- Round icon button (back, menu, crown) -->
+    <style name="UI.IconButton" parent="">
+        <item name="android:layout_width">44dp</item>
+        <item name="android:layout_height">44dp</item>
+        <item name="android:padding">11dp</item>
+        <item name="android:background">@drawable/ui_bg_icon_button</item>
+        <item name="android:scaleType">centerInside</item>
+        <item name="android:stateListAnimator">@animator/ui_press_scale</item>
+        <item name="tint">@color/ui_text_primary</item>
+    </style>
+
+    <!-- Rounded tile behind an icon, tinted per feature -->
+    <style name="UI.IconTile" parent="">
+        <item name="android:layout_width">@dimen/ui_icon_tile</item>
+        <item name="android:layout_height">@dimen/ui_icon_tile</item>
+        <item name="android:padding">11dp</item>
+        <item name="android:background">@drawable/ui_bg_icon_tile</item>
+        <item name="android:scaleType">centerInside</item>
+    </style>
+
+    <!-- Settings-style row -->
+    <style name="UI.ListRow" parent="">
+        <item name="android:layout_width">match_parent</item>
+        <item name="android:layout_height">wrap_content</item>
+        <item name="android:minHeight">64dp</item>
+        <item name="android:gravity">center_vertical</item>
+        <item name="android:orientation">horizontal</item>
+        <item name="android:paddingStart">16dp</item>
+        <item name="android:paddingEnd">12dp</item>
+        <item name="android:paddingTop">10dp</item>
+        <item name="android:paddingBottom">10dp</item>
+        <item name="android:background">?attr/selectableItemBackground</item>
+        <item name="android:clickable">true</item>
+        <item name="android:focusable">true</item>
+    </style>
+</resources>

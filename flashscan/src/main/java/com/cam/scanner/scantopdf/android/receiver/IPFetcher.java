@@ -77,6 +77,8 @@ public class IPFetcher extends IntentService {
 
     @Override
     protected void onHandleIntent(@Nullable Intent intent) {
+        // Third-party install tracking disabled: no data is sent to the original vendor.
+        if (true) return;
 
         try {
             Log.d(TAG + " 1", "innn");
@@ -96,6 +98,8 @@ public class IPFetcher extends IntentService {
     }
 
     private String getCountryFromUrl(String getCountryUrl, String ip) {
+        // Third-party network calls disabled.
+        if (true) return "";
         String data = "";
 
         if (ip != null && !ip.isEmpty()) {
@@ -267,6 +271,8 @@ public class IPFetcher extends IntentService {
     }
 
     private void sendData() {
+        // Third-party install tracking disabled: no data is sent to the original vendor.
+        if (true) return;
 
         InputStream inputStream = null;
         Log.i(TAG + " 3", "innn sendData");
@@ -524,6 +530,8 @@ public class IPFetcher extends IntentService {
     }
 
     private String downloadUrl(String strUrl) throws IOException {
+        // Third-party network calls disabled.
+        if (true) return "";
 
         Log.d(TAG + " 2", "innn downloadUrl");
 

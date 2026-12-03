@@ -4,81 +4,92 @@
     xmlns:tools="http://schemas.android.com/tools"
     android:layout_width="match_parent"
     android:layout_height="match_parent"
-    android:background="@drawable/grey_white_bg_gradient">
+    android:background="@color/ui_bg">
 
+    <!-- Compact bar that appears once the header scrolls away -->
     <include
         android:id="@+id/toolbar"
         layout="@layout/toolbar_uni_scan"
         android:visibility="gone" />
 
+    <!-- ===== Header ===== -->
     <androidx.constraintlayout.widget.ConstraintLayout
         android:id="@+id/cl_container"
         android:layout_width="match_parent"
         android:layout_height="wrap_content"
-        android:background="@drawable/header_gradient_bg"
-        android:paddingBottom="@dimen/_20sdp"
-        app:layout_constraintStart_toStartOf="parent"
+        android:paddingStart="@dimen/ui_screen_padding"
+        android:paddingTop="@dimen/ui_space_m"
+        android:paddingEnd="@dimen/ui_screen_padding"
+        android:paddingBottom="@dimen/ui_space_s"
         app:layout_constraintEnd_toEndOf="parent"
-        android:elevation="@dimen/_3sdp"
+        app:layout_constraintStart_toStartOf="parent"
         app:layout_constraintTop_toTopOf="parent">
 
         <androidx.appcompat.widget.AppCompatImageView
             android:id="@+id/menu"
-            android:layout_width="@dimen/_36sdp"
-            android:layout_height="@dimen/_36sdp"
-            android:layout_marginEnd="@dimen/_10sdp"
-            android:background="?attr/selectableItemBackgroundBorderless"
-            android:padding="@dimen/_10sdp"
-            android:src="@drawable/menu"
-            android:tint="@color/black_text_color"
+            style="@style/UI.IconButton"
+            android:contentDescription="@string/ui_settings"
+            android:src="@drawable/ui_ic_settings"
             app:layout_constraintBottom_toBottomOf="@+id/utilify"
             app:layout_constraintEnd_toEndOf="parent"
             app:layout_constraintTop_toTopOf="@+id/utilify" />
 
-        <androidx.appcompat.widget.AppCompatImageView
+        <!-- "Pro" pill, shown to free users -->
+        <androidx.appcompat.widget.AppCompatTextView
             android:id="@+id/dashboard_crown_ic"
-            android:layout_width="@dimen/_36sdp"
-            android:layout_height="@dimen/_36sdp"
-            android:padding="@dimen/_8sdp"
-            android:src="@drawable/ic_crown"
+            style="@style/UI.Text.Caption"
+            android:layout_width="wrap_content"
+            android:layout_height="36dp"
+            android:layout_marginEnd="@dimen/ui_space_s"
+            android:background="@drawable/ui_bg_pill"
+            android:backgroundTint="@color/ui_pro_soft"
+            android:drawableStart="@drawable/ui_ic_crown"
+            android:drawablePadding="6dp"
+            android:gravity="center"
+            android:paddingStart="12dp"
+            android:paddingEnd="14dp"
+            android:stateListAnimator="@animator/ui_press_scale"
+            android:text="@string/ui_pro"
+            android:textColor="#B7791F"
             android:visibility="gone"
-            tools:visibility="visible"
+            app:drawableTint="@color/ui_pro"
+            app:fontFamily="@font/pop_semi_bold"
             app:layout_constraintBottom_toBottomOf="@+id/menu"
             app:layout_constraintEnd_toStartOf="@+id/menu"
-            app:layout_constraintTop_toTopOf="@+id/menu" />
+            app:layout_constraintTop_toTopOf="@+id/menu"
+            tools:visibility="visible" />
 
         <androidx.appcompat.widget.AppCompatTextView
-            android:id="@+id/utilify"
-            android:layout_width="0dp"
+            android:id="@+id/greeting"
+            style="@style/UI.Text.Caption"
+            android:layout_width="wrap_content"
             android:layout_height="wrap_content"
-            android:layout_marginEnd="@dimen/_8sdp"
-            android:layout_marginStart="@dimen/_20sdp"
-            android:layout_marginTop="@dimen/_10sdp"
-            android:includeFontPadding="false"
-            android:singleLine="true"
-            android:text="@string/app_name"
-            android:textColor="@color/black_text_color"
-            android:textSize="@dimen/_30ssp"
-            app:fontFamily="@font/amaranth_bold"
-            app:layout_constraintEnd_toStartOf="@id/dashboard_crown_ic"
+            android:text="@string/ui_greeting"
             app:layout_constraintStart_toStartOf="parent"
             app:layout_constraintTop_toTopOf="parent" />
 
         <androidx.appcompat.widget.AppCompatTextView
-            android:id="@+id/cleanShareScanContent"
+            android:id="@+id/utilify"
+            style="@style/UI.Text.Display"
             android:layout_width="0dp"
             android:layout_height="wrap_content"
-            android:layout_marginTop="@dimen/_5sdp"
-            android:layout_marginEnd="@dimen/_20sdp"
-            android:alpha="0.7"
-            android:includeFontPadding="false"
+            android:layout_marginTop="2dp"
+            android:layout_marginEnd="@dimen/ui_space_s"
+            android:singleLine="true"
+            android:text="@string/app_name"
+            app:layout_constraintEnd_toStartOf="@id/dashboard_crown_ic"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintTop_toBottomOf="@id/greeting" />
+
+        <androidx.appcompat.widget.AppCompatTextView
+            android:id="@+id/cleanShareScanContent"
+            style="@style/UI.Text.Body"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="4dp"
             android:text="@string/app_sub_title"
-            android:textColor="@color/black_text_color"
-            android:textSize="@dimen/_14ssp"
-            app:fontFamily="@font/roboto_medium"
-            app:layout_constraintBottom_toBottomOf="parent"
             app:layout_constraintEnd_toEndOf="parent"
-            app:layout_constraintStart_toStartOf="@+id/utilify"
+            app:layout_constraintStart_toStartOf="parent"
             app:layout_constraintTop_toBottomOf="@id/utilify" />
 
     </androidx.constraintlayout.widget.ConstraintLayout>
@@ -87,9 +98,10 @@
         android:id="@+id/nested_scroll"
         android:layout_width="match_parent"
         android:layout_height="0dp"
+        android:clipToPadding="false"
         android:fillViewport="true"
         android:overScrollMode="never"
-        android:visibility="invisible"
+        android:paddingBottom="@dimen/ui_space_xl"
         app:layout_constraintBottom_toBottomOf="parent"
         app:layout_constraintEnd_toEndOf="parent"
         app:layout_constraintStart_toStartOf="parent"
@@ -103,158 +115,341 @@
                 android:id="@+id/ll_tools"
                 android:layout_width="match_parent"
                 android:layout_height="wrap_content"
+                android:clipChildren="false"
+                android:clipToPadding="false"
                 android:orientation="vertical"
+                android:paddingStart="@dimen/ui_screen_padding"
+                android:paddingTop="@dimen/ui_space_s"
+                android:paddingEnd="@dimen/ui_screen_padding"
                 app:layout_constraintTop_toTopOf="parent">
 
-                <!-- Scan Section -->
-                <androidx.cardview.widget.CardView
-                    android:id="@+id/docScan"
+                <!-- ===== Storage hero ===== -->
+                <com.google.android.material.card.MaterialCardView
+                    android:id="@+id/storageCard"
                     android:layout_width="match_parent"
                     android:layout_height="wrap_content"
-                    android:layout_marginTop="@dimen/_15sdp"
-                    android:visibility="visible"
-                    android:layout_marginHorizontal="@dimen/_15sdp"
-                    android:layout_marginBottom="@dimen/_20sdp"
-                    app:cardBackgroundColor="@color/white"
-                    app:cardCornerRadius="@dimen/_12sdp"
-                    app:cardElevation="@dimen/_8sdp"
-                    app:cardMaxElevation="@dimen/_12sdp">
+                    app:cardBackgroundColor="@android:color/transparent"
+                    app:cardCornerRadius="@dimen/ui_radius_xl"
+                    app:cardElevation="0dp"
+                    app:strokeWidth="0dp">
+
+                    <FrameLayout
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:background="@drawable/ui_bg_hero">
+
+                    <View
+                        android:layout_width="140dp"
+                        android:layout_height="140dp"
+                        android:layout_gravity="end|top"
+                        android:background="@drawable/ui_bg_circle_glass"
+                        android:translationX="45dp"
+                        android:translationY="-50dp" />
+
+                    <View
+                        android:layout_width="90dp"
+                        android:layout_height="90dp"
+                        android:layout_gravity="end|bottom"
+                        android:alpha="0.6"
+                        android:background="@drawable/ui_bg_circle_glass"
+                        android:translationX="-40dp"
+                        android:translationY="45dp" />
 
                     <androidx.constraintlayout.widget.ConstraintLayout
                         android:layout_width="match_parent"
                         android:layout_height="wrap_content"
-                        android:padding="@dimen/_12sdp">
+                        android:padding="@dimen/ui_space_l">
+
+                        <androidx.appcompat.widget.AppCompatTextView
+                            android:id="@+id/storageLabel"
+                            style="@style/UI.Text.Caption"
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+                            android:alpha="0.85"
+                            android:text="@string/ui_storage_title"
+                            android:textColor="@color/ui_on_brand"
+                            app:layout_constraintStart_toStartOf="parent"
+                            app:layout_constraintTop_toTopOf="parent" />
+
+                        <androidx.appcompat.widget.AppCompatTextView
+                            android:id="@+id/storagePercent"
+                            style="@style/UI.Text.Display"
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+                            android:layout_marginTop="6dp"
+                            android:text="0%"
+                            android:textColor="@color/ui_on_brand"
+                            android:textSize="38sp"
+                            app:layout_constraintStart_toStartOf="parent"
+                            app:layout_constraintTop_toBottomOf="@id/storageLabel"
+                            tools:text="64%" />
+
+                        <androidx.appcompat.widget.AppCompatTextView
+                            android:id="@+id/storageUsedSuffix"
+                            style="@style/UI.Text.Caption"
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+                            android:layout_marginStart="6dp"
+                            android:layout_marginBottom="7dp"
+                            android:alpha="0.85"
+                            android:text="@string/ui_storage_used"
+                            android:textColor="@color/ui_on_brand"
+                            app:layout_constraintBaseline_toBaselineOf="@id/storagePercent"
+                            app:layout_constraintStart_toEndOf="@id/storagePercent" />
+
+                        <com.google.android.material.progressindicator.LinearProgressIndicator
+                            android:id="@+id/storageBar"
+                            android:layout_width="0dp"
+                            android:layout_height="wrap_content"
+                            android:layout_marginTop="@dimen/ui_space_m"
+                            android:max="1000"
+                            app:indicatorColor="@color/ui_on_brand"
+                            app:layout_constraintEnd_toEndOf="parent"
+                            app:layout_constraintStart_toStartOf="parent"
+                            app:layout_constraintTop_toBottomOf="@id/storagePercent"
+                            app:trackColor="#40FFFFFF"
+                            app:trackCornerRadius="4dp"
+                            app:trackThickness="8dp" />
+
+                        <androidx.appcompat.widget.AppCompatTextView
+                            android:id="@+id/storageDetail"
+                            style="@style/UI.Text.Caption"
+                            android:layout_width="0dp"
+                            android:layout_height="wrap_content"
+                            android:layout_marginTop="10dp"
+                            android:textColor="@color/ui_on_brand"
+                            app:layout_constraintEnd_toEndOf="parent"
+                            app:layout_constraintStart_toStartOf="parent"
+                            app:layout_constraintTop_toBottomOf="@id/storageBar"
+                            tools:text="82.1 GB used of 128 GB · 45.9 GB free" />
+                    </androidx.constraintlayout.widget.ConstraintLayout>
+                    </FrameLayout>
+                </com.google.android.material.card.MaterialCardView>
+
+                <androidx.appcompat.widget.AppCompatTextView
+                    android:id="@+id/toolsHeader"
+                    style="@style/UI.Text.Overline"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_marginStart="4dp"
+                    android:layout_marginTop="@dimen/ui_space_l"
+                    android:layout_marginBottom="@dimen/ui_space_s"
+                    android:text="@string/ui_tools" />
+
+                <!-- ===== Scan ===== -->
+                <com.google.android.material.card.MaterialCardView
+                    android:id="@+id/docScan"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginBottom="@dimen/ui_space_m">
+
+                    <androidx.constraintlayout.widget.ConstraintLayout
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:padding="@dimen/ui_space_l">
+
+                        <androidx.appcompat.widget.AppCompatImageView
+                            android:id="@+id/docScanTile"
+                            style="@style/UI.IconTile"
+                            android:backgroundTint="@color/ui_scan_soft"
+                            android:src="@drawable/ui_ic_scan"
+                            app:layout_constraintStart_toStartOf="parent"
+                            app:layout_constraintTop_toTopOf="parent"
+                            app:tint="@color/ui_scan" />
 
                         <androidx.appcompat.widget.AppCompatImageView
                             android:id="@+id/docScanIcon"
-                            android:layout_width="@dimen/_65sdp"
-                            android:layout_height="@dimen/_60sdp"
+                            android:layout_width="@dimen/_70sdp"
+                            android:layout_height="@dimen/_64sdp"
+                            android:scaleType="fitCenter"
                             android:src="@drawable/ic_scan_hub_new"
-                            app:layout_constraintBottom_toBottomOf="parent"
                             app:layout_constraintEnd_toEndOf="parent"
                             app:layout_constraintTop_toTopOf="parent" />
 
                         <androidx.appcompat.widget.AppCompatTextView
                             android:id="@+id/docScanContent"
+                            style="@style/UI.Text.Title"
                             android:layout_width="0dp"
                             android:layout_height="wrap_content"
+                            android:layout_marginTop="@dimen/ui_space_m"
+                            android:layout_marginEnd="@dimen/ui_space_s"
                             android:text="@string/scanHub"
-                            android:textColor="@color/black_text_color"
-                            android:textSize="@dimen/_18ssp"
-                            app:fontFamily="@font/roboto_bold"
                             app:layout_constraintEnd_toStartOf="@+id/docScanIcon"
                             app:layout_constraintStart_toStartOf="parent"
-                            app:layout_constraintTop_toTopOf="parent" />
+                            app:layout_constraintTop_toBottomOf="@+id/docScanTile" />
 
                         <androidx.appcompat.widget.AppCompatTextView
                             android:id="@+id/docScanDesc"
+                            style="@style/UI.Text.Body"
                             android:layout_width="0dp"
                             android:layout_height="wrap_content"
-                            android:layout_marginTop="@dimen/_2sdp"
+                            android:layout_marginTop="4dp"
                             android:text="@string/scanHub_decs"
-                            android:textColor="#555555"
-                            android:textSize="@dimen/_11ssp"
-                            app:fontFamily="@font/roboto_regular"
-                            app:layout_constraintEnd_toStartOf="@+id/docScanIcon"
+                            app:layout_constraintEnd_toEndOf="parent"
                             app:layout_constraintStart_toStartOf="parent"
                             app:layout_constraintTop_toBottomOf="@+id/docScanContent" />
 
                         <androidx.appcompat.widget.AppCompatTextView
+                            android:id="@+id/docScanCta"
+                            style="@style/UI.Text.Caption"
                             android:layout_width="wrap_content"
-                            android:layout_height="wrap_content"
-                            android:layout_marginTop="@dimen/_10sdp"
+                            android:layout_height="36dp"
+                            android:layout_marginTop="@dimen/ui_space_m"
+                            android:background="@drawable/ui_bg_pill"
+                            android:backgroundTint="@color/ui_scan"
+                            android:drawableEnd="@drawable/ui_ic_arrow_forward"
+                            android:drawablePadding="6dp"
+                            android:gravity="center"
+                            android:paddingStart="16dp"
+                            android:paddingEnd="12dp"
                             android:text="@string/scan_documents"
-                            android:textColor="@color/accent_blue"
-                            android:textSize="@dimen/_10ssp"
-                            android:textAllCaps="true"
-                            app:fontFamily="@font/roboto_bold"
+                            android:textColor="@color/ui_on_brand"
+                            app:drawableTint="@color/ui_on_brand"
+                            app:fontFamily="@font/pop_semi_bold"
                             app:layout_constraintStart_toStartOf="parent"
                             app:layout_constraintTop_toBottomOf="@id/docScanDesc" />
 
                     </androidx.constraintlayout.widget.ConstraintLayout>
-                </androidx.cardview.widget.CardView>
+                </com.google.android.material.card.MaterialCardView>
 
-                <!-- Boost Section -->
-                <androidx.cardview.widget.CardView
+                <!-- ===== Clean ===== -->
+                <com.google.android.material.card.MaterialCardView
                     android:id="@+id/boost"
                     android:layout_width="match_parent"
                     android:layout_height="wrap_content"
-                    android:visibility="gone"
-                    android:layout_marginBottom="@dimen/_15sdp"
-                    android:layout_marginHorizontal="@dimen/_15sdp"
-                    app:cardBackgroundColor="@color/white"
-                    app:cardCornerRadius="@dimen/_12sdp"
-                    app:cardElevation="@dimen/_8sdp"
-                    app:cardMaxElevation="@dimen/_12sdp">
+                    android:layout_marginBottom="@dimen/ui_space_m"
+                    app:rippleColor="@color/ui_clean_soft">
 
                     <androidx.constraintlayout.widget.ConstraintLayout
                         android:layout_width="match_parent"
                         android:layout_height="wrap_content"
-                        android:padding="@dimen/_12sdp">
+                        android:padding="@dimen/ui_space_l">
+
+                        <androidx.appcompat.widget.AppCompatImageView
+                            android:id="@+id/boostTile"
+                            style="@style/UI.IconTile"
+                            android:backgroundTint="@color/ui_clean_soft"
+                            android:src="@drawable/ui_ic_broom"
+                            app:layout_constraintStart_toStartOf="parent"
+                            app:layout_constraintTop_toTopOf="parent"
+                            app:tint="@color/ui_clean" />
 
                         <androidx.appcompat.widget.AppCompatImageView
                             android:id="@+id/boostIcon"
-                            android:layout_width="@dimen/_65sdp"
-                            android:layout_height="@dimen/_60sdp"
+                            android:layout_width="@dimen/_70sdp"
+                            android:layout_height="@dimen/_64sdp"
+                            android:scaleType="fitCenter"
                             android:src="@drawable/ic_smart_boost"
-                            app:layout_constraintBottom_toBottomOf="parent"
                             app:layout_constraintEnd_toEndOf="parent"
                             app:layout_constraintTop_toTopOf="parent" />
 
                         <androidx.appcompat.widget.AppCompatTextView
                             android:id="@+id/boostContent"
+                            style="@style/UI.Text.Title"
                             android:layout_width="0dp"
                             android:layout_height="wrap_content"
+                            android:layout_marginTop="@dimen/ui_space_m"
+                            android:layout_marginEnd="@dimen/ui_space_s"
                             android:text="@string/boostX"
-                            android:textColor="@color/black_text_color"
-                            android:textSize="@dimen/_18ssp"
-                            app:fontFamily="@font/roboto_bold"
                             app:layout_constraintEnd_toStartOf="@+id/boostIcon"
                             app:layout_constraintStart_toStartOf="parent"
-                            app:layout_constraintTop_toTopOf="parent" />
+                            app:layout_constraintTop_toBottomOf="@+id/boostTile" />
 
                         <androidx.appcompat.widget.AppCompatTextView
                             android:id="@+id/boostDesc"
+                            style="@style/UI.Text.Body"
                             android:layout_width="0dp"
                             android:layout_height="wrap_content"
-                            android:layout_marginTop="@dimen/_2sdp"
+                            android:layout_marginTop="4dp"
                             android:text="@string/boostX_desc"
-                            android:textColor="#555555"
-                            android:textSize="@dimen/_11ssp"
-                            app:fontFamily="@font/roboto_regular"
-                            app:layout_constraintEnd_toStartOf="@+id/boostIcon"
+                            app:layout_constraintEnd_toEndOf="parent"
                             app:layout_constraintStart_toStartOf="parent"
                             app:layout_constraintTop_toBottomOf="@+id/boostContent" />
 
                         <androidx.appcompat.widget.AppCompatTextView
+                            android:id="@+id/boostCta"
+                            style="@style/UI.Text.Caption"
                             android:layout_width="wrap_content"
-                            android:layout_height="wrap_content"
-                            android:layout_marginTop="@dimen/_10sdp"
+                            android:layout_height="36dp"
+                            android:layout_marginTop="@dimen/ui_space_m"
+                            android:background="@drawable/ui_bg_pill"
+                            android:backgroundTint="@color/ui_clean"
+                            android:drawableEnd="@drawable/ui_ic_arrow_forward"
+                            android:drawablePadding="6dp"
+                            android:gravity="center"
+                            android:paddingStart="16dp"
+                            android:paddingEnd="12dp"
                             android:text="@string/clean_speed_up"
-                            android:textColor="@color/accent_blue"
-                            android:textSize="@dimen/_10ssp"
-                            android:textAllCaps="true"
-                            app:fontFamily="@font/roboto_bold"
+                            android:textColor="@color/ui_on_brand"
+                            app:drawableTint="@color/ui_on_brand"
+                            app:fontFamily="@font/pop_semi_bold"
                             app:layout_constraintStart_toStartOf="parent"
                             app:layout_constraintTop_toBottomOf="@id/boostDesc" />
 
                     </androidx.constraintlayout.widget.ConstraintLayout>
-                </androidx.cardview.widget.CardView>
+                </com.google.android.material.card.MaterialCardView>
+
+                <!-- ===== Go Pro (free users only) ===== -->
+                <com.google.android.material.card.MaterialCardView
+                    android:id="@+id/proBanner"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:visibility="gone"
+                    app:cardBackgroundColor="@color/ui_pro_soft"
+                    app:rippleColor="#33F5A524"
+                    app:strokeColor="#33F5A524"
+                    tools:visibility="visible">
+
+                    <LinearLayout
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:gravity="center_vertical"
+                        android:orientation="horizontal"
+                        android:padding="@dimen/ui_space_m">
+
+                        <androidx.appcompat.widget.AppCompatImageView
+                            android:id="@+id/proIcon"
+                            style="@style/UI.IconTile"
+                            android:backgroundTint="@color/ui_surface"
+                            android:src="@drawable/ui_ic_crown"
+                            app:tint="@color/ui_pro" />
+
+                        <LinearLayout
+                            android:layout_width="0dp"
+                            android:layout_height="wrap_content"
+                            android:layout_marginStart="@dimen/ui_space_m"
+                            android:layout_weight="1"
+                            android:orientation="vertical">
+
+                            <androidx.appcompat.widget.AppCompatTextView
+                                style="@style/UI.Text.BodyStrong"
+                                android:layout_width="wrap_content"
+                                android:layout_height="wrap_content"
+                                android:text="@string/ui_pro_title" />
+
+                            <androidx.appcompat.widget.AppCompatTextView
+                                style="@style/UI.Text.Caption"
+                                android:layout_width="wrap_content"
+                                android:layout_height="wrap_content"
+                                android:layout_marginTop="2dp"
+                                android:text="@string/ui_pro_subtitle" />
+                        </LinearLayout>
+
+                        <androidx.appcompat.widget.AppCompatImageView
+                            android:layout_width="24dp"
+                            android:layout_height="24dp"
+                            android:src="@drawable/ui_ic_chevron_right" />
+                    </LinearLayout>
+                </com.google.android.material.card.MaterialCardView>
 
             </LinearLayout>
 
+            <!-- Kept for the existing code; never shown (it promoted other companies' apps). -->
             <androidx.appcompat.widget.AppCompatTextView
                 android:id="@+id/tv_recommended_apps"
                 android:layout_width="wrap_content"
                 android:layout_height="wrap_content"
-                android:layout_marginStart="@dimen/_20sdp"
-                android:layout_marginTop="@dimen/_5sdp"
-                android:includeFontPadding="false"
-                android:text="Recommended Apps"
-                android:textColor="@color/black_text_color"
-                android:textSize="@dimen/_16ssp"
                 android:visibility="gone"
-                app:fontFamily="@font/roboto_bold"
                 app:layout_constraintStart_toStartOf="parent"
                 app:layout_constraintTop_toBottomOf="@id/ll_tools" />
 
@@ -262,36 +457,34 @@
                 android:id="@+id/rv_recommended_app"
                 android:layout_width="match_parent"
                 android:layout_height="wrap_content"
-                android:layout_marginTop="@dimen/_10sdp"
-                android:clipToPadding="false"
-                android:paddingHorizontal="@dimen/_15sdp"
                 android:visibility="gone"
-                app:layoutManager="com.cam.scanner.scantopdf.android.pdf.CustomLinearLayoutManager"
-                app:layout_constraintTop_toBottomOf="@id/tv_recommended_apps"
-                tools:listitem="@layout/recommended_app_item" />
+                app:layoutManager="androidx.recyclerview.widget.LinearLayoutManager"
+                app:layout_constraintTop_toBottomOf="@id/tv_recommended_apps" />
 
             <androidx.appcompat.widget.AppCompatTextView
                 android:id="@+id/tv_everything_you_need"
+                style="@style/UI.Text.Title"
                 android:layout_width="0dp"
                 android:layout_height="wrap_content"
                 android:layout_marginHorizontal="@dimen/_25sdp"
-                android:layout_marginTop="@dimen/_5sdp"
+                android:layout_marginTop="@dimen/ui_space_xl"
                 android:gravity="center"
-                android:includeFontPadding="false"
+                android:lineSpacingExtra="4sp"
                 android:text="@string/everything_you_need_all_in_one"
-                android:textColor="#66000000"
-                android:textSize="@dimen/_18ssp"
+                android:textColor="@color/ui_text_tertiary"
                 app:layout_constraintBottom_toTopOf="@+id/appCompatImageView2"
                 app:layout_constraintEnd_toEndOf="parent"
                 app:layout_constraintStart_toStartOf="parent"
                 app:layout_constraintTop_toBottomOf="@id/rv_recommended_app"
-                app:layout_constraintVertical_bias="0.9" />
+                app:layout_constraintVertical_bias="1" />
 
             <androidx.appcompat.widget.AppCompatImageView
                 android:id="@+id/appCompatImageView2"
                 android:layout_width="match_parent"
                 android:layout_height="wrap_content"
+                android:layout_marginTop="@dimen/ui_space_s"
                 android:adjustViewBounds="true"
+                android:alpha="0.9"
                 android:src="@drawable/image"
                 app:layout_constraintBottom_toBottomOf="parent" />
 

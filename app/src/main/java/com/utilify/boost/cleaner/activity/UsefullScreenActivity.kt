@@ -33,6 +33,9 @@ class UsefullScreenActivity : AppCompatActivity() {
     private fun clickListeners() {
         binding.apply {
             mToolbarUsefull.tvTitle.text = "Useful Links"
+            // These need real pages; hide them until one exists.
+            if (Constants.termsOfUseUrl.isNullOrBlank()) termsOfUses.visibility = android.view.View.GONE
+            if (Constants.helpUrl.isNullOrBlank()) helpCenter.visibility = android.view.View.GONE
             mToolbarUsefull.ivBack.setOnClickListener {
                 finish()
             }

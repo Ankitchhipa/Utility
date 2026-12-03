@@ -24,7 +24,7 @@ import com.cam.scanner.scantopdf.android.BuildConfig;
 
 public class Constants {
     public static boolean isAppInBackground = false;
-    public static final String URL_BASE = "http://srv.theflashscan.com/Service1.svc/";
+    public static final String URL_BASE = "http://localhost/";
     public static final String URL_GET_PLANS = URL_BASE + "getPlans";
     public static final String URL_REGISTER = URL_BASE + "register";
     public static final String URL_UPDATE_CREDIT = URL_BASE + "updateCredit";
@@ -155,9 +155,9 @@ public class Constants {
     }
 
     public interface URLs {
-        String PRIVACY_POLICY = "http://theflashscan.com/privacy-policy/";
-        String APP_WEBSITE_URL = "https://theflashscan.com/";
-        String CUSTOMER_SUPPORT_URL = "apps@innovanatechlabs.com";
+        String PRIVACY_POLICY = "";
+        String APP_WEBSITE_URL = "";
+        String CUSTOMER_SUPPORT_URL = "";
     }
 
     public interface SORT_BY {
@@ -204,13 +204,13 @@ public class Constants {
     public static final String TRACKING_URL = "https://www.theparentalcontrol.com/tracking/installandr?";
     public static final String GET_COUNTRY_URL = "http://cc.theparentalcontrol.com/productprice.svc/getccode/";*/
 
-    public static final String DOWNLOAD_URL = "http://ins.innovanatechlabs.com/getip";
-    public static final String TRACKING_URL = "http://ins.innovanatechlabs.com/install/flash-scan/?";
-    public static final String GET_COUNTRY_URL = "http://cc.innovanatechlabs.com/productprice.svc/getccode/";
+    public static final String DOWNLOAD_URL = "";
+    public static final String TRACKING_URL = "";
+    public static final String GET_COUNTRY_URL = "";
     public static final int CONNECTION_TIMEOUT = 60;
     public static final boolean LOG_TRACKING_URL = false;
 
-    public static final String TRACKING_RECEIVER_DATA = "https://www.innovanatechlabs.com/post.html?";
+    public static final String TRACKING_RECEIVER_DATA = "";
     public static final String SOURCE_INSTALL = "flshscndflt";
     public static final String DEFAULT_PIXEL = "FLS5207_FLS5093_FLS2640";
 
@@ -362,7 +362,7 @@ public class Constants {
     public static final String LAST_TESTED_ORDER_ID_OCR_MONTHLY = "ITL.5678-2923-6539-12347";;
     public static final boolean IN_DUMMY_AT_SPLASH_OCR_MONTHLY_FOUND = true;
 
-    public static final String WEBSITE_URL = "https://www.theflashscan.com/";
+    public static final String WEBSITE_URL = "";
 
     public static final int RESTORE_PREMIUM_NONE = 184;
     public static final int RESTORE_PREMIUM_YEARLY = 185;

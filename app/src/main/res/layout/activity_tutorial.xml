@@ -4,77 +4,78 @@
     xmlns:tools="http://schemas.android.com/tools"
     android:layout_width="match_parent"
     android:layout_height="match_parent"
-    android:background="#F5F5F6">
+    android:background="@color/ui_bg">
 
-    <androidx.appcompat.widget.AppCompatTextView
+    <View
+        android:layout_width="340dp"
+        android:layout_height="340dp"
+        android:layout_marginStart="-140dp"
+        android:layout_marginTop="-120dp"
+        android:background="@drawable/ui_glow_brand"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="parent" />
+
+    <com.google.android.material.button.MaterialButton
         android:id="@+id/skip"
+        style="@style/UI.Button.Text"
         android:layout_width="wrap_content"
         android:layout_height="wrap_content"
-        android:elevation="@dimen/_2sdp"
-        android:padding="@dimen/_15sdp"
-        android:text="skip"
-        android:textColor="#BDBDBD"
-        android:textSize="@dimen/_14ssp"
-        app:fontFamily="@font/roboto_regular"
-        app:layout_constraintBottom_toBottomOf="parent"
+        android:layout_marginTop="@dimen/ui_space_s"
+        android:layout_marginEnd="@dimen/ui_space_s"
+        android:text="@string/ui_skip"
         app:layout_constraintEnd_toEndOf="parent"
-        app:layout_constraintHorizontal_bias="1.0"
-        app:layout_constraintStart_toStartOf="parent"
-        app:layout_constraintTop_toTopOf="parent"
-        app:layout_constraintVertical_bias="0.0" />
-
+        app:layout_constraintTop_toTopOf="parent" />
 
     <androidx.viewpager.widget.ViewPager
         android:id="@+id/viewPager"
         android:layout_width="match_parent"
         android:layout_height="0dp"
-        android:layout_marginBottom="@dimen/_10sdp"
+        android:layout_marginBottom="@dimen/ui_space_m"
         app:layout_constraintBottom_toTopOf="@+id/prograssBar"
         app:layout_constraintEnd_toEndOf="parent"
         app:layout_constraintStart_toStartOf="parent"
-        app:layout_constraintTop_toTopOf="parent" />
+        app:layout_constraintTop_toBottomOf="@id/skip" />
 
     <com.tbuonomo.viewpagerdotsindicator.DotsIndicator
         android:id="@+id/dot"
         android:layout_width="wrap_content"
         android:layout_height="wrap_content"
-        app:dotsColor="#BDBDBD"
-        app:dotsSize="@dimen/_5sdp"
-        app:dotsSpacing="@dimen/_2sdp"
+        android:layout_marginStart="@dimen/ui_screen_padding"
+        app:dotsColor="@color/ui_outline"
+        app:dotsCornerRadius="4dp"
+        app:dotsSize="8dp"
+        app:dotsSpacing="4dp"
+        app:dotsWidthFactor="3"
         app:layout_constraintBottom_toBottomOf="@+id/prograssBar"
-        app:layout_constraintEnd_toStartOf="@+id/next"
-        app:layout_constraintHorizontal_bias="0.05"
         app:layout_constraintStart_toStartOf="parent"
         app:layout_constraintTop_toTopOf="@+id/prograssBar"
         app:progressMode="true"
-        app:selectedDotColor="@color/dark_blue" />
+        app:selectedDotColor="@color/ui_brand" />
 
+    <!-- Progress ring around the "next" button -->
     <ProgressBar
         android:id="@+id/prograssBar"
         style="?android:attr/progressBarStyleHorizontal"
-        android:layout_width="@dimen/_55sdp"
-        android:layout_height="@dimen/_55sdp"
-        android:background="@drawable/circle_shape"
+        android:layout_width="76dp"
+        android:layout_height="76dp"
+        android:layout_marginEnd="@dimen/ui_screen_padding"
+        android:layout_marginBottom="@dimen/_24sdp"
         android:indeterminate="false"
-        android:progressDrawable="@drawable/circular_progress_bar"
-        android:textAlignment="center"
+        android:progressDrawable="@drawable/ui_progress_ring"
         app:layout_constraintBottom_toBottomOf="parent"
         app:layout_constraintEnd_toEndOf="parent"
-        app:layout_constraintHorizontal_bias="0.95"
-        app:layout_constraintStart_toStartOf="parent"
-        app:layout_constraintTop_toTopOf="parent"
-        app:layout_constraintVertical_bias="0.97"
         tools:progress="50" />
 
     <androidx.appcompat.widget.AppCompatImageView
         android:id="@+id/next"
-        android:layout_width="@dimen/_40sdp"
-        android:layout_height="@dimen/_40sdp"
-        android:background="@drawable/round"
-        android:backgroundTint="@color/dark_blue"
-        android:padding="@dimen/_12sdp"
-        android:rotation="180"
-        android:src="@drawable/ic_back_toolbar"
+        android:layout_width="56dp"
+        android:layout_height="56dp"
+        android:background="@drawable/ui_bg_fab"
+        android:contentDescription="@string/ui_next"
+        android:elevation="6dp"
+        android:padding="16dp"
+        android:src="@drawable/ui_ic_arrow_forward"
+        android:stateListAnimator="@animator/ui_press_scale"
         app:layout_constraintBottom_toBottomOf="@+id/prograssBar"
         app:layout_constraintEnd_toEndOf="@+id/prograssBar"
         app:layout_constraintStart_toStartOf="@+id/prograssBar"

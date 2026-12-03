@@ -35,6 +35,9 @@ public class UpdateCreditsToApi {
     }
 
     public void doUpdateCredits(int creditsToDeduct) {
+        // The original vendor's server is not used in Utilify: skip the network call.
+        if (onApiResult != null) onApiResult.onApiFailure();
+        if (true) return;
         if (util.isConnectingToInternet()) {
             RequestUpdateCredits requestUpdateCredits = requestParams(creditsToDeduct);
 

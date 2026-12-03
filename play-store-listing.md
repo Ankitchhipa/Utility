@@ -12,9 +12,9 @@ Utilify: PDF Scanner & Cleaner
 ## Short description (max 80 characters)
 
 ```
-Scan documents to PDF, sign & lock files, and clear junk to free up storage.
+Scan to PDF, sign & lock files, clean junk, find duplicates and back up apps.
 ```
-(76/80)
+(77/80)
 
 ## Full description (max 4000 characters)
 
@@ -37,8 +37,13 @@ Utilify is a simple all-in-one app to scan documents into clean PDFs and keep yo
 🧹 PHONE CLEANER
 • Find and remove junk files, cache and leftover files
 • See what is using your storage: apps, photos, videos and audio
+• Find and delete duplicate photos and files
 • Clean social media junk you no longer need
 • Free up storage space in one tap
+
+📦 APP BACKUP
+• Back up your installed apps and restore them later
+• Remove backups you no longer need to recover space
 
 ⭐ UTILIFY PRO
 • No ads

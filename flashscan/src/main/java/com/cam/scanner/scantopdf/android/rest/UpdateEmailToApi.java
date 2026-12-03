@@ -37,6 +37,9 @@ public class UpdateEmailToApi {
     }
 
     public void doUpdateEmail(String emailAddress) {
+        // The original vendor's server is not used in Utilify: skip the network call.
+        if (onApiResult != null) onApiResult.onApiFailure();
+        if (true) return;
         if (util.isConnectingToInternet()) {
             RequestUpdateEmail requestUpdateEmail = requestParams(emailAddress);
 

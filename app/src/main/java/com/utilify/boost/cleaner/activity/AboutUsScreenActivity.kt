@@ -1,16 +1,13 @@
 package com.utilify.boost.cleaner.activity
 
-import android.content.Intent
-import android.net.Uri
 import android.os.Bundle
-import android.view.View
+import android.view.ViewGroup
 import androidx.appcompat.app.AppCompatActivity
-import com.advanced.phone.junk.cache.cleaner.booster.antimalware.utility.SharedPrefUtil
-import com.itl.commonres.utils.CommonMethods
+import androidx.core.view.children
+import com.itl.commonres.ui.UiMotion
 import com.utilify.boost.cleaner.BuildConfig
 import com.utilify.boost.cleaner.R
 import com.utilify.boost.cleaner.databinding.ActivityAboutUsScreenBinding
-
 
 class AboutUsScreenActivity : AppCompatActivity() {
 
@@ -21,24 +18,11 @@ class AboutUsScreenActivity : AppCompatActivity() {
         binding = ActivityAboutUsScreenBinding.inflate(layoutInflater)
         setContentView(binding.root)
 
-        binding.version.text = "App Version : ${BuildConfig.VERSION_NAME}"
-        binding.mToolbar.tvTitle.text = getString(R.string.about_us)
-        binding.mToolbar.ivBack.setOnClickListener {
-            finish()
-        }
+        binding.header.headerTitle.text = getString(R.string.about_us)
+        binding.header.btnBack.setOnClickListener { finish() }
+        binding.version.text = getString(R.string.ui_version, BuildConfig.VERSION_NAME)
 
-        binding.link.setOnClickListener {
-            Intent(Intent.ACTION_VIEW, Uri.parse("https://mobibuz.com/")).apply {
-                startActivity(this)
-            }
-        }
-
-        CommonMethods(this).setAppName(binding.tvAppname, this)
-        val curretDBVersion = SharedPrefUtil(baseContext).getInt(SharedPrefUtil.CURRENTDB)
-
-        if(curretDBVersion != 0) {
-            binding.databaseVersion.text = getString(R.string.anti_malware_database_version,curretDBVersion.toString())
-            binding.databaseVersion.visibility = View.VISIBLE
-        }
+        UiMotion.popIn(binding.logoCard, 80L)
+        UiMotion.staggerIn((binding.content as ViewGroup).children.drop(1).toList(), 200L, 24f)
     }
 }

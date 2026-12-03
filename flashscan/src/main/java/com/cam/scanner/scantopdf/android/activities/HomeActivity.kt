@@ -649,7 +649,7 @@ class HomeActivity : BaseActivity(), View.OnClickListener, OnFetchingCompleted,
 
             R.id.tv_privacy_policy -> {
                 Handler().postDelayed(
-                    { openWebViewActivity(Constants.URLs.PRIVACY_POLICY) },
+                    { openWebViewActivity(com.itl.commonres.utils.Constants.privacyPolicyUrl) },
                     Constants.NAV_DRAWER_CLOSE_TIME
                 )
             }

@@ -120,7 +120,7 @@ public class CommonMethods {
         AlertDialog.Builder builder = new AlertDialog.Builder(context, R.style.AlertDialogTheme);
         View view = LayoutInflater.from(context).inflate(R.layout.uniscan_permission_dialog, null);
         TextView desc = view.findViewById(R.id.desc);
-        desc.setText(context.getString(R.string.all_file_access_permission_desc, "Mobibuz"));
+        desc.setText(context.getString(R.string.all_file_access_permission_desc, "Utilify"));
         TextView tvNotNow = view.findViewById(R.id.tv_not_now);
         if (showNotNow) tvNotNow.setVisibility(View.VISIBLE);
         builder.setView(view);

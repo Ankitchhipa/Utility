@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Soft round glow used as background decoration. Tint with backgroundTint. -->
+<shape xmlns:android="http://schemas.android.com/apk/res/android" android:shape="oval">
+    <gradient
+        android:gradientRadius="150dp"
+        android:type="radial"
+        android:centerColor="#331270F5"
+        android:endColor="#001270F5"
+        android:startColor="#4D1270F5" />
+</shape>

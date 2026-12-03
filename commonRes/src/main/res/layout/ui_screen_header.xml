@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Shared screen header: round back button + big title. -->
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="@dimen/ui_toolbar_height"
+    android:background="@color/ui_bg"
+    android:gravity="center_vertical"
+    android:orientation="horizontal"
+    android:paddingStart="14dp"
+    android:paddingEnd="14dp">
+
+    <androidx.appcompat.widget.AppCompatImageView
+        android:id="@+id/btnBack"
+        style="@style/UI.IconButton"
+        android:contentDescription="Back"
+        android:src="@drawable/ui_ic_back" />
+
+    <androidx.appcompat.widget.AppCompatTextView
+        android:id="@+id/headerTitle"
+        style="@style/UI.Text.Headline"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:layout_marginStart="14dp"
+        android:layout_weight="1"
+        android:singleLine="true" />
+</LinearLayout>

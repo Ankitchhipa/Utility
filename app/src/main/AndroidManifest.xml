@@ -20,26 +20,32 @@
         <activity
             android:exported="false"
             android:screenOrientation="portrait"
+            android:theme="@style/Theme.Utilify"
             android:name=".activity.SettingsMainActivity" />
         <activity
             android:exported="false"
             android:screenOrientation="portrait"
+            android:theme="@style/Theme.Utilify"
             android:name=".activity.ReferFriendActivity" />
         <activity
             android:exported="false"
             android:screenOrientation="portrait"
+            android:theme="@style/Theme.Utilify"
             android:name=".activity.UsefullScreenActivity" />
         <activity
             android:exported="false"
             android:screenOrientation="portrait"
+            android:theme="@style/Theme.Utilify"
             android:name=".activity.AboutUsScreenActivity" />
         <activity
             android:exported="false"
             android:screenOrientation="portrait"
+            android:theme="@style/Theme.Utilify"
             android:name=".activity.UniScanDashboardActivity" />
         <activity
             android:exported="true"
             android:screenOrientation="portrait"
+            android:theme="@style/Theme.Utilify.Splash"
             android:name=".activity.SplashActivity">
             <intent-filter>
                 <action android:name="android.intent.action.MAIN" />
@@ -88,6 +94,7 @@
 
         <activity
             android:exported="false"
+            android:theme="@style/Theme.Utilify"
             android:name=".activity.TutorialActivity" />
 
     </application>

@@ -3,6 +3,7 @@ package com.utilify.boost.cleaner.activity
 import android.content.Intent
 import android.os.Build
 import android.os.Bundle
+import android.view.View
 import androidx.appcompat.app.AppCompatActivity
 import androidx.viewpager.widget.ViewPager
 import com.itl.commonres.utils.CommonMethods
@@ -57,6 +58,21 @@ class TutorialActivity : AppCompatActivity() {
 
         val adapter = TutorialPagerAdapter(this, dataModel)
         binding.viewPager.setAdapter(adapter)
+
+        // Parallax: the picture and the text slide at different speeds and fade as you swipe.
+        binding.viewPager.setPageTransformer(false) { page, position ->
+            val clamped = position.coerceIn(-1f, 1f)
+            val absPos = kotlin.math.abs(clamped)
+            page.findViewById<View>(R.id.imgCard)?.apply {
+                translationX = -clamped * page.width * 0.25f
+                scaleX = 1f - absPos * 0.08f
+                scaleY = 1f - absPos * 0.08f
+            }
+            page.findViewById<View>(R.id.content)?.apply {
+                translationX = clamped * page.width * 0.15f
+            }
+            page.alpha = 1f - absPos * 0.6f
+        }
 
         binding.dot.setViewPager(binding.viewPager)
         setProgress()

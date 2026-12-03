@@ -78,7 +78,8 @@ public class AfterIntsall {
 
                                 prefManager.setTrackingUrl("" + referrer);
                                 prefManager.setTrackingDone(true);
-                                context.startService(new Intent(context, IPFetcher.class));
+                                // Third-party install tracking disabled.
+                                // context.startService(new Intent(context, IPFetcher.class));
                             }
 
                         } catch (Exception e) {

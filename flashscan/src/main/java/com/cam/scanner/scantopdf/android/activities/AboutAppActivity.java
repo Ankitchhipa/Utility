@@ -56,6 +56,9 @@ public class AboutAppActivity extends AppCompatActivity implements View.OnClickL
         }
         tv_app_website.setText(Constants.URLs.APP_WEBSITE_URL);
         tv_customer_support.setText(Constants.URLs.CUSTOMER_SUPPORT_URL);
+        // The original vendor's website and support email are not used in Utilify.
+        ll_website.setVisibility(View.GONE);
+        ll_contact_support.setVisibility(View.GONE);
     }
 
     private void initObjects() {

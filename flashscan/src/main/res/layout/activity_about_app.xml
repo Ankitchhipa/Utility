@@ -291,7 +291,8 @@
                 android:layout_height="wrap_content"
                 android:layout_gravity="center"
                 android:layout_marginBottom="20dp"
-                android:src="@drawable/innovanatechlabs_logo" />
+                android:src="@drawable/innovanatechlabs_logo"
+                android:visibility="gone" />
 
         </LinearLayout>
     </ScrollView>

@@ -30,7 +30,7 @@
                 android:layout_height="wrap_content"
                 android:layout_marginStart="@dimen/_3sdp"
                 android:includeFontPadding="false"
-                android:text="mobibuz"
+                android:text="@string/app_name"
                 android:textColor="@color/toolbar_color"
                 android:textSize="@dimen/_12ssp"
                 app:fontFamily="@font/myriad_pro_regular" />

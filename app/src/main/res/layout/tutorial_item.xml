@@ -1,35 +1,51 @@
 <?xml version="1.0" encoding="utf-8"?>
 <androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
     xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
     android:layout_width="match_parent"
     android:layout_height="match_parent"
-    xmlns:tools="http://schemas.android.com/tools">
+    android:paddingStart="@dimen/ui_screen_padding"
+    android:paddingEnd="@dimen/ui_screen_padding">
 
-
-    <androidx.appcompat.widget.AppCompatImageView
-        android:id="@+id/img"
+    <com.google.android.material.card.MaterialCardView
+        android:id="@+id/imgCard"
         android:layout_width="0dp"
         android:layout_height="0dp"
-        android:src="@drawable/ic_app_round_logo"
-        app:layout_constraintBottom_toBottomOf="parent"
-        app:layout_constraintHeight_percent=".8"
+        android:layout_marginTop="@dimen/ui_space_m"
+        app:cardBackgroundColor="@color/ui_surface"
+        app:cardCornerRadius="@dimen/ui_radius_xl"
+        app:cardElevation="0dp"
+        app:layout_constraintBottom_toTopOf="@id/content"
         app:layout_constraintEnd_toEndOf="parent"
-        app:layout_constraintHorizontal_bias="0.0"
+        app:layout_constraintHeight_percent="0.66"
         app:layout_constraintStart_toStartOf="parent"
-        app:layout_constraintTop_toTopOf="parent" />
+        app:layout_constraintTop_toTopOf="parent"
+        app:layout_constraintVertical_chainStyle="packed"
+        app:strokeColor="@color/ui_outline"
+        app:strokeWidth="1dp">
+
+        <androidx.appcompat.widget.AppCompatImageView
+            android:id="@+id/img"
+            android:layout_width="match_parent"
+            android:layout_height="match_parent"
+            android:padding="@dimen/ui_space_l"
+            android:scaleType="fitCenter"
+            tools:src="@drawable/ic_app_round_logo" />
+    </com.google.android.material.card.MaterialCardView>
 
     <androidx.appcompat.widget.AppCompatTextView
         android:id="@+id/content"
+        style="@style/UI.Text.Headline"
         android:layout_width="0dp"
         android:layout_height="wrap_content"
+        android:layout_marginTop="@dimen/ui_space_xl"
         android:gravity="center"
-        android:textColor="@color/black"
-        android:paddingHorizontal="@dimen/_20sdp"
-        android:textSize="@dimen/_20ssp"
-        tools:text="Send and Receive Files anytime, anywhere"
-        app:fontFamily="@font/amaranth_bold"
+        android:lineSpacingExtra="4sp"
+        android:paddingHorizontal="@dimen/ui_space_s"
+        app:layout_constraintBottom_toBottomOf="parent"
         app:layout_constraintEnd_toEndOf="parent"
         app:layout_constraintStart_toStartOf="parent"
-        app:layout_constraintTop_toBottomOf="@+id/img" />
+        app:layout_constraintTop_toBottomOf="@+id/imgCard"
+        tools:text="Clear Cache &amp; Junk Files to Free Space" />
 
 </androidx.constraintlayout.widget.ConstraintLayout>

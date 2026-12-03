@@ -7,6 +7,8 @@ import android.content.pm.PackageManager
 import android.os.Build
 import android.os.Bundle
 import android.os.Environment
+import android.os.StatFs
+import android.text.format.Formatter
 import android.util.Log
 import android.view.View
 import android.view.animation.Animation
@@ -26,6 +28,7 @@ import com.cam.scanner.scantopdf.android.activities.WebViewActivity
 import com.cam.scanner.scantopdf.android.util.PrefManager
 import com.itl.commonres.appinterface.OnAdDismissInterface
 import com.itl.commonres.setSafeClickListener
+import com.itl.commonres.ui.UiMotion
 import com.itl.commonres.utils.AdsPlacementsEnum
 import com.itl.commonres.utils.CommonMethods
 import com.itl.commonres.utils.CommonMethods.multipleClicked
@@ -57,21 +60,7 @@ class UniScanDashboardActivity : AppCompatActivity(), PermissionInterface, OnAdD
         binding = ActivityUniScanDashboardBinding.inflate(layoutInflater)
         setContentView(binding.root)
 
-        // Start Animation for cl_container
-        val slideDown = AnimationUtils.loadAnimation(this, R.anim.slide_down_anim)
-        slideDown.setAnimationListener(object : Animation.AnimationListener {
-            override fun onAnimationStart(animation: Animation?) {}
-
-            override fun onAnimationEnd(animation: Animation?) {
-                binding.dashboard.nestedScroll.visibility = View.VISIBLE
-                val slideUp = AnimationUtils.loadAnimation(this@UniScanDashboardActivity, R.anim.slide_up_anim)
-                binding.dashboard.nestedScroll.startAnimation(slideUp)
-            }
-
-            override fun onAnimationRepeat(animation: Animation?) {}
-        })
-        binding.dashboard.clContainer.startAnimation(slideDown)
-
+        playEntranceAnimation()
 
         initObjects()
         setScrollingListener()
@@ -130,17 +119,60 @@ class UniScanDashboardActivity : AppCompatActivity(), PermissionInterface, OnAdD
     }
 
     private fun updatePremiumUi() {
-        binding.dashboard.dashboardCrownIc.visibility = if (isUserPremium()) View.GONE else View.VISIBLE
+        val freeUser = !isUserPremium()
+        binding.dashboard.dashboardCrownIc.visibility = if (freeUser) View.VISIBLE else View.GONE
+        binding.dashboard.proBanner.visibility = if (freeUser) View.VISIBLE else View.GONE
+    }
+
+    /** Header, storage card and tool cards float in one after another. */
+    private fun playEntranceAnimation() {
+        binding.dashboard.apply {
+            UiMotion.staggerIn(
+                listOf(clContainer, storageCard, toolsHeader, docScan, boost, proBanner, tvEverythingYouNeed)
+            )
+            if (dashboardCrownIc.visibility == View.VISIBLE) UiMotion.popIn(dashboardCrownIc, 350L)
+        }
+        showStorage()
+    }
+
+    /** Fills the storage card with the phone's internal storage, counting up. */
+    private fun showStorage() {
+        try {
+            val stat = StatFs(Environment.getDataDirectory().path)
+            val total = stat.totalBytes
+            val free = stat.availableBytes
+            if (total <= 0L) return
+            val used = total - free
+            val fraction = used.toFloat() / total
+            binding.dashboard.apply {
+                UiMotion.countUp(storagePercent, fraction * 100f, 1100L) { "${it.toInt()}%" }
+                storageBar.setProgressCompat(0, false)
+                storageBar.postDelayed({
+                    storageBar.setProgressCompat((fraction * storageBar.max).toInt(), true)
+                }, 250L)
+                storageDetail.text = getString(
+                    R.string.ui_storage_detail,
+                    Formatter.formatShortFileSize(this@UniScanDashboardActivity, used),
+                    Formatter.formatShortFileSize(this@UniScanDashboardActivity, total),
+                    Formatter.formatShortFileSize(this@UniScanDashboardActivity, free)
+                )
+            }
+        } catch (e: Exception) {
+            binding.dashboard.storageCard.visibility = View.GONE
+        }
     }
 
     private fun setScrollingListener() {
+        // The header stays put; give it a soft shadow once the content scrolls under it.
+        val raised = resources.displayMetrics.density * 4f
         binding.dashboard.nestedScroll.setOnScrollChangeListener(NestedScrollView.OnScrollChangeListener { _, _, scrollY, _, _ ->
-            if (scrollY > binding.dashboard.clContainer.height) { // Scrolling down
-                binding.dashboard.toolbar.root.visibility = View.VISIBLE
-                binding.dashboard.toolbar.title.text = getString(R.string.app_name)
-            } else {
-                binding.dashboard.toolbar.root.visibility = View.GONE
-                binding.dashboard.toolbar.title.text = ""
+            binding.dashboard.clContainer.apply {
+                if (scrollY > 0) {
+                    setBackgroundColor(ContextCompat.getColor(context, com.itl.commonres.R.color.ui_bg))
+                    elevation = raised
+                } else {
+                    elevation = 0f
+                }
             }
         })
     }
@@ -154,36 +186,11 @@ class UniScanDashboardActivity : AppCompatActivity(), PermissionInterface, OnAdD
     private fun clickListener() {
         binding.dashboard.apply {
             menu.setSafeClickListener {
-                val popup = PopupMenu(this@UniScanDashboardActivity, it)
-                popup.menuInflater.inflate(R.menu.dashboard_menu, popup.menu)
+                startActivity(Intent(this@UniScanDashboardActivity, SettingsMainActivity::class.java))
+            }
 
-                popup.setOnMenuItemClickListener { item ->
-                    when (item.itemId) {
-                        R.id.menu_refer -> {
-                            // Handle Refer and Earn
-                            val shareIntent = Intent(Intent.ACTION_SEND)
-                            shareIntent.type = "text/plain"
-                            shareIntent.putExtra(Intent.EXTRA_TEXT, "Check out this awesome app! \uD83D\uDE80\n" +
-                                    "Download it here: https://play.google.com/store/apps/details?id=$packageName\n" +
-                                    "Give it a try and let me know what you think! \uD83D\uDE0A")
-                            startActivity(Intent.createChooser(shareIntent, "Refer via"))
-                            true
-                        }
-                        R.id.menu_privacy -> {
-                            val intent = Intent(this@UniScanDashboardActivity, WebViewActivity::class.java)
-                            intent.putExtra("title", getString(R.string.privacy_policy))
-                            intent.putExtra("url", Constants.privacyPolicyUrl)
-                            startActivity(intent)
-                            true
-                        }
-                        R.id.menu_setting -> {
-                            startActivity(Intent(this@UniScanDashboardActivity, SettingsMainActivity::class.java))
-                            true
-                        }
-                        else -> false
-                    }
-                }
-                popup.show()
+            proBanner.setSafeClickListener {
+                startActivity(Intent(this@UniScanDashboardActivity, com.cam.scanner.scantopdf.android.activities.PremiumActivity::class.java))
             }
 
             boost.setSafeClickListener {
