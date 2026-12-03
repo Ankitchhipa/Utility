@@ -72,7 +72,7 @@
             android:name=".activities.HomeActivity"
             android:exported="false"
             android:screenOrientation="portrait"
-            android:theme="@style/AppTheme.Activity"
+            android:theme="@style/Theme.Utilify"
             tools:ignore="LockedOrientationActivity"/>
 
         <activity

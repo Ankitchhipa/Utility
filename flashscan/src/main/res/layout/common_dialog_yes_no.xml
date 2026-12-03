@@ -34,7 +34,7 @@
             android:textColor="@color/dialog_txt_color"
             android:includeFontPadding="false"
             android:textSize="@dimen/_11ssp"
-            app:fontFamily="@font/roboto_regular" />
+            app:fontFamily="@font/pop_semi_bold" />
 
         <LinearLayout
             android:layout_width="match_parent"
@@ -49,15 +49,15 @@
                 android:layout_weight="1"
                 android:layout_height="wrap_content"
                 android:layout_margin="@dimen/_10sdp"
-                android:background="@drawable/bg_button"
+                android:background="@drawable/button_bg"
                 android:gravity="center"
                 android:visibility="visible"
                 android:paddingHorizontal="@dimen/_30sdp"
                 android:paddingVertical="@dimen/_8sdp"
                 android:text="@string/no"
-                android:textColor="@color/white"
+                android:textColor="@color/ui_brand"
                 android:textSize="@dimen/_11ssp"
-                app:fontFamily="@font/roboto_regular" />
+                app:fontFamily="@font/pop_semi_bold" />
 
             <TextView
                 android:id="@+id/btn_ok"
@@ -72,7 +72,7 @@
                 android:text="@string/yes"
                 android:textColor="@color/white"
                 android:textSize="@dimen/_11ssp"
-                app:fontFamily="@font/roboto_regular" />
+                app:fontFamily="@font/pop_semi_bold" />
 
         </LinearLayout>
     </LinearLayout>

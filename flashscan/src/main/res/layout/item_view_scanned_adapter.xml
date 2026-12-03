@@ -10,12 +10,13 @@
     <androidx.cardview.widget.CardView
         android:id="@+id/card_view"
         android:layout_width="match_parent"
-        android:layout_height="200dp"
+        android:layout_height="220dp"
+        android:layout_margin="6dp"
         android:foreground="?android:attr/selectableItemBackground"
-        card_view:cardBackgroundColor="@android:color/white"
-        card_view:cardCornerRadius="4dp"
-        card_view:cardElevation="4dp"
-        card_view:cardUseCompatPadding="true"
+        card_view:cardBackgroundColor="@color/ui_surface"
+        card_view:cardCornerRadius="@dimen/ui_radius_l"
+        card_view:cardElevation="1dp"
+        card_view:cardUseCompatPadding="false"
         android:visibility="visible">
 
         <FrameLayout
@@ -33,15 +34,19 @@
                     android:layout_height="0dp"
                     android:layout_gravity="center"
                     android:layout_weight="1"
-                    android:adjustViewBounds="true"
+                    android:layout_margin="8dp"
+                    android:background="@color/ui_surface_variant"
+                    android:scaleType="fitCenter"
                     app:srcCompat="@drawable/ic_loading" />
 
                 <LinearLayout
                     android:layout_width="match_parent"
                     android:layout_height="wrap_content"
-                    android:background="#161616"
+                    android:background="@color/ui_surface"
                     android:gravity="center_vertical"
-                    android:padding="2dp">
+                    android:paddingStart="10dp"
+                    android:paddingEnd="4dp"
+                    android:paddingBottom="6dp">
 
                     <TextView
                         android:id="@+id/tv_name"
@@ -49,10 +54,10 @@
                         android:layout_height="wrap_content"
                         android:layout_weight="1"
                         android:maxLines="1"
-                        android:paddingLeft="5dp"
                         android:singleLine="true"
-                        app:fontFamily="@font/roboto_medium"
-                        android:textColor="@android:color/white"
+                        android:fontFamily="@font/pop_medium"
+                        app:fontFamily="@font/pop_medium"
+                        android:textColor="@color/ui_text_primary"
                         android:textSize="12sp"
                         tools:text="res_457245666666" />
 
@@ -62,15 +67,18 @@
                         android:layout_width="wrap_content"
                         android:layout_height="wrap_content"
                         android:layout_gravity="center"
-                        android:background="@drawable/rounded_rectangle"
+                        android:background="@drawable/ui_bg_pill"
+                        android:backgroundTint="@color/ui_brand_soft"
                         android:gravity="center"
-                        android:paddingLeft="4dp"
-                        android:paddingTop="1dp"
-                        app:fontFamily="@font/roboto_regular"
-                        android:paddingRight="4dp"
-                        android:paddingBottom="1dp"
+                        android:paddingLeft="7dp"
+                        android:paddingTop="2dp"
+                        android:fontFamily="@font/pop_semi_bold"
+                        app:fontFamily="@font/pop_semi_bold"
+                        android:includeFontPadding="false"
+                        android:paddingRight="7dp"
+                        android:paddingBottom="2dp"
                         android:text="@string/jpg"
-                        android:textColor="@android:color/white"
+                        android:textColor="@color/ui_brand"
                         android:textSize="9sp" />
 
                     <androidx.appcompat.widget.AppCompatImageView
@@ -81,6 +89,7 @@
                         android:paddingTop="4dp"
                         android:paddingRight="4dp"
                         android:paddingBottom="4dp"
+                        app:tint="@color/ui_text_secondary"
                         app:srcCompat="@drawable/ic_more_white" />
 
                 </LinearLayout>
@@ -98,14 +107,21 @@
                 android:layout_width="wrap_content"
                 android:layout_height="wrap_content"
                 android:layout_gravity="left"
-                android:layout_margin="5dp"
-                android:background="@drawable/bg_file_number"
+                android:layout_margin="12dp"
+                android:background="@drawable/ui_bg_pill"
+                android:backgroundTint="@color/ui_brand"
+                android:fontFamily="@font/pop_semi_bold"
+                app:fontFamily="@font/pop_semi_bold"
                 android:gravity="center"
-                android:paddingLeft="4dp"
-                android:paddingRight="4dp"
+                android:includeFontPadding="false"
+                android:minWidth="24dp"
+                android:paddingLeft="7dp"
+                android:paddingTop="4dp"
+                android:paddingRight="7dp"
+                android:paddingBottom="4dp"
                 android:text="1"
-                android:textColor="@android:color/white"
-                android:textSize="12sp" />
+                android:textColor="@color/ui_on_brand"
+                android:textSize="11sp" />
 
             <FrameLayout
                 android:layout_width="wrap_content"
@@ -172,8 +188,8 @@
     <LinearLayout
         android:id="@+id/ll_tap_camera"
         android:layout_width="match_parent"
-        android:layout_height="190dp"
-        android:layout_margin="8dp"
+        android:layout_height="220dp"
+        android:layout_margin="6dp"
         android:background="@drawable/bg_solid_white_dashed_rectangle"
         android:gravity="center"
         android:orientation="vertical"
@@ -191,9 +207,9 @@
             android:layout_marginTop="10dp"
             android:gravity="center"
             android:layout_marginHorizontal="@dimen/_10sdp"
-            app:fontFamily="@font/roboto_regular"
+            app:fontFamily="@font/pop_regular"
             android:text="@string/tap_camera_txt"
-            android:textColor="#66687A"
+            android:textColor="@color/ui_text_secondary"
             android:textSize="14sp" />
     </LinearLayout>
 </FrameLayout>

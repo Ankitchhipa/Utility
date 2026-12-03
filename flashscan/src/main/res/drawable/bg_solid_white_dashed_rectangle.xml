@@ -4,12 +4,12 @@
     <item android:id="@android:id/background">
         <shape android:shape="rectangle">
             <stroke
-                android:width="1dp"
-                android:color="#C2C2C2"
-                android:dashWidth="5px"
-                android:dashGap="5px" />
-            <corners android:radius="5dp" />
-            <solid android:color="@android:color/white" />
+                android:width="1.5dp"
+                android:color="#A9C8F7"
+                android:dashWidth="12px"
+                android:dashGap="9px" />
+            <corners android:radius="22dp" />
+            <solid android:color="#F7FAFF" />
         </shape>
     </item>
 </ripple>

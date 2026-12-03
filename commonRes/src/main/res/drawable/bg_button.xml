@@ -1,5 +1,10 @@
 <?xml version="1.0" encoding="utf-8"?>
-<shape xmlns:android="http://schemas.android.com/apk/res/android">
-    <corners android:radius="@dimen/_5sdp"/>
-    <solid android:color="@color/button_bg_color"/>
-</shape>
+<!-- Primary button: brand blue, rounded, with a light ripple. -->
+<ripple xmlns:android="http://schemas.android.com/apk/res/android" android:color="#40FFFFFF">
+    <item>
+        <shape android:shape="rectangle">
+            <corners android:radius="14dp" />
+            <solid android:color="@color/ui_brand" />
+        </shape>
+    </item>
+</ripple>

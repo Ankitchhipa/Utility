@@ -1,111 +1,81 @@
 <?xml version="1.0" encoding="utf-8"?>
-<androidx.appcompat.widget.Toolbar xmlns:android="http://schemas.android.com/apk/res/android"
+<!-- Scanner home top bar: back, title, Drive and settings. -->
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
     xmlns:app="http://schemas.android.com/apk/res-auto"
     android:layout_width="match_parent"
-    android:layout_height="wrap_content"
-    android:background="@color/toolbar_color"
-    android:elevation="0dp"
-    app:contentInsetLeft="0dp"
-    app:contentInsetStart="0dp"
+    android:layout_height="@dimen/ui_toolbar_height"
+    android:background="@color/ui_bg"
     android:gravity="center_vertical"
-    android:orientation="horizontal">
+    android:orientation="horizontal"
+    android:paddingStart="14dp"
+    android:paddingEnd="14dp">
 
-    <LinearLayout
-        android:layout_width="match_parent"
+    <androidx.appcompat.widget.AppCompatImageView
+        android:id="@+id/iv_nav_menu"
+        android:layout_width="1dp"
+        android:layout_height="1dp"
+        android:visibility="gone" />
+
+    <androidx.appcompat.widget.AppCompatImageView
+        android:id="@+id/iv_back"
+        style="@style/UI.IconButton"
+        android:contentDescription="Back"
+        android:src="@drawable/ui_ic_back" />
+
+    <TextView
+        android:id="@+id/tv_module_title"
+        style="@style/UI.Text.Headline"
+        android:layout_width="0dp"
         android:layout_height="wrap_content"
-        android:gravity="center_vertical">
+        android:layout_marginStart="14dp"
+        android:layout_weight="1"
+        android:singleLine="true"
+        android:text="@string/module_name" />
 
-        <androidx.appcompat.widget.AppCompatImageView
-            android:id="@+id/iv_nav_menu"
-            android:layout_width="@dimen/_14sdp"
-            android:layout_height="@dimen/_14sdp"
-            android:background="?attr/selectableItemBackground"
-            android:tint="@color/white"
-            android:visibility="gone"
-            app:srcCompat="@drawable/ic_menu_hamburger" />
+    <ImageView
+        android:id="@+id/iv_nav_db"
+        android:layout_width="40dp"
+        android:layout_height="40dp"
+        android:padding="10dp"
+        android:background="?attr/selectableItemBackgroundBorderless"
+        android:visibility="gone"
+        app:srcCompat="@drawable/ic_menu_hamburger"
+        app:tint="@color/ui_text_primary" />
 
-        <androidx.appcompat.widget.AppCompatImageView
-            android:id="@+id/iv_back"
-            android:layout_width="@dimen/_25sdp"
-            android:layout_height="@dimen/_25sdp"
-            android:padding="@dimen/_2sdp"
-            android:layout_marginStart="@dimen/_7sdp"
-            android:background="?attr/selectableItemBackgroundBorderless"
-            android:scaleType="centerCrop"
-            app:srcCompat="@drawable/ic_arrow_new" />
+    <ImageView
+        android:id="@+id/iv_nav_prefs"
+        android:layout_width="40dp"
+        android:layout_height="40dp"
+        android:padding="10dp"
+        android:background="?attr/selectableItemBackgroundBorderless"
+        android:visibility="gone"
+        app:srcCompat="@drawable/ic_menu_hamburger"
+        app:tint="@color/ui_text_primary" />
 
-        <TextView
-            android:layout_width="wrap_content"
-            android:layout_height="wrap_content"
-            android:includeFontPadding="false"
-            android:text="@string/module_name"
-            android:layout_marginStart="@dimen/_5sdp"
-            android:textColor="@color/black_text_color"
-            android:textSize="@dimen/_14ssp"
-            app:fontFamily="@font/pop_light" />
+    <ImageView
+        android:id="@+id/iv_drive"
+        style="@style/UI.IconButton"
+        android:contentDescription="Google Drive"
+        android:visibility="gone"
+        app:srcCompat="@drawable/ic_download_drive"
+        app:tint="@color/ui_text_primary" />
 
-        <LinearLayout
-            android:layout_width="match_parent"
-            android:layout_height="wrap_content"
-            android:layout_gravity="center_vertical"
-            android:gravity="center"
-            android:orientation="horizontal"
-            android:weightSum="3">
+    <ImageView
+        android:id="@+id/iv_settings"
+        style="@style/UI.IconButton"
+        android:layout_marginStart="8dp"
+        android:contentDescription="Settings"
+        android:visibility="gone"
+        app:srcCompat="@drawable/ui_ic_settings"
+        app:tint="@color/ui_text_primary" />
 
-            <ImageView
-                android:id="@+id/iv_nav_db"
-                android:layout_width="0dp"
-                android:layout_height="wrap_content"
-                android:layout_weight="1"
-                android:background="?attr/selectableItemBackground"
-                android:visibility="gone"
-                app:srcCompat="@drawable/ic_menu_hamburger"
-                app:tint="@color/black_text_color" />
-
-            <ImageView
-                android:id="@+id/iv_nav_prefs"
-                android:layout_width="0dp"
-                android:layout_height="wrap_content"
-                android:layout_weight="1"
-                android:background="?attr/selectableItemBackground"
-                android:visibility="gone"
-                app:srcCompat="@drawable/ic_menu_hamburger"
-                app:tint="@color/black_text_color" />
-
-            <ImageView
-                android:id="@+id/iv_drive"
-                android:layout_width="0dp"
-                android:layout_height="@dimen/_15sdp"
-                android:layout_weight="0.4"
-                android:background="?attr/selectableItemBackgroundBorderless"
-                android:visibility="gone"
-                app:srcCompat="@drawable/ic_download_drive"
-                app:tint="@color/black_text_color" />
-
-            <ImageView
-                android:id="@+id/iv_settings"
-                android:layout_width="0dp"
-                android:layout_height="@dimen/_20sdp"
-                android:layout_gravity="end"
-                android:layout_marginEnd="@dimen/_3sdp"
-                android:layout_weight="0.5"
-                android:background="?attr/selectableItemBackgroundBorderless"
-                android:padding="@dimen/_1sdp"
-                android:visibility="gone"
-                app:srcCompat="@drawable/ic_settings"
-                app:tint="@color/black_text_color" />
-
-            <ImageView
-                android:id="@+id/iv_premium_crown"
-                android:layout_width="0dp"
-                android:layout_height="wrap_content"
-                android:layout_gravity="end"
-                android:layout_weight="1"
-                android:background="?attr/selectableItemBackground"
-                android:visibility="gone"
-                app:srcCompat="@drawable/ic_crown" />
-        </LinearLayout>
-    </LinearLayout>
-
-
-</androidx.appcompat.widget.Toolbar>
+    <ImageView
+        android:id="@+id/iv_premium_crown"
+        android:layout_width="40dp"
+        android:layout_height="40dp"
+        android:layout_marginStart="8dp"
+        android:padding="9dp"
+        android:background="?attr/selectableItemBackgroundBorderless"
+        android:visibility="gone"
+        app:srcCompat="@drawable/ic_crown" />
+</LinearLayout>

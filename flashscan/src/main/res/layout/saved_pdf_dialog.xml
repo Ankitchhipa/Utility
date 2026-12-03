@@ -43,7 +43,7 @@
             android:layout_height="wrap_content"
             android:textColor="#303030"
             android:textSize="16sp"
-            app:fontFamily="@font/roboto_regular"
+            app:fontFamily="@font/pop_regular"
             tools:text="storage/emulated/0/pictures/FlashDocScanner/res_4353535353" />
     </LinearLayout>
 

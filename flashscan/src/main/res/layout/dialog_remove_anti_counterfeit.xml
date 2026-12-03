@@ -29,7 +29,7 @@
             android:text="Anti-counterfeit"
             android:textColor="#17263C"
             android:textSize="20sp"
-            app:fontFamily="@font/roboto_bold" />
+            app:fontFamily="@font/pop_semi_bold" />
 
         <TextView
             android:layout_width="match_parent"
@@ -39,7 +39,7 @@
             android:text="Choose what you want to do with your existing watermark settings."
             android:textColor="#748196"
             android:textSize="13sp"
-            app:fontFamily="@font/roboto_regular" />
+            app:fontFamily="@font/pop_regular" />
 
         <LinearLayout
             android:id="@+id/tv_edit_counterfeit_content"
@@ -79,7 +79,7 @@
                     android:text="@string/edit_content"
                     android:textColor="@color/black_text_color"
                     android:textSize="15sp"
-                    app:fontFamily="@font/roboto_medium" />
+                    app:fontFamily="@font/pop_medium" />
 
                 <TextView
                     android:layout_width="wrap_content"
@@ -88,7 +88,7 @@
                     android:text="Update the watermark text, color, or size."
                     android:textColor="#7A8798"
                     android:textSize="12sp"
-                    app:fontFamily="@font/roboto_regular" />
+                    app:fontFamily="@font/pop_regular" />
             </LinearLayout>
 
             <androidx.appcompat.widget.AppCompatImageView
@@ -135,7 +135,7 @@
                     android:text="@string/clear_content"
                     android:textColor="@color/black_text_color"
                     android:textSize="15sp"
-                    app:fontFamily="@font/roboto_medium" />
+                    app:fontFamily="@font/pop_medium" />
 
                 <TextView
                     android:layout_width="wrap_content"
@@ -144,7 +144,7 @@
                     android:text="Remove the watermark from the exported document."
                     android:textColor="#7A8798"
                     android:textSize="12sp"
-                    app:fontFamily="@font/roboto_regular" />
+                    app:fontFamily="@font/pop_regular" />
             </LinearLayout>
 
             <androidx.appcompat.widget.AppCompatImageView
@@ -171,7 +171,7 @@
             android:textAllCaps="false"
             android:textColor="@color/white"
             android:textSize="14sp"
-            app:fontFamily="@font/roboto_medium" />
+            app:fontFamily="@font/pop_medium" />
     </LinearLayout>
 
 </RelativeLayout>

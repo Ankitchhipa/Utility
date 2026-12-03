@@ -25,7 +25,7 @@
                 android:layout_width="wrap_content"
                 android:layout_height="wrap_content"
                 android:text="@string/exit_msg"
-                android:textColor="@android:color/black"
+                android:textColor="@color/ui_text_primary"
                 android:textSize="14sp" />
 
             <RelativeLayout

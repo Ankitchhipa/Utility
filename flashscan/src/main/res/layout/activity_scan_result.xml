@@ -5,13 +5,13 @@
     xmlns:card_view="http://schemas.android.com/apk/res-auto"
     android:layout_width="match_parent"
     android:layout_height="match_parent"
-    android:background="#eceff1"
+    android:background="@color/ui_bg"
     android:id="@+id/fl_main">
 
     <LinearLayout
         android:layout_width="match_parent"
         android:layout_height="match_parent"
-        android:background="@drawable/grey_white_bg_gradient"
+        android:background="@color/ui_bg"
         android:orientation="vertical">
 
         <include layout="@layout/common_toolbar" />
@@ -19,7 +19,7 @@
         <FrameLayout
             android:layout_width="match_parent"
             android:layout_height="match_parent"
-            android:background="@drawable/grey_white_bg_gradient">
+            android:background="@color/ui_bg">
 
             <LinearLayout
                 android:layout_width="match_parent"
@@ -34,28 +34,39 @@
                         android:id="@+id/ll_file_count"
                         android:layout_width="match_parent"
                         android:layout_height="wrap_content"
-                        android:background="@android:color/white"
+                        android:background="@color/ui_bg"
                         android:gravity="center_vertical"
-                        android:paddingVertical="@dimen/_10sdp"
-                        android:paddingHorizontal="@dimen/_15sdp">
+                        android:paddingTop="4dp"
+                        android:paddingBottom="8dp"
+                        android:paddingHorizontal="@dimen/ui_screen_padding">
 
                         <TextView
                             android:id="@+id/tv_file_count"
                             android:layout_width="0dp"
                             android:layout_height="wrap_content"
                             android:layout_weight="1"
-                            app:fontFamily="@font/roboto_medium"
+                            android:fontFamily="@font/pop_semi_bold"
+                            android:includeFontPadding="false"
                             android:text="Total 3 Files"
-                            android:textColor="@android:color/black"
-                            android:textSize="14sp" />
+                            android:textColor="@color/ui_text_primary"
+                            android:textSize="15sp"
+                            app:fontFamily="@font/pop_semi_bold" />
 
                         <TextView
                             android:id="@+id/tv_date"
                             android:layout_width="wrap_content"
                             android:layout_height="wrap_content"
-                            android:textColor="@android:color/black"
-                            android:textSize="14sp"
-                            app:fontFamily="@font/roboto_medium"
+                            android:background="@drawable/ui_bg_pill"
+                            android:backgroundTint="@color/ui_surface"
+                            android:fontFamily="@font/pop_medium"
+                            android:includeFontPadding="false"
+                            android:paddingStart="12dp"
+                            android:paddingTop="6dp"
+                            android:paddingEnd="12dp"
+                            android:paddingBottom="6dp"
+                            android:textColor="@color/ui_text_secondary"
+                            android:textSize="12sp"
+                            app:fontFamily="@font/pop_medium"
                             tools:text="14 Feb, 2020 14:45:00PM" />
                     </LinearLayout>
 
@@ -73,8 +84,11 @@
                     android:layout_width="match_parent"
                     android:layout_height="0dp"
                     android:layout_weight="1"
-                    android:padding="@dimen/_10sdp"
-                    android:background="@drawable/grey_white_bg_gradient"/>
+                    android:clipToPadding="false"
+                    android:paddingStart="14dp"
+                    android:paddingEnd="14dp"
+                    android:paddingBottom="120dp"
+                    android:background="@color/ui_bg"/>
 
                 <TextView
                     android:id="@+id/tv_no_scan_document"
@@ -139,10 +153,12 @@
                 android:layout_width="wrap_content"
                 android:layout_height="wrap_content"
                 android:layout_gravity="bottom|end"
-                app:cardBackgroundColor="@color/colorPrimary"
-                app:cardCornerRadius="28dp"
-                app:cardElevation="5dp"
-                app:cardUseCompatPadding="true">
+                android:layout_marginEnd="18dp"
+                android:layout_marginBottom="24dp"
+                app:cardBackgroundColor="@color/ui_surface"
+                app:cardCornerRadius="36dp"
+                app:cardElevation="12dp"
+                app:cardUseCompatPadding="false">
 
                 <LinearLayout
                     android:id="@+id/ll_floating"
@@ -173,22 +189,24 @@
 
                     <androidx.appcompat.widget.AppCompatImageView
                         android:id="@+id/iv_camera"
-                        android:layout_width="40dp"
-                        android:layout_height="40dp"
-                        android:tint="@color/black_text_color"
-                        android:background="@drawable/bg_circle_white"
-                        android:padding="8dp"
+                        android:layout_width="56dp"
+                        android:layout_height="56dp"
+                        android:background="@drawable/ui_bg_fab"
+                        android:padding="15dp"
+                        android:stateListAnimator="@animator/ui_press_scale"
                         app:srcCompat="@drawable/ic_camera_blue" />
 
                     <androidx.appcompat.widget.AppCompatImageView
                         android:id="@+id/iv_media"
-                        android:layout_width="40dp"
-                        android:tint="@color/black_text_color"
-                        android:layout_height="40dp"
-                        android:layout_marginTop="12dp"
-                        android:background="@drawable/bg_circle_white"
-                        android:padding="8dp"
-                        app:srcCompat="@drawable/ic_gallery_sky_blue" />
+                        android:layout_width="56dp"
+                        android:layout_height="56dp"
+                        android:layout_marginTop="10dp"
+                        android:background="@drawable/ui_bg_icon_button"
+                        android:backgroundTint="@color/ui_brand_soft"
+                        android:padding="16dp"
+                        android:stateListAnimator="@animator/ui_press_scale"
+                        app:srcCompat="@drawable/ic_gallery_sky_blue"
+                        app:tint="@color/ui_brand" />
 
                 </LinearLayout>
             </androidx.cardview.widget.CardView>

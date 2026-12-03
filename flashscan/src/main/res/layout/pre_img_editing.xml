@@ -5,7 +5,7 @@
     android:id="@+id/fl_main"
     android:layout_width="match_parent"
     android:layout_height="match_parent"
-    android:background="#F4F8FC">
+    android:background="@color/ui_bg">
 
     <LinearLayout
         android:layout_width="match_parent"
@@ -60,7 +60,7 @@
                     android:layout_marginEnd="20dp"
                     android:layout_marginBottom="28dp"
                     android:layout_toStartOf="@id/final_save"
-                    app:cardBackgroundColor="#FFF1F1"
+                    app:cardBackgroundColor="#FDECEC"
                     app:cardCornerRadius="26dp"
                     app:cardElevation="8dp">
 
@@ -68,7 +68,7 @@
                         android:layout_width="match_parent"
                         android:layout_height="match_parent"
                         android:padding="14dp"
-                        android:tint="@color/black_text_color"
+                        android:tint="@color/ui_danger"
                         app:srcCompat="@drawable/ic_trash" />
                 </androidx.cardview.widget.CardView>
 
@@ -80,15 +80,15 @@
                     android:layout_alignParentBottom="true"
                     android:layout_marginEnd="24dp"
                     android:layout_marginBottom="28dp"
-                    app:cardBackgroundColor="@color/colorPrimary"
-                    app:cardCornerRadius="29dp"
+                    app:cardBackgroundColor="@color/ui_brand"
+                    app:cardCornerRadius="26dp"
                     app:cardElevation="10dp">
 
                     <androidx.appcompat.widget.AppCompatImageView
                         android:layout_width="match_parent"
                         android:layout_height="match_parent"
-                        android:padding="16dp"
-                        android:tint="@color/black_text_color"
+                        android:padding="15dp"
+                        android:tint="@color/ui_on_brand"
                         app:srcCompat="@drawable/ic_done" />
                 </androidx.cardview.widget.CardView>
             </RelativeLayout>
@@ -100,8 +100,8 @@
                 android:layout_marginEnd="12dp"
                 android:layout_marginBottom="12dp"
                 app:cardBackgroundColor="@android:color/white"
-                app:cardCornerRadius="20dp"
-                app:cardElevation="4dp">
+                app:cardCornerRadius="@dimen/ui_radius_l"
+                app:cardElevation="2dp">
 
                 <LinearLayout
                     android:layout_width="match_parent"
@@ -119,15 +119,15 @@
                         android:layout_weight="1"
                         android:background="@android:color/transparent"
                         android:drawableTop="@drawable/ic_original_image"
-                        android:drawableTint="@color/black_text_color"
+                        android:drawableTint="@color/ui_brand"
                         android:drawablePadding="6dp"
                         android:gravity="center"
                         android:paddingVertical="10dp"
                         android:text="@string/add"
                         android:textAllCaps="false"
-                        android:textColor="@color/blue_text_color"
+                        android:textColor="@color/ui_text_primary"
                         android:textSize="12sp"
-                        app:fontFamily="@font/roboto_medium" />
+                        app:fontFamily="@font/pop_medium" />
 
                     <FrameLayout
                         android:layout_width="0dp"
@@ -140,16 +140,16 @@
                             android:layout_height="wrap_content"
                             android:layout_gravity="center"
                             android:background="@android:color/transparent"
-                            android:drawableTint="@color/black_text_color"
+                            android:drawableTint="@color/ui_brand"
                             android:drawableTop="@drawable/ic_pen"
                             android:drawablePadding="6dp"
                             android:gravity="center"
                             android:paddingVertical="10dp"
                             android:text="@string/signature"
                             android:textAllCaps="false"
-                            android:textColor="@color/blue_text_color"
+                            android:textColor="@color/ui_text_primary"
                             android:textSize="12sp"
-                            app:fontFamily="@font/roboto_medium" />
+                            app:fontFamily="@font/pop_medium" />
 
                         <androidx.appcompat.widget.AppCompatImageView
                             android:id="@+id/iv_sign_crown"
@@ -167,7 +167,7 @@
                         android:layout_width="0dp"
                         android:layout_height="wrap_content"
                         android:layout_weight="1"
-                        android:drawableTint="@color/black_text_color"
+                        android:drawableTint="@color/ui_brand"
                         android:background="@android:color/transparent"
                         android:drawableTop="@drawable/ic_rotate"
                         android:drawablePadding="6dp"
@@ -176,16 +176,16 @@
                         android:singleLine="true"
                         android:text="@string/rotate"
                         android:textAllCaps="false"
-                        android:textColor="@color/blue_text_color"
+                        android:textColor="@color/ui_text_primary"
                         android:textSize="12sp"
-                        app:fontFamily="@font/roboto_medium" />
+                        app:fontFamily="@font/pop_medium" />
 
                     <androidx.appcompat.widget.AppCompatTextView
                         android:id="@+id/crop"
                         android:layout_width="0dp"
                         android:layout_height="wrap_content"
                         android:layout_weight="1"
-                        android:drawableTint="@color/black_text_color"
+                        android:drawableTint="@color/ui_brand"
                         android:background="@android:color/transparent"
                         android:drawableTop="@drawable/ic_crop"
                         android:drawablePadding="6dp"
@@ -194,16 +194,16 @@
                         android:singleLine="true"
                         android:text="@string/crop"
                         android:textAllCaps="false"
-                        android:textColor="@color/blue_text_color"
+                        android:textColor="@color/ui_text_primary"
                         android:textSize="12sp"
-                        app:fontFamily="@font/roboto_medium" />
+                        app:fontFamily="@font/pop_medium" />
 
                     <androidx.appcompat.widget.AppCompatTextView
                         android:id="@+id/filter"
                         android:layout_width="0dp"
                         android:layout_height="wrap_content"
                         android:layout_weight="1"
-                        android:drawableTint="@color/black_text_color"
+                        android:drawableTint="@color/ui_brand"
                         android:background="@android:color/transparent"
                         android:drawableTop="@drawable/ic_magic_color"
                         android:drawablePadding="6dp"
@@ -212,9 +212,9 @@
                         android:singleLine="true"
                         android:text="@string/filter"
                         android:textAllCaps="false"
-                        android:textColor="@color/blue_text_color"
+                        android:textColor="@color/ui_text_primary"
                         android:textSize="12sp"
-                        app:fontFamily="@font/roboto_medium" />
+                        app:fontFamily="@font/pop_medium" />
                 </LinearLayout>
             </androidx.cardview.widget.CardView>
         </LinearLayout>
@@ -269,14 +269,14 @@
                         android:layout_height="wrap_content"
                         android:background="@android:color/transparent"
                         android:drawableTop="@drawable/ic_crop"
-                        android:drawableTint="@color/black_text_color"
+                        android:drawableTint="@color/ui_brand"
                         android:drawablePadding="6dp"
                         android:gravity="center"
                         android:paddingVertical="10dp"
                         android:singleLine="true"
                         android:text="@string/crop"
                         android:textAllCaps="false"
-                        android:textColor="@color/blue_text_color"
+                        android:textColor="@color/ui_text_primary"
                         android:textSize="12sp" />
                 </LinearLayout>
             </androidx.cardview.widget.CardView>

@@ -4,7 +4,7 @@
     android:id="@+id/parent_linear"
     xmlns:app="http://schemas.android.com/apk/res-auto"
     android:orientation="vertical"
-    android:background="@android:color/background_dark"
+    android:background="@color/ui_surface_variant"
     android:layout_height="match_parent">
 
     <androidx.appcompat.widget.AppCompatImageView
@@ -15,15 +15,18 @@
         android:padding="20dp" />
 
     <TextView
-        android:layout_margin="5dp"
+        android:layout_marginBottom="14dp"
         android:layout_width="wrap_content"
         android:layout_height="wrap_content"
-        android:background="#202020"
+        android:background="@drawable/ui_bg_pill"
+        android:backgroundTint="@color/ui_text_primary"
+        android:fontFamily="@font/pop_semi_bold"
+        android:textSize="13sp"
         android:id="@+id/page_count"
         android:paddingLeft="20dp"
         android:paddingRight="20dp"
-        android:paddingTop="5dp"
-        android:paddingBottom="5dp"
+        android:paddingTop="6dp"
+        android:paddingBottom="6dp"
         android:textColor="@android:color/white"
         android:layout_gravity="center_horizontal"/>
 

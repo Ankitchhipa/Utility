@@ -191,6 +191,7 @@ class HomeActivity : BaseActivity(), View.OnClickListener, OnFetchingCompleted,
         binding = ActivityDashboardBinding.inflate(layoutInflater)
         setContentView(binding.root)
         Log.i(TAG, "onCreate")
+        playEntranceAnimation()
         setLayoutDimensions()
         getIntents()
         initObjects()
@@ -375,8 +376,8 @@ class HomeActivity : BaseActivity(), View.OnClickListener, OnFetchingCompleted,
             binding.toolbar.ivNavDb.visibility = View.VISIBLE
             binding.toolbar.ivNavPrefs.visibility = View.VISIBLE
         } else {
-            binding.toolbar.ivNavDb.visibility = View.INVISIBLE
-            binding.toolbar.ivNavPrefs.visibility = View.INVISIBLE
+            binding.toolbar.ivNavDb.visibility = View.GONE
+            binding.toolbar.ivNavPrefs.visibility = View.GONE
         }
     }
 
@@ -420,6 +421,17 @@ class HomeActivity : BaseActivity(), View.OnClickListener, OnFetchingCompleted,
 
         Log.i(TAG, "Load lib: $isLoad")*/
         permissionUtils = PermissionUtils(this, this, this@HomeActivity)
+    }
+
+    /** Hero, sections and the capture bar glide in when the screen opens. */
+    private fun playEntranceAnimation() {
+        val content = binding.homeLayout.homeContent
+        com.itl.commonres.ui.UiMotion.staggerIn((0 until content.childCount).map { content.getChildAt(it) })
+        binding.homeLayout.captureBar.apply {
+            translationY = 220f
+            animate().translationY(0f).setStartDelay(260L).setDuration(520L)
+                .setInterpolator(android.view.animation.OvershootInterpolator(1.1f)).start()
+        }
     }
 
     private fun clickListeners() {

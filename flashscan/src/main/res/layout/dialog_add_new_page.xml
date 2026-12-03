@@ -28,7 +28,7 @@
             android:text="@string/add_new_page"
             android:textColor="@color/black_text_color"
             android:textSize="20sp"
-            app:fontFamily="@font/roboto_bold" />
+            app:fontFamily="@font/pop_semi_bold" />
 
         <TextView
             android:layout_width="match_parent"
@@ -38,7 +38,7 @@
             android:text="Choose how you want to add the next page."
             android:textColor="#748196"
             android:textSize="13sp"
-            app:fontFamily="@font/roboto_regular" />
+            app:fontFamily="@font/pop_regular" />
 
         <LinearLayout
             android:layout_width="match_parent"
@@ -80,7 +80,7 @@
                     android:text="@string/str_camera"
                     android:textColor="@color/black_text_color"
                     android:textSize="15sp"
-                    app:fontFamily="@font/roboto_medium" />
+                    app:fontFamily="@font/pop_medium" />
 
                 <TextView
                     android:layout_width="match_parent"
@@ -90,7 +90,7 @@
                     android:text="Capture a fresh page from your camera."
                     android:textColor="#7A8798"
                     android:textSize="12sp"
-                    app:fontFamily="@font/roboto_regular" />
+                    app:fontFamily="@font/pop_regular" />
             </LinearLayout>
 
             <LinearLayout
@@ -125,7 +125,7 @@
                     android:text="@string/gallery"
                     android:textColor="@color/black_text_color"
                     android:textSize="15sp"
-                    app:fontFamily="@font/roboto_medium" />
+                    app:fontFamily="@font/pop_medium" />
 
                 <TextView
                     android:layout_width="match_parent"
@@ -135,7 +135,7 @@
                     android:text="Pick an image page from your gallery."
                     android:textColor="#7A8798"
                     android:textSize="12sp"
-                    app:fontFamily="@font/roboto_regular" />
+                    app:fontFamily="@font/pop_regular" />
             </LinearLayout>
         </LinearLayout>
     </LinearLayout>

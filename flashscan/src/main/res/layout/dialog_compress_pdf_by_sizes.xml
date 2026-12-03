@@ -20,9 +20,9 @@
                 android:layout_width="wrap_content"
                 android:layout_height="wrap_content"
                 android:layout_gravity="center_horizontal"
-                android:fontFamily="sans-serif-medium"
+                android:fontFamily="@font/pop_semi_bold"
                 android:text="@string/file_compression"
-                android:textColor="@android:color/black"
+                android:textColor="@color/ui_text_primary"
                 android:textSize="18sp" />
 
             <TextView
@@ -30,7 +30,7 @@
                 android:layout_height="wrap_content"
                 android:layout_marginTop="16dp"
                 android:text="@string/enter_pdf_name"
-                android:textColor="#606672"
+                android:textColor="@color/ui_text_secondary"
                 android:textSize="16sp" />
 
             <EditText
@@ -43,7 +43,7 @@
                 android:inputType="text"
                 android:maxLength="50"
                 android:maxLines="2"
-                android:textColor="@android:color/black"
+                android:textColor="@color/ui_text_primary"
                 android:textSize="14sp"/>
 
            <!-- <EditText
@@ -54,7 +54,7 @@
                 android:inputType="text"
                 android:maxLength="50"
                 android:maxLines="2"
-                android:textColor="@android:color/black"
+                android:textColor="@color/ui_text_primary"
                 android:textSize="14sp"
                 android:drawableRight="@drawable/ic_rename_sky_blue"/>-->
 
@@ -63,7 +63,7 @@
                 android:layout_height="wrap_content"
                 android:layout_marginTop="16dp"
                 android:text="Set Quality"
-                android:textColor="#606672"
+                android:textColor="@color/ui_text_secondary"
                 android:textSize="16sp" />
 
             <LinearLayout

@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Brand-gradient pill (primary capture button). -->
+<ripple xmlns:android="http://schemas.android.com/apk/res/android" android:color="#40FFFFFF">
+    <item>
+        <shape android:shape="rectangle">
+            <corners android:radius="100dp" />
+            <gradient android:angle="315" android:endColor="@color/ui_brand_end" android:startColor="@color/ui_brand_start" />
+        </shape>
+    </item>
+</ripple>

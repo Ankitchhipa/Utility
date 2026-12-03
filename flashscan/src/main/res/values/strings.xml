@@ -1,6 +1,6 @@
 <resources>
     <string name="app_name">Mobibuz</string>
-    <string name="module_name">ClearScan</string>
+    <string name="module_name">Scanner</string>
     <string name="admob_ad_app_id">ca-app-pub-3940256099942544~3347511713</string>
     <string name="action_settings">Settings</string>
     <string name="scanning">Scanning</string>
@@ -55,7 +55,7 @@
     <string name="media">Media</string>
     <string name="take_picture">Take Picture</string>
     <string name="scan_bar_qr_code">Scan Barcode or QR code</string>
-    <string name="no_scanned_documents">You haven’t scanned any documents yet!</string>
+    <string name="no_scanned_documents">No scans yet</string>
     <string name="rename">Rename</string>
     <string name="save_as_pdf">Save as PDF</string>
     <string name="save_to_gallery">Save to gallery</string>
@@ -100,7 +100,7 @@
     <string name="coming_soon">Coming Soon</string>
     <string name="coming">Coming</string>
     <string name="soon">Soon</string>
-    <string name="recent_documents">Recent Documents</string>
+    <string name="recent_documents">Recent documents</string>
     <string name="scanned_documents">Scanned Documents</string>
     <string name="exit">Exit</string>
     <string name="exit_msg">Are you sure you want to close this application?</string>
@@ -111,15 +111,15 @@
     <string name="same_file_already_exist">Filename already in use! Choose another one.</string>
     <string name="unable_to_move_in_same_folder">Unable to move file in same document. Please choose another document.</string>
     <string name="flash_scan">@string/app_name</string>
-    <string name="pdf_scanner_doc_scanner">ClearScan — Scan to PDF Expert</string>
+    <string name="pdf_scanner_doc_scanner">Scan anything to PDF</string>
     <string name="click_doc_scanner">Just tap the \"Doc Scanner\" to scan documents — they\'ll appear here.</string>
     <string name="no_file">No files in this document.</string>
     <string name="click_camera">Just click the \"Camera or Media\" icon to add your \n files in this document.</string>
     <string name="starred">Starred</string>
     <string name="not_starred">Not Starred</string>
     <string name="share_your_doc">Share your Doc</string>
-    <string name="my_favourites">My Favorites</string>
-    <string name="no_favorite_document">You haven’t saved any documents yet.”</string>
+    <string name="my_favourites">Favourites</string>
+    <string name="no_favorite_document">No favourites yet</string>
     <string name="click_star_doc">Tap the heart icon to save documents for quick access.</string>
     <string name="view_more">View more</string>
     <string name="view_all">View all</string>
@@ -127,7 +127,7 @@
     <string name="select_recognize_mode">Select Text Area</string>
     <string name="whole_text">Whole Text</string>
     <string name="single_text">Single Text</string>
-    <string name="scan_now_msg">Start now by tapping on the icons above.</string>
+    <string name="scan_now_msg">Tap the camera or pick photos from your gallery to make your first PDF.</string>
     <string name="save_as_text">Save as Text</string>
     <string name="oops_no_txt_found">Oops! No text found.</string>
     <string name="view_image">View Image</string>
@@ -141,7 +141,7 @@
     <string name="permission_setting_screen">You have denied some permissions. Kindly allow through "settings"</string>
     <string name="permission_storage_cameraa">This app needs permission of camera and storage to access some features. Click on Settings to allow them.</string>
     <string name="permission_setting_cameraa">This app needs permission of camera and all media to access some features. Click on Settings to allow them.</string>
-    <string name="app_needs_permission">These permissions are compulsory to run the ClearScan. Do you want to continue?</string>
+    <string name="app_needs_permission">These permissions are compulsory to run the Utilify. Do you want to continue?</string>
     <string name="go_to_settings">Go to settings</string>
     <string name="exit_app">No, Exit App</string>
     <string name="added_to_favorites">Added to favorites</string>
@@ -184,7 +184,7 @@
     <string name="app_share_msg">\nCreate professional looking documents using this simple scanning app. It’s free to download and easy to use.\n\n Check it out here: \n\n</string>
     <string name="images_to_text">(Image to Text)</string>
     <string name="later">Later</string>
-    <string name="about_app_desc">ClearScan is a mobile document scanning application that scans all types of documents! Use smart filters to enhance your scans — tap, scan, and save!</string>
+    <string name="about_app_desc">Utilify is a mobile document scanning application that scans all types of documents! Use smart filters to enhance your scans — tap, scan, and save!</string>
     <string name="no_email_client">There are no email clients installed.</string>
     <string name="modify_scan">Modify Scan</string>
     <string name="add">Add</string>
@@ -226,9 +226,9 @@
     <string name="remove_water_mark_for_free">Remove Watermark\nfor FREE once.</string>
     <string name="remove_ads">Remove Ads</string>
     <string name="get_the_ad_free_exp">Get The Ads-free Experience</string>
-    <string name="enjoy_flash_scan_ads_free">Enjoy ClearScan Ads-free</string>
+    <string name="enjoy_flash_scan_ads_free">Enjoy Utilify Ads-free</string>
     <string name="remove_banner_ad_txt"><![CDATA[ You will be able to remove <b>Banner Ads,<br>Video Ads and Pop-up Ads.</b> This will cost<br>you %1$s only. ]]></string>
-    <string name="ad_free_msg">Make following payment and make ClearScan ad free.</string>
+    <string name="ad_free_msg">Make following payment and make Utilify ad free.</string>
     <string name="ad_free_price">Price: </string>
     <string name="watermark_free_price">Price: </string>
     <string name="make_payment">Make Payment</string>
@@ -238,7 +238,7 @@
     <string name="no_internet_message">\"Can\'t connect to the Internet.\nPlease check your connection.</string>
     <string name="upgrade_ad_msg">Ads are annoying. Upgrade for\n%s Ads-free experience.</string>
     <string name="water_mark_free_success_msg">Enjoy Watermark Free %s.</string>
-    <string name="scanned_by_flashscan">Scanned with ClearScan</string>
+    <string name="scanned_by_flashscan">Scanned with Utilify</string>
     <string name="please_install_pdf_reader">Please install PDF reader to open this file.</string>
     <string name="ad">Ad</string>
     <string name="add_to_contacts">Add to Contacts</string>
@@ -539,4 +539,8 @@
     <string name="premium_disclaimer_title">Subscription terms</string>
     <string name="premium_disclaimer_content">Payment is charged to your Google Play account at confirmation of purchase, after the free trial ends. Your subscription renews automatically at the same price unless cancelled at least 24 hours before the end of the current period. You can manage or cancel your subscription anytime in Google Play → Payments &amp; subscriptions.</string>
     <string name="premium_auto_renew_note">No charge during the trial. Auto-renews, cancel anytime.</string>
+    <string name="ui_scan_hero_sub">Documents, receipts, IDs and notes, cropped and sharpened automatically.</string>
+    <string name="ui_scan_start">Start scanning</string>
+    <string name="ui_scan_camera">Camera</string>
+    <string name="ui_scan_gallery">Import photos</string>
 </resources>
