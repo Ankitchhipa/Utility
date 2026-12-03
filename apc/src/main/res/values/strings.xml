@@ -1,4 +1,4 @@
-<!DOCTYPE resources [<!ENTITY appname "Advanced Phone Cleaner"><!ENTITY email "E-mail"><!ENTITY photos "Photo(s)"><!ENTITY videos "Videos"><!ENTITY documents "Documents"><!ENTITY audiofiles "Audio files"><!ENTITY url "https://www.advancedphonecleaner.com">]>
+<!DOCTYPE resources [<!ENTITY appname "Advanced Phone Cleaner"><!ENTITY email "E-mail"><!ENTITY photos "Photo(s)"><!ENTITY videos "Videos"><!ENTITY documents "Documents"><!ENTITY audiofiles "Audio files"><!ENTITY url "https://play.google.com/store/apps/details?id=com.utilify.boost.cleaner">]>
 <resources>
 
     <string name="str_turbo_cleaner">Social Cleaner</string>
@@ -451,8 +451,8 @@
         <item>@string/str_image_size_larger</item>
         <item>@string/str_latest_date</item>
     </string-array>
-    <string name="str_link_wh" translatable="false">https://www.advancedphonecleaner.com/apc?</string>
-    <string name="str_url" translatable="false">https://www.advancedphonecleaner.com</string>
+    <string name="str_link_wh" translatable="false">https://play.google.com/store/apps/details?id=com.utilify.boost.cleaner</string>
+    <string name="str_url" translatable="false">https://play.google.com/store/apps/details?id=com.utilify.boost.cleaner</string>
     <string name="str_app_name" translatable="false">TurboClean</string>
     <string name="str_key_internal_uri_extsdcard_photos" translatable="false">uri_extsdcard</string>
     <string name="str_key_internal_uri_extsdcard_input" translatable="false">uri_extsdcard_input</string>
@@ -541,12 +541,7 @@
     <string name="str_in_storage">Internal Storage</string>
     <string name="str_ex_storage">External Storage</string>
     <string name="str_scan_abort">Scan Aborted</string>
-    <string name="str_agree_testapp" translatable="false">
-I agree to the Privacy Policy and
-<u>
-<a href="https://www.mobibuz.com/termsofuse/"> Terms of Use</a>
-</u>
-</string>
+    <string name="str_agree_testapp" translatable="false">I agree to the Privacy Policy and Terms of Use</string>
     <string name="str_tap_fix">Tap to Fix</string>
     <!-- InApp strings -->
     <!-- AV Strings -->
@@ -1118,7 +1113,7 @@ I agree to the Privacy Policy and
     <string name="not_installed">not installed</string>
     <string name="sharing_text">Hey, did you know APP_NAME let\'s you secure your privacy by allowing you to lock the apps as per your choice on your Android device? Install the app now from the Play Store &amp; keep yourself safe always:\</string>
     <string name="twitter_text">Hey, APP_NAME Install the app now from the Play Store &amp; keep yourself safe always: SHARE_LINK!</string>
-    <string name="app_link">http://www.innovanathinklabs.com/android/itl-app-lock/apstr/</string>
+    <string name="app_link">https://play.google.com/store/apps/details?id=com.utilify.boost.cleaner</string>
     <string name="uptodate">App is up-to-date</string>
     <string name="permisson_popup_window">For Enable APP_NAME, please accept display pop-up window</string>
     <string name="display_popup_window">Display pop-up window</string>
