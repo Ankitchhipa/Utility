@@ -179,7 +179,13 @@ class UniScanDashboardActivity : AppCompatActivity(), PermissionInterface, OnAdD
 
     private fun initAPC() {
         if (sharedPrefUtil!!.getString(SharedPrefUtil.COUNTRYNAME) == null) {
-            startService(Intent(this, CountryCode::class.java))
+            // Android 8+ refuses startService() while the app is in the background
+            // (e.g. the user left during launch); skip it and retry on the next open.
+            try {
+                startService(Intent(this, CountryCode::class.java))
+            } catch (e: IllegalStateException) {
+                e.printStackTrace()
+            }
         }
     }
 
