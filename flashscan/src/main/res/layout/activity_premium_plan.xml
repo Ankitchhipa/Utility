@@ -317,7 +317,7 @@
                     android:layout_width="wrap_content"
                     android:layout_height="wrap_content"
                     android:layout_gravity="end|top"
-                    android:layout_marginTop="-10dp"
+                    android:layout_marginTop="-5dp"
                     android:layout_marginEnd="@dimen/_14sdp"
                     android:background="@drawable/bg_premium_badge"
                     android:elevation="@dimen/_2sdp"
