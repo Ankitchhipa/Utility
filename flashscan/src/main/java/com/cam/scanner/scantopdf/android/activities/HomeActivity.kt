@@ -214,7 +214,7 @@ class HomeActivity : BaseActivity(), View.OnClickListener, OnFetchingCompleted,
 //        topicSubscription()
 
         //        firebaseRemoteConfig();
-        if (!prefManager!!.isAppAdFree && flashScanUtil!!.isConnectingToInternet) {
+        if (!prefManager!!.isAppAdFree && flashScanUtil!!.isConnectingToInternet && com.itl.commonres.utils.Constants.isAdShow) {
             callExitNativeAd()
         }
 
@@ -3176,7 +3176,7 @@ class HomeActivity : BaseActivity(), View.OnClickListener, OnFetchingCompleted,
         //boolean showNative = dbHandler.showNative();
 
 //        if (!prefManager.isAppAdFree() && Constants.SHOW_NATIVE_ADS.FOR_HOME_ACTIVITY) {
-        if (!prefManager!!.isAppAdFree && flashScanUtil!!.isConnectingToInternet) {
+        if (!prefManager!!.isAppAdFree && flashScanUtil!!.isConnectingToInternet && com.itl.commonres.utils.Constants.isAdShow) {
             ad_view_banner_container.visibility = View.VISIBLE
             if (AppController.nativeAdExitAppDialog != null) {
                 smallNativeAdSet(AppController.nativeAdExitAppDialog, nativeSmallExitDialog, false)

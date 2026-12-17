@@ -193,7 +193,7 @@ public class SettingsActivity extends BaseActivity implements View.OnClickListen
         //CommonMethods.loadBannerAd(context, CommonMethods.getAdSize(this),this,nativeSmallAdDuplicatePhoto);
     }
     private void checkAds() {
-        if (flashScanUtil.isConnectingToInternet() && !prefManager.isAppAdFree() ) {
+        if (flashScanUtil.isConnectingToInternet() && !prefManager.isAppAdFree() && com.itl.commonres.utils.Constants.isAdShow) {
             nativeAdSettings.setVisibility(View.VISIBLE);
             callNativeAd(customNativeAdInSettings);
         } else {

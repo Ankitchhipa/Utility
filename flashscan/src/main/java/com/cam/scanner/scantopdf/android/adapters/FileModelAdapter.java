@@ -189,7 +189,7 @@ public class FileModelAdapter extends RecyclerView.Adapter<FileModelAdapter.MyVi
 
                 holder.fl_media.setOnClickListener(v -> startScan(ScanConstants.OPEN_MEDIA));*/
             } else if (fileModel.isAdView()) {
-                if (flashScanUtil.isConnectingToInternet()) {
+                if (flashScanUtil.isConnectingToInternet() && com.itl.commonres.utils.Constants.isAdShow) {
                     /*holder.ll_ad_view.setVisibility(View.VISIBLE);*/
                     holder.ad_view_banner_container.setVisibility(View.VISIBLE);
                     callNativeAd(holder.nativeSmallAdDocAdapter, holder.ad_view_banner_container);
