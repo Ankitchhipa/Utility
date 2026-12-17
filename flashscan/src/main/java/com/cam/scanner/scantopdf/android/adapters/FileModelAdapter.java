@@ -192,7 +192,7 @@ public class FileModelAdapter extends RecyclerView.Adapter<FileModelAdapter.MyVi
                 if (flashScanUtil.isConnectingToInternet()) {
                     /*holder.ll_ad_view.setVisibility(View.VISIBLE);*/
                     holder.ad_view_banner_container.setVisibility(View.VISIBLE);
-                    callNativeAd(holder.nativeSmallAdDocAdapter);
+                    callNativeAd(holder.nativeSmallAdDocAdapter, holder.ad_view_banner_container);
                     /*loadAd(holder.adView);*/
                     /*try {
                         loadNativeAd(holder.fl_native_ad);
@@ -438,7 +438,7 @@ public class FileModelAdapter extends RecyclerView.Adapter<FileModelAdapter.MyVi
 
     }
 
-    private void callNativeAd(FrameLayout nativeSmallAdDocAdapter) {
+    private void callNativeAd(FrameLayout nativeSmallAdDocAdapter, View adContainer) {
         if (AppController.nativeAdDoc == null) {
             Log.e(TAG, "callNativeAd "+BuildConfig.NATIVE_DOC);
             AdLoader customEventNativeLoader = new AdLoader.Builder(context,
@@ -452,6 +452,7 @@ public class FileModelAdapter extends RecyclerView.Adapter<FileModelAdapter.MyVi
                         @Override
                         public void onAdFailedToLoad(LoadAdError loadAdError) {
                             Log.e("DOCUMENT_ADAPTER ", "onAdFailedToLoad G > " + loadAdError.getMessage());
+                            adContainer.setVisibility(View.GONE);
                         }
                     }).withNativeAdOptions(new NativeAdOptions.Builder().setRequestCustomMuteThisAd(true)
                             .setAdChoicesPlacement(ADCHOICES_TOP_RIGHT).build())

@@ -58,34 +58,6 @@ android {
             buildConfigField 'String', "APPLICATION_NAME", '"Utilify"'
             buildConfigField 'String', "MODULE_NAME", '"BoostX"'
 
-/*
-            resValue "string", "fb_full_Ad", "1403565836498719_1403577096497593"
-            resValue "string", "fb_banner_Ad", "1403565836498719_1403577659830870"
-            resValue "string", "fb_medium_rect_Ad", "1403565836498719_1403577976497505"
-            resValue "string", "fb_native_banner_ad", "1403565836498719_1428658563989446"
-
-            resValue "string", "account_id", "ca-app-pub-3940256099942544~3347511713"
-            // App Open Ad Unit
-            resValue "string", "app_open", "ca-app-pub-3940256099942544/9257395921"
-            //NATIVE AD UNITS
-            resValue "string", "native_home", "ca-app-pub-3940256099942544/2247696110"
-            resValue "string", "native_scan", "ca-app-pub-3940256099942544/2247696110"
-            resValue "string", "native_scan_result", "ca-app-pub-3940256099942544/2247696110"
-            resValue "string", "native_result", "ca-app-pub-3940256099942544/2247696110"
-            resValue "string", "native_list", "ca-app-pub-3940256099942544/2247696110"
-            resValue "string", "native_scan_cancel", "ca-app-pub-3940256099942544/2247696110"
-            //Rewarded Ad Unit
-            resValue "string", "rewarded_clean", "ca-app-pub-3940256099942544/5224354917"
-
-            //Interstitial Ad Units
-            resValue "string", "full_scan_cancel", "ca-app-pub-3940256099942544/1033173712"
-            resValue "string", "full_e", "ca-app-pub-3940256099942544/1033173712"
-            resValue "string", "full_o", "ca-app-pub-3940256099942544/1033173712"
-
-            //Banner
-            resValue "string", "banner", "ca-app-pub-3940256099942544/6300978111"
-            //resValue "string", "native_small", "ca-app-pub-3940256099942544/2247696110"
-*/
 
             //rewarded
             buildConfigField "String", "AD_UNIT_ID_JUNK_CLEAN_REWARDED_AD", '"ca-app-pub-3940256099942544/5224354917"'
@@ -99,8 +71,6 @@ android {
             buildConfigField "String", "AD_UNIT_ID_INFO_BANNER_AD", '"ca-app-pub-3940256099942544/6300978111"'
             buildConfigField "String", "AD_UNIT_ID_SPACE_SAVER_BANNER_AD", '"ca-app-pub-3940256099942544/6300978111"'
             buildConfigField "String", "AD_UNIT_ID_RESULT_SCREEN_AD", '"ca-app-pub-3940256099942544/6300978111"'
-            //interstitial
-            buildConfigField "String", "AD_UNIT_ID_BACKUP_BTN_INTERSTITIAL_AD", '"ca-app-pub-3940256099942544/1033173712"'
 
 
             proguardFiles getDefaultProguardFile('proguard-android.txt'), 'proguard-rules.pro'
@@ -113,51 +83,20 @@ android {
             buildConfigField 'String', "APPLICATION_NAME", '"Utilify"'
             buildConfigField 'String', "MODULE_NAME", '"BoostX"'
 
-/*
-            resValue "string", "fb_full_Ad", "1403565836498719_1403577096497593"
-            resValue "string", "fb_banner_Ad", "1403565836498719_1403577659830870"
-            resValue "string", "fb_medium_rect_Ad", "1403565836498719_1403577976497505"
-            resValue "string", "fb_native_banner_ad", "1403565836498719_1428658563989446"
-
-            resValue "string", "account_id", "ca-app-pub-3940256099942544~3347511713"
-            // App Open Ad Unit
-            resValue "string", "app_open", "ca-app-pub-3940256099942544/3419835294"
-            //NATIVE AD UNITS
-            resValue "string", "native_home", "ca-app-pub-4777648072886747/5191613936"
-            resValue "string", "native_scan", "ca-app-pub-4777648072886747/5191613936"
-            resValue "string", "native_scan_result", "ca-app-pub-4777648072886747/5191613936"
-            resValue "string", "native_result", "ca-app-pub-4777648072886747/5191613936"
-            resValue "string", "native_list", "ca-app-pub-4777648072886747/5191613936"
-            resValue "string", "native_scan_cancel", "ca-app-pub-4777648072886747/5191613936"
-            //Rewarded Ad Unit
-            resValue "string", "rewarded_clean", "ca-app-pub-4777648072886747/9130858940"
-
-            //Interstitial Ad Units
-            resValue "string", "full_scan_cancel", "ca-app-pub-4777648072886747/3911419337"
-            resValue "string", "full_e", "ca-app-pub-4777648072886747/3911419337"
-            resValue "string", "full_o", "ca-app-pub-4777648072886747/3911419337"
-            //Rewarded Ad Unit
-            resValue "string", "rewarded_clean", "ca-app-pub-4777648072886747/9130858940"
-
-            //Banner
-            resValue "string", "banner", "ca-app-pub-4777648072886747/6457691628"
-            //resValue "string", "native_small", "ca-app-pub-3940256099942544/2247696110"
-*/
 
             //rewarded
-            buildConfigField "String", "AD_UNIT_ID_JUNK_CLEAN_REWARDED_AD", '"ca-app-pub-4777648072886747/8458162250"'
-            buildConfigField "String", "AD_UNIT_ID_DUPLICATES_CLEAN_REWARDED_AD", '"ca-app-pub-4777648072886747/6859243776"'
-            buildConfigField "String", "AD_UNIT_ID_SOCIAL_CLEAN_REWARDED_AD", '"ca-app-pub-4777648072886747/7987388962"'
-            buildConfigField "String", "AD_UNIT_ID_ANTIMALWARE_CLEAN_REWARDED_AD", '"ca-app-pub-4777648072886747/5546162102"'
+            buildConfigField "String", "AD_UNIT_ID_JUNK_CLEAN_REWARDED_AD", '"ca-app-pub-2284020157459331/1227670653"'
+            buildConfigField "String", "AD_UNIT_ID_DUPLICATES_CLEAN_REWARDED_AD", '"ca-app-pub-2284020157459331/8914588984"'
+            buildConfigField "String", "AD_UNIT_ID_SOCIAL_CLEAN_REWARDED_AD", '"ca-app-pub-2284020157459331/2101768622"'
+            // anti-malware is hidden, so it has no live ad unit
+            buildConfigField "String", "AD_UNIT_ID_ANTIMALWARE_CLEAN_REWARDED_AD", '""'
             //banner
-            buildConfigField "String", "AD_UNIT_ID_DUPLICATES_SCREEN_BANNER_AD", '"ca-app-pub-4777648072886747/6060095592"'
-            buildConfigField "String", "AD_UNIT_ID_SOCIAL_SCREEN_BANNER_AD", '"ca-app-pub-4777648072886747/8789334743"'
-            buildConfigField "String", "AD_UNIT_ID_FILE_MANAGER_BANNER_AD", '"ca-app-pub-4777648072886747/6060095592"'
-            buildConfigField "String", "AD_UNIT_ID_INFO_BANNER_AD", '"ca-app-pub-4777648072886747/6060095592"'
-            buildConfigField "String", "AD_UNIT_ID_SPACE_SAVER_BANNER_AD", '"ca-app-pub-4777648072886747/6060095592"'
-            buildConfigField "String", "AD_UNIT_ID_RESULT_SCREEN_AD", '"ca-app-pub-4777648072886747/1278618188"'
-            //interstitial
-            buildConfigField "String", "AD_UNIT_ID_BACKUP_BTN_INTERSTITIAL_AD", '"ca-app-pub-4777648072886747/7373177260"'
+            buildConfigField "String", "AD_UNIT_ID_DUPLICATES_SCREEN_BANNER_AD", '"ca-app-pub-2284020157459331/7162523617"'
+            buildConfigField "String", "AD_UNIT_ID_SOCIAL_SCREEN_BANNER_AD", '"ca-app-pub-2284020157459331/3386930136"'
+            buildConfigField "String", "AD_UNIT_ID_FILE_MANAGER_BANNER_AD", '"ca-app-pub-2284020157459331/7162523617"'
+            buildConfigField "String", "AD_UNIT_ID_INFO_BANNER_AD", '"ca-app-pub-2284020157459331/7162523617"'
+            buildConfigField "String", "AD_UNIT_ID_SPACE_SAVER_BANNER_AD", '"ca-app-pub-2284020157459331/7162523617"'
+            buildConfigField "String", "AD_UNIT_ID_RESULT_SCREEN_AD", '"ca-app-pub-2284020157459331/3662262307"'
 
             proguardFiles getDefaultProguardFile('proguard-android.txt'), 'proguard-rules.pro'
         }

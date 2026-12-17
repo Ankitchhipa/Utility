@@ -3210,6 +3210,7 @@ class HomeActivity : BaseActivity(), View.OnClickListener, OnFetchingCompleted,
                     Log.e(
                         "HOME_NO_DOC_NATIVE_AD ", "onAdFailedToLoad G > " + loadAdError.message
                     )
+                    binding.homeLayout.adViewBannerContainer.visibility = View.GONE
                 }
             }).withNativeAdOptions(
                 NativeAdOptions.Builder().setRequestCustomMuteThisAd(true)

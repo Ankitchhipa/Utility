@@ -456,27 +456,6 @@
     <string name="str_app_name" translatable="false">Cleaner</string>
     <string name="str_key_internal_uri_extsdcard_photos" translatable="false">uri_extsdcard</string>
     <string name="str_key_internal_uri_extsdcard_input" translatable="false">uri_extsdcard_input</string>
-    <!-- <string name="str_small_banner_ad_unit_id">ca-app-pub-3608227621156330/4099414309</string>
-       <string name="str_adapban">ca-app-pub-3608227621156330/7461357047</string>
-       <string name="str_med_banner_ad_unit_id">ca-app-pub-3608227621156330/7532227004</string>
-       <string name="str_result_screen_banner">ca-app-pub-3608227621156330/7532227004</string>
-       <string name="str_small_native_ad_unit_id">ca-app-pub-3608227621156330/5860455633</string>
-       <string name="str_result_native_ad_unit_id">ca-app-pub-3608227621156330/4356681552</string>
-       <string name="full_page_ad">ca-app-pub-3608227621156330/3973538176</string>
-       <string name="full_page_start">ca-app-pub-3608227621156330/6290463374</string>
-       <string name="full_page_exit">ca-app-pub-3608227621156330/2328474549</string>
-       <string name="full_page_scan">ca-app-pub-3608227621156330/3973538176</string> -->
-    <!-- test -->
-    <!--     <string name="str_adapban">ca-app-pub-3940256099942544/6300978111</string> -->
-    <!--     <string name="str_small_banner_ad_unit_id">ca-app-pub-3940256099942544/6300978111</string> -->
-    <!--     <string name="str_med_banner_ad_unit_id">ca-app-pub-3940256099942544/6300978111</string> -->
-    <!--     <string name="str_result_screen_banner">ca-app-pub-3940256099942544/6300978111</string> -->
-    <!--     <string name="str_small_native_ad_unit_id">ca-app-pub-3940256099942544/2247696110</string> -->
-    <!--     <string name="str_result_native_ad_unit_id">ca-app-pub-3940256099942544/2247696110</string> -->
-    <!--     <string name="full_page_ad">ca-app-pub-3940256099942544/1033173712</string> -->
-    <!--     <string name="full_page_start">ca-app-pub-3940256099942544/1033173712</string> -->
-    <!--     <string name="full_page_exit">ca-app-pub-3940256099942544/1033173712</string> -->
-    <!--     <string name="full_page_scan">ca-app-pub-3940256099942544/1033173712</string> -->
     <string name="str_apps">Apps</string>
     <string name="str_short_succesful">Shortcut created successfully.</string>
     <string name="str_not_installed">not installed</string>
@@ -1159,11 +1138,6 @@
     <string name="interstitial_ad_sample">Interstitial Ad Sample</string>
     <string name="start_level">Level 1</string>
     <string name="next_level">Next Level</string>
-    <!--  -
-            This is an ad unit ID for an interstitial test ad. Replace with your own interstitial ad unit id.
-            For more information, see https://support.google.com/admob/answer/3052638
-        <!-  -->
-    <string name="interstitial_ad_unit_id">ca-app-pub-3940256099942544/1033173712</string>
     <string name="downloading">Downloading</string>
     <string name="permission_to_access_media_files_photos"><![CDATA[Permission to access media, files & photos is required to use some of our features.]]></string>
     <string name="go_to_settings">Go to Settings</string>

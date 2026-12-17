@@ -56,7 +56,7 @@ android {
             resValue "string", "AD_MOB_APP_ID", LIVE_AD_MOB_APP_ID
 
             //interstitial
-            buildConfigField "String", "AD_UNIT_ID_MODULE_INTERSTITIAL_AD", '"ca-app-pub-4777648072886747/5109110033"'
+            buildConfigField "String", "AD_UNIT_ID_MODULE_INTERSTITIAL_AD", '"ca-app-pub-2284020157459331/7354095305"'
 
             proguardFiles getDefaultProguardFile('proguard-android-optimize.txt'), 'proguard-rules.pro'
         }

@@ -236,12 +236,7 @@
             <meta-data
                 android:name="android.support.FILE_PROVIDER_PATHS"
                 android:resource="@xml/filepaths" />
-        </provider>--> <!-- TEST APP ID ca-app-pub-3940256099942544~3347511713 -->
-        <!-- APC APP ID ca-app-pub-3608227621156330~8457461711 -->
-        <!--<meta-data
-            android:name="com.google.android.gms.ads.APPLICATION_ID"
-            android:value="@string/account_id" />--> <!-- android:value="ca-app-pub-3608227621156330~8457461711" -->
-        <!-- test id:  android:value="ca-app-pub-3940256099942544~3347511713" -->
+        </provider>-->
         <activity
             android:name=".Splash"
             android:configChanges="orientation"

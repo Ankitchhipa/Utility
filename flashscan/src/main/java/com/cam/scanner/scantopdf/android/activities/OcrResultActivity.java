@@ -222,6 +222,7 @@ public class OcrResultActivity extends BaseActivity implements View.OnClickListe
                         @Override
                         public void onAdFailedToLoad(LoadAdError loadAdError) {
                             Log.e("OCR_Result ", "onAdFailedToLoad G > " + loadAdError.getMessage());
+                            ad_view_banner_container.setVisibility(View.GONE);
                         }
                     }).withNativeAdOptions(new NativeAdOptions.Builder().setRequestCustomMuteThisAd(true)
                             .setAdChoicesPlacement(ADCHOICES_TOP_RIGHT).build())

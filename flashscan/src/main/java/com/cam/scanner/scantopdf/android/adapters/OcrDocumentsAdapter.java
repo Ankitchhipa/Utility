@@ -140,7 +140,7 @@ public class OcrDocumentsAdapter extends RecyclerView.Adapter<OcrDocumentsAdapte
                     /*loadAd(holder.adView);*/
                     //holder.ll_native_ad_view.setVisibility(View.VISIBLE);
                     holder.ad_view_banner_container.setVisibility(View.VISIBLE);
-                    callNativeAd(holder.nativeSmallAdDocAdapter);
+                    callNativeAd(holder.nativeSmallAdDocAdapter, holder.ad_view_banner_container);
                     try {
                         //loadNativeAd(holder.fl_native_ad);
                     } catch (Exception e) {
@@ -467,7 +467,7 @@ public class OcrDocumentsAdapter extends RecyclerView.Adapter<OcrDocumentsAdapte
         }*/
     }
 
-    private void callNativeAd(FrameLayout nativeSmallAdDocAdapter) {
+    private void callNativeAd(FrameLayout nativeSmallAdDocAdapter, View adContainer) {
         if (AppController.nativeAdOcr == null) {
             Log.e(TAG, "callNativeAd " + BuildConfig.NATIVE_OCR);
             AdLoader customEventNativeLoader = new AdLoader.Builder(context,
@@ -481,6 +481,7 @@ public class OcrDocumentsAdapter extends RecyclerView.Adapter<OcrDocumentsAdapte
                         @Override
                         public void onAdFailedToLoad(LoadAdError loadAdError) {
                             Log.e("DOCUMENT_ADAPTER ", "onAdFailedToLoad G > " + loadAdError.getMessage());
+                            adContainer.setVisibility(View.GONE);
                         }
                     }).withNativeAdOptions(new NativeAdOptions.Builder().setRequestCustomMuteThisAd(true)
                             .setAdChoicesPlacement(ADCHOICES_TOP_RIGHT).build())

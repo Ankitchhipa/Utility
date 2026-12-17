@@ -2128,6 +2128,7 @@ public class OcrActivity extends BaseActivity implements View.OnClickListener,
                         @Override
                         public void onAdFailedToLoad(LoadAdError loadAdError) {
                             Log.e("NO_OCR_NATIVE_AD ", "onAdFailedToLoad G > " + loadAdError.getMessage());
+                            ad_view_banner_container.setVisibility(View.GONE);
                         }
                     }).withNativeAdOptions(new NativeAdOptions.Builder().setRequestCustomMuteThisAd(true)
                             .setAdChoicesPlacement(ADCHOICES_TOP_RIGHT).build())

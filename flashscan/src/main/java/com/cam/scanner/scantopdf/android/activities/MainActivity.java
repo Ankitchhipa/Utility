@@ -3171,6 +3171,7 @@ public class MainActivity extends BaseActivity implements View.OnClickListener, 
                         @Override
                         public void onAdFailedToLoad(LoadAdError loadAdError) {
                             Log.e("HOME_NO_DOC_NATIVE_AD ", "onAdFailedToLoad G > " + loadAdError.getMessage());
+                            ad_view_banner_container.setVisibility(View.GONE);
                         }
                     }).withNativeAdOptions(new NativeAdOptions.Builder().setRequestCustomMuteThisAd(true)
                             .setAdChoicesPlacement(ADCHOICES_TOP_RIGHT).build())

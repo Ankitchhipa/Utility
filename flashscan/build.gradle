@@ -31,10 +31,7 @@ android {
 
             buildConfigField 'String', "NATIVE_DOC", '"ca-app-pub-3940256099942544/2247696110"'
             buildConfigField 'String', "NATIVE_OCR", '"ca-app-pub-3940256099942544/2247696110"'
-            buildConfigField 'String', "NATIVE_QR", '"ca-app-pub-3940256099942544/2247696110"'
-            buildConfigField 'String', "NATIVE_SETTINGS", '"ca-app-pub-3940256099942544/2247696110"'
             buildConfigField 'String', "NATIVE_EXIT", '"ca-app-pub-3940256099942544/2247696110"'
-            buildConfigField 'String', "NATIVE_THUMBNAIL", '"ca-app-pub-3940256099942544/2247696110"'
 
             buildConfigField 'String', "BANNER_AD_ID", '"ca-app-pub-3940256099942544/6300978111"'
             buildConfigField 'String', "REWARD_AD_ID", '"ca-app-pub-3940256099942544/5224354917"'
@@ -55,9 +52,9 @@ android {
             buildConfigField "String", "URL_BASE", '"http://localhost/"'
         }
         release{
-            resValue 'string', 'banner_ad_id', '"ca-app-pub-4777648072886747/6457691628"'
+            resValue 'string', 'banner_ad_id', '"ca-app-pub-2284020157459331/6440513704"'
 
-            buildConfigField 'String', "APP_OPEN_AD_ID", '"ca-app-pub-3940256099942544/3419835294"'
+            buildConfigField 'String', "APP_OPEN_AD_ID", '"ca-app-pub-2284020157459331/4592200590"'
             buildConfigField 'String', "APPLICATION_ID", '"com.utilify.boost.cleaner"'
             buildConfigField 'String', "APPLICATION_NAME", '"Utilify"'
             buildConfigField 'String', "MODULE_NAME", '"ScanHub"'
@@ -66,12 +63,9 @@ android {
             buildConfigField 'String', "INTERSTITIAL_OCR", '"ca-app-pub-2284020157459331/7489921828"'
             buildConfigField 'String', "INTERSTITIAL_PDF", '"ca-app-pub-2284020157459331/7489921828"'
 
-            buildConfigField 'String', "NATIVE_DOC", '"ca-app-pub-4777648072886747/5191613936"'
-            buildConfigField 'String', "NATIVE_OCR", '"ca-app-pub-4777648072886747/5191613936"'
-            buildConfigField 'String', "NATIVE_QR", '"ca-app-pub-4777648072886747/5191613936"'
-            buildConfigField 'String', "NATIVE_SETTINGS", '"ca-app-pub-4777648072886747/5191613936"'
-            buildConfigField 'String', "NATIVE_EXIT", '"ca-app-pub-4777648072886747/5191613936"'
-            buildConfigField 'String', "NATIVE_THUMBNAIL", '"ca-app-pub-4777648072886747/5191613936"'
+            buildConfigField 'String', "NATIVE_DOC", '"ca-app-pub-2284020157459331/8643126241"'
+            buildConfigField 'String', "NATIVE_OCR", '"ca-app-pub-2284020157459331/7409935626"'
+            buildConfigField 'String', "NATIVE_EXIT", '"ca-app-pub-2284020157459331/8643126241"'
 
             buildConfigField 'String', "BANNER_AD_ID", '"ca-app-pub-2284020157459331/6440513704"'
             buildConfigField 'String', "REWARD_AD_ID", '"ca-app-pub-2284020157459331/5602803706"'
@@ -85,11 +79,11 @@ android {
             buildConfigField 'String', "AD_UNIT_ID_DOC_SCREEN_EMPTY_LIST_NATIVE_AD", '"ca-app-pub-2284020157459331/5127432038"'
             buildConfigField 'String', "AD_UNIT_ID_DOC_SCREEN_NATIVE_AD", '"ca-app-pub-2284020157459331/7202931039"'
             buildConfigField 'String', "AD_UNIT_ID_DOC_BLACK_SCREEN_NATIVE_AD", '"ca-app-pub-2284020157459331/9542048712"'
-            buildConfigField 'String', "AD_UNIT_ID_OCR_RESULT_NATIVE_AD", '"ca-app-pub-4777648072886747/2084325596"'
-            buildConfigField 'String', "AD_UNIT_ID_OCR_LIST_SCREEN_NATIVE_AD", '"ca-app-pub-4777648072886747/1895821001"'
-            buildConfigField 'String', "AD_UNIT_ID_OCR_EMPTY_LIST_SCREEN_NATIVE_AD", '"ca-app-pub-4777648072886747/1895821001"'
+            buildConfigField 'String', "AD_UNIT_ID_OCR_RESULT_NATIVE_AD", '"ca-app-pub-2284020157459331/9597115264"'
+            buildConfigField 'String', "AD_UNIT_ID_OCR_LIST_SCREEN_NATIVE_AD", '"ca-app-pub-2284020157459331/7409935626"'
+            buildConfigField 'String', "AD_UNIT_ID_OCR_EMPTY_LIST_SCREEN_NATIVE_AD", '"ca-app-pub-2284020157459331/7409935626"'
             //adaptive
-            buildConfigField 'String', "AD_UNIT_ID_NEW_DOC_IMAGE_EDIT_SCREEN_ADAPTIVE_AD", '"ca-app-pub-4777648072886747/9771243925"'
+            buildConfigField 'String', "AD_UNIT_ID_NEW_DOC_IMAGE_EDIT_SCREEN_ADAPTIVE_AD", '"ca-app-pub-2284020157459331/8032752152"'
             buildConfigField 'String', "AD_UNIT_ID_QR_RESULT_SCREEN_ADAPTIVE_AD", '"ca-app-pub-2284020157459331/2768756801"'
 
         }
