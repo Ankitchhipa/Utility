@@ -3,7 +3,8 @@ package com.itl.commonres.firebaseUtils
 class FirebaseConstants {
     companion object {
         const val AD_FULL_SCREEN_CAPPING = "afsc"
-        const val Ad_SHOW = "showAd"
+        // Not "showAd": versions up to 11 read that one and have no consent message, so it stays off.
+        const val Ad_SHOW = "showAdConsent"
         const val Ad_SHOW_HEX = "showAdHex"
 
 

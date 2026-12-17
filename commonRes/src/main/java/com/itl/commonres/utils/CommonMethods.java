@@ -622,6 +622,7 @@ public class CommonMethods {
     }
 
     public static boolean isAdActive(int position) {
+        if (!AdsConsent.getCanRequestAds()) return false;
         String binary = Constants.binaryFirebase;
         int length = binary.length();
         if (!TextUtils.isEmpty(binary) && position < length) {

@@ -20,6 +20,7 @@ import com.cam.scanner.scantopdf.android.util.PrefManager
 import com.itl.commonres.firebaseUtils.ConfigFilesUpdateHelper
 import com.itl.commonres.firebaseUtils.FirebaseConstants
 import com.itl.commonres.firebaseUtils.FirebaseDbConfig
+import com.itl.commonres.utils.AdsConsent
 import com.itl.commonres.utils.Constants
 import com.itl.commonres.utils.SharedPrefUtil
 import com.utilify.boost.cleaner.databinding.ActivitySplashBinding
@@ -40,6 +41,7 @@ class SplashActivity : AppCompatActivity(), PurchasesUpdatedListener {
     private var isBillingChecked = false
     private var isSplashTimerFinished = false
     private var isDashboardStarted = false
+    private var isConsentChecked = false
     private var floatingAnimator: AnimatorSet? = null
 
     @Inject
@@ -58,7 +60,8 @@ class SplashActivity : AppCompatActivity(), PurchasesUpdatedListener {
         initObjects()
         
         checkPremiumStatus()
-        
+        checkAdsConsent()
+
         if (FirebaseDbConfig.isInitialized) {
             getConfigValuesFromFirebaseSingleValueEventListener()
         }
@@ -136,6 +139,18 @@ class SplashActivity : AppCompatActivity(), PurchasesUpdatedListener {
                 }
             }
         )
+    }
+
+    /** Subscribers see no ads, so they are never asked. */
+    private fun checkAdsConsent() {
+        if (prefManager?.isPremium == true) {
+            isConsentChecked = true
+            return
+        }
+        AdsConsent.gather(this) {
+            isConsentChecked = true
+            openDashboardIfReady()
+        }
     }
 
     private fun markBillingChecked() {
@@ -299,7 +314,7 @@ class SplashActivity : AppCompatActivity(), PurchasesUpdatedListener {
     }
 
     private fun openDashboardIfReady() {
-        if (!isSplashTimerFinished || !isBillingChecked || isDashboardStarted) {
+        if (!isSplashTimerFinished || !isBillingChecked || !isConsentChecked || isDashboardStarted) {
             return
         }
 

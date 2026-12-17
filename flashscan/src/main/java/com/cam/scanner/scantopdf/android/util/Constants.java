@@ -200,9 +200,6 @@ public class Constants {
         boolean FOR_PDF_EDITOR_ACTIVITY = true;
     }
 
-    /*public static final String DOWNLOAD_URL = "https://www.theparentalcontrol.com/tracking/getip";
-    public static final String TRACKING_URL = "https://www.theparentalcontrol.com/tracking/installandr?";
-    public static final String GET_COUNTRY_URL = "http://cc.theparentalcontrol.com/productprice.svc/getccode/";*/
 
     public static final String DOWNLOAD_URL = "";
     public static final String TRACKING_URL = "";

@@ -37,14 +37,14 @@ android {
     buildTypes {
         debug {
             buildConfigField 'String', "PRIVACY_POLICY_URL", '"https://ankitchhipa.github.io/Utility/commonRes/src/main/assets/privacy_policy.html"'
-            buildConfigField 'String', "TERMS_OF_USE_URL", '""'
-            buildConfigField 'String', "HELP_URL", '""'
+            buildConfigField 'String', "TERMS_OF_USE_URL", '"file:///android_asset/terms_of_use.html"'
+            buildConfigField 'String', "HELP_URL", '"file:///android_asset/help.html"'
             buildConfigField 'String', "APPLICATION_ID", '"com.utilify.boost.cleaner"'
         }
         release {
             buildConfigField 'String', "PRIVACY_POLICY_URL", '"https://ankitchhipa.github.io/Utility/commonRes/src/main/assets/privacy_policy.html"'
-            buildConfigField 'String', "TERMS_OF_USE_URL", '""'
-            buildConfigField 'String', "HELP_URL", '""'
+            buildConfigField 'String', "TERMS_OF_USE_URL", '"file:///android_asset/terms_of_use.html"'
+            buildConfigField 'String', "HELP_URL", '"file:///android_asset/help.html"'
             buildConfigField 'String', "APPLICATION_ID", '"com.utilify.boost.cleaner"'
         }
     }
@@ -74,6 +74,8 @@ dependencies {
 
     //Add the dependency for the Google Mobile Ads SDK
     implementation("com.google.android.gms:play-services-ads:23.3.0")
+    //Privacy consent message shown before any ad
+    implementation("com.google.android.ump:user-messaging-platform:3.0.0")
     //Add app set id sdk
     implementation("com.google.android.gms:play-services-appset:16.1.0")
     implementation 'com.google.dagger:hilt-android:2.57.1'

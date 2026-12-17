@@ -8,10 +8,13 @@ import android.os.Bundle
 import android.os.Environment
 import android.view.View
 import android.view.ViewGroup
+import android.widget.Toast
 import androidx.appcompat.app.AppCompatActivity
 import androidx.core.view.children
+import androidx.core.view.isVisible
 import com.cam.scanner.scantopdf.android.activities.WebViewActivity
 import com.itl.commonres.ui.UiMotion
+import com.itl.commonres.utils.AdsConsent
 import com.itl.commonres.utils.CommonMethods
 import com.itl.commonres.utils.Constants
 import com.utilify.boost.cleaner.R
@@ -33,6 +36,11 @@ class SettingsMainActivity : AppCompatActivity() {
 
         // Privacy needs a real page; hide the row if none is configured.
         if (Constants.privacyPolicyUrl.isNullOrBlank()) binding.rowPrivacy.visibility = View.GONE
+
+        // Google only requires this where the consent message applies (Europe, some US states).
+        val hasPrivacyChoices = AdsConsent.isPrivacyOptionsRequired(this)
+        binding.rowPrivacyChoices.isVisible = hasPrivacyChoices
+        binding.dividerPrivacyChoices.isVisible = hasPrivacyChoices
 
         clickListener()
         UiMotion.staggerIn((binding.content as ViewGroup).children.toList(), 60L, 24f)
@@ -74,15 +82,32 @@ class SettingsMainActivity : AppCompatActivity() {
         }
         binding.rowPrivacy.setOnClickListener {
             CommonMethods.logCustomFireBaseEvents("SettingsMainActivity", Constants.CLICK_PRIVACY_POLICY)
-            startActivity(
-                Intent(this, WebViewActivity::class.java)
-                    .putExtra("title", getString(R.string.ui_row_privacy))
-                    .putExtra("url", Constants.privacyPolicyUrl)
-            )
+            openPage(R.string.ui_row_privacy, Constants.privacyPolicyUrl)
+        }
+        binding.rowPrivacyChoices.setOnClickListener {
+            AdsConsent.showPrivacyOptions(this) {
+                Toast.makeText(this, R.string.ui_privacy_choices_error, Toast.LENGTH_LONG).show()
+            }
+        }
+        binding.rowTerms.setOnClickListener {
+            CommonMethods.logCustomFireBaseEvents("SettingsMainActivity", Constants.CLICK_TERMS_OF_USE)
+            openPage(R.string.ui_row_terms, Constants.termsOfUseUrl)
+        }
+        binding.rowHelp.setOnClickListener {
+            CommonMethods.logCustomFireBaseEvents("SettingsMainActivity", Constants.CLICK_HELP_CENTER)
+            openPage(R.string.ui_row_help, Constants.helpUrl)
         }
         binding.rowAbout.setOnClickListener {
             startActivity(Intent(this, AboutUsScreenActivity::class.java))
         }
+    }
+
+    private fun openPage(title: Int, url: String) {
+        startActivity(
+            Intent(this, WebViewActivity::class.java)
+                .putExtra("title", getString(title))
+                .putExtra("url", url)
+        )
     }
 
     override fun onResume() {

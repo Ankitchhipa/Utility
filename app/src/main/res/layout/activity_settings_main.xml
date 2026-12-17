@@ -238,6 +238,51 @@
                         android:src="@drawable/ui_ic_chevron_right"
                         app:tint="@color/ui_text_tertiary" />
                 </LinearLayout>
+                <View
+                    android:layout_width="match_parent"
+                    android:layout_height="1dp"
+                    android:layout_marginStart="70dp"
+                    android:background="@color/ui_outline" />
+                <LinearLayout
+                    android:id="@+id/rowHelp"
+                    style="@style/UI.ListRow">
+
+                    <androidx.appcompat.widget.AppCompatImageView
+                        style="@style/UI.IconTile"
+                        android:layout_width="40dp"
+                        android:layout_height="40dp"
+                        android:padding="9dp"
+                        android:backgroundTint="@color/ui_brand_soft"
+                        android:src="@drawable/ui_ic_info"
+                        app:tint="@color/ui_brand" />
+
+                    <LinearLayout
+                        android:layout_width="0dp"
+                        android:layout_height="wrap_content"
+                        android:layout_marginStart="14dp"
+                        android:layout_weight="1"
+                        android:orientation="vertical">
+
+                        <androidx.appcompat.widget.AppCompatTextView
+                            style="@style/UI.Text.BodyStrong"
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+                            android:text="@string/ui_row_help" />
+
+                        <androidx.appcompat.widget.AppCompatTextView
+                            style="@style/UI.Text.Caption"
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+                            android:layout_marginTop="3dp"
+                            android:text="@string/ui_row_help_desc" />
+                    </LinearLayout>
+
+                    <androidx.appcompat.widget.AppCompatImageView
+                        android:layout_width="20dp"
+                        android:layout_height="20dp"
+                        android:src="@drawable/ui_ic_chevron_right"
+                        app:tint="@color/ui_text_tertiary" />
+                </LinearLayout>
                 </LinearLayout>
             </com.google.android.material.card.MaterialCardView>
 
@@ -292,6 +337,97 @@
                             android:layout_height="wrap_content"
                             android:layout_marginTop="3dp"
                             android:text="@string/ui_row_privacy_desc" />
+                    </LinearLayout>
+
+                    <androidx.appcompat.widget.AppCompatImageView
+                        android:layout_width="20dp"
+                        android:layout_height="20dp"
+                        android:src="@drawable/ui_ic_chevron_right"
+                        app:tint="@color/ui_text_tertiary" />
+                </LinearLayout>
+                <View
+                    android:id="@+id/dividerPrivacyChoices"
+                    android:layout_width="match_parent"
+                    android:layout_height="1dp"
+                    android:layout_marginStart="70dp"
+                    android:background="@color/ui_outline" />
+                <LinearLayout
+                    android:id="@+id/rowPrivacyChoices"
+                    style="@style/UI.ListRow">
+
+                    <androidx.appcompat.widget.AppCompatImageView
+                        style="@style/UI.IconTile"
+                        android:layout_width="40dp"
+                        android:layout_height="40dp"
+                        android:padding="9dp"
+                        android:backgroundTint="@color/ui_clean_soft"
+                        android:src="@drawable/ui_ic_shield"
+                        app:tint="@color/ui_clean" />
+
+                    <LinearLayout
+                        android:layout_width="0dp"
+                        android:layout_height="wrap_content"
+                        android:layout_marginStart="14dp"
+                        android:layout_weight="1"
+                        android:orientation="vertical">
+
+                        <androidx.appcompat.widget.AppCompatTextView
+                            style="@style/UI.Text.BodyStrong"
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+                            android:text="@string/ui_row_privacy_choices" />
+
+                        <androidx.appcompat.widget.AppCompatTextView
+                            style="@style/UI.Text.Caption"
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+                            android:layout_marginTop="3dp"
+                            android:text="@string/ui_row_privacy_choices_desc" />
+                    </LinearLayout>
+
+                    <androidx.appcompat.widget.AppCompatImageView
+                        android:layout_width="20dp"
+                        android:layout_height="20dp"
+                        android:src="@drawable/ui_ic_chevron_right"
+                        app:tint="@color/ui_text_tertiary" />
+                </LinearLayout>
+                <View
+                    android:layout_width="match_parent"
+                    android:layout_height="1dp"
+                    android:layout_marginStart="70dp"
+                    android:background="@color/ui_outline" />
+                <LinearLayout
+                    android:id="@+id/rowTerms"
+                    style="@style/UI.ListRow">
+
+                    <androidx.appcompat.widget.AppCompatImageView
+                        style="@style/UI.IconTile"
+                        android:layout_width="40dp"
+                        android:layout_height="40dp"
+                        android:padding="9dp"
+                        android:backgroundTint="@color/ui_brand_soft"
+                        android:src="@drawable/ui_ic_document"
+                        app:tint="@color/ui_brand" />
+
+                    <LinearLayout
+                        android:layout_width="0dp"
+                        android:layout_height="wrap_content"
+                        android:layout_marginStart="14dp"
+                        android:layout_weight="1"
+                        android:orientation="vertical">
+
+                        <androidx.appcompat.widget.AppCompatTextView
+                            style="@style/UI.Text.BodyStrong"
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+                            android:text="@string/ui_row_terms" />
+
+                        <androidx.appcompat.widget.AppCompatTextView
+                            style="@style/UI.Text.Caption"
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+                            android:layout_marginTop="3dp"
+                            android:text="@string/ui_row_terms_desc" />
                     </LinearLayout>
 
                     <androidx.appcompat.widget.AppCompatImageView

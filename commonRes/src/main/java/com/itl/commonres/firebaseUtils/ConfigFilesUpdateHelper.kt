@@ -6,8 +6,8 @@ import androidx.annotation.NonNull
 import com.google.firebase.database.DataSnapshot
 import com.google.firebase.database.DatabaseError
 import com.google.firebase.database.ValueEventListener
+import com.itl.commonres.utils.AdsConsent
 import com.itl.commonres.utils.CommonMethods
-import com.itl.commonres.utils.Constants
 import com.itl.commonres.utils.SharedPrefUtil
 import javax.inject.Inject
 
@@ -49,7 +49,7 @@ class ConfigFilesUpdateHelper @Inject constructor(
                 if (snapshot.exists()) {
                     snapshot.getValue(Boolean::class.java)?.let { value ->
                         Log.e(TAG, "adShowEventListener::$value")
-                        Constants.isAdShow = value
+                        AdsConsent.onRemoteSwitch(value)
                     }
                 }
             }

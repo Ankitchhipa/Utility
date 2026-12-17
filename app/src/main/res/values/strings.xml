@@ -92,6 +92,13 @@
     <string name="ui_row_tips_desc">A short tour of what Utilify can do</string>
     <string name="ui_row_privacy">Privacy policy</string>
     <string name="ui_row_privacy_desc">How we handle your data</string>
+    <string name="ui_row_privacy_choices">Privacy choices</string>
+    <string name="ui_row_privacy_choices_desc">Change what you agreed to for ads</string>
+    <string name="ui_privacy_choices_error">Couldn\'t open privacy choices. Check your connection and try again.</string>
+    <string name="ui_row_terms">Terms of use</string>
+    <string name="ui_row_terms_desc">The rules for using Utilify</string>
+    <string name="ui_row_help">Help</string>
+    <string name="ui_row_help_desc">Answers to common questions</string>
     <string name="ui_row_about">About Utilify</string>
     <string name="ui_row_about_desc">Version, credits and more</string>
     <string name="ui_version">Version %1$s</string>
